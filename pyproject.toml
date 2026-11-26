@@ -1,0 +1,53 @@
+[project]
+name = "before-care"
+version = "0.0.0"
+description = "Local authorization readiness and revenue integrity simulation"
+requires-python = ">=3.12,<3.13"
+license = "Apache-2.0"
+dependencies = [
+    "argon2-cffi==25.1.0",
+    "cryptography==50.0.2",
+    "defusedxml==0.7.1",
+    "duckdb==2.0.1",
+    "fastapi==0.165.0",
+    "pydantic==2.12.5",
+    "uvicorn==0.54.0",
+]
+
+[dependency-groups]
+dev = [
+    "httpx2==2.16.2",
+    "hypothesis==6.151.9",
+    "mypy==1.19.1",
+    "pytest==9.0.3",
+    "ruff==0.15.0",
+]
+
+research = [
+    "numpy==2.5.5",
+    "SALib==1.6.0",
+    "scikit-learn==1.9.1",
+    "simpy==4.1.2",
+]
+
+release = ["schemathesis==4.34.2"]
+
+[tool.uv]
+package = false
+
+[tool.ruff]
+target-version = "py312"
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "SIM", "RUF"]
+
+[tool.mypy]
+python_version = "3.12"
+strict = true
+mypy_path = "src"
+
+[tool.pytest.ini_options]
+addopts = "--strict-config --strict-markers"
+pythonpath = ["src"]
+testpaths = ["tests"]

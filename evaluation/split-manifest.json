@@ -1,0 +1,46 @@
+{
+  "annotation_limit": "One implementer authored and source-audited the notes; no second human reviewer",
+  "annotation_scope": "One prespecified requirement per case, with material annotated fact spans",
+  "license_for_designated_public_splits": "CC-BY-4.0",
+  "protocol_sha256": {
+    "annotation_rubric.md": "7b523a638450f855e1c37b5853fac5e4b250c95ad3fcfaac24e94a23c0784770",
+    "hypotheses.md": "83bce5bac10dc47a864571f03dcda6d74caa10e58725ab5f5b0a66046d1c5375",
+    "protocol.md": "297a143e139d4de02503ca92f766d84fb8a8e818141db13ef1b60b1b888bbc5f"
+  },
+  "record_format": "ordered UTF-8 JSON Lines",
+  "schema_version": 1,
+  "sealed_at": "2026-11-24T20:00:26-05:00",
+  "splits": {
+    "development": {
+      "access": "development",
+      "case_count": 24,
+      "label_count": 24,
+      "sha256": {
+        "inputs.jsonl": "479beadcfdbeb54b3d3daeefc5241f15eca7d7fac5642d06c2554747c9860db2",
+        "labels.jsonl": "af1ee281fbc9c32cf4b40b4bbfc530f505294cbbc302e98af7939e8b2aaf8a0f"
+      }
+    },
+    "final_test": {
+      "access": "sealed until candidates and comparators are locked",
+      "case_count": 30,
+      "label_count": 30,
+      "sha256": {
+        "adjudication.json": "8102e285c42fad61e92b276a7b3a8cd860adc67d48d235f088ebb3e69e6d8d59",
+        "initial_labels.jsonl": "9d44884934ac328763544271eecf5993d94a263919945c04b7e8da401569a0d7",
+        "inputs.jsonl": "58c705bf68cf9c6f863a3e0f77b18d5cbc5e99fec51bced31d33f86011432389",
+        "labels.jsonl": "9d44884934ac328763544271eecf5993d94a263919945c04b7e8da401569a0d7",
+        "source_audit.jsonl": "94ea209d48ce33e104884cfa854ef9d2cdc16821ece72c9536f6c01983e36bc7"
+      }
+    },
+    "validation": {
+      "access": "validation-only selection",
+      "case_count": 24,
+      "label_count": 24,
+      "sha256": {
+        "inputs.jsonl": "fdd8097daa8527d21ff281c22659481770f97bdf08fb87a4e8d993550e9e9104",
+        "labels.jsonl": "9b52db50dc4a146771f91126178340ea2e374b6c205f3b8e9caf9e3bddb98b04"
+      }
+    }
+  },
+  "synthetic": true
+}

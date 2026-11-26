@@ -1,0 +1,18 @@
+# Before Care research hypotheses
+
+Protocol v1.0 · registered November 24, 2026 · prospective
+
+These hypotheses apply to the synthetic benchmark, simulation, and controlled local fixture evaluations identified below. Results, including failed targets and unavailable comparisons, go in their respective reports. See the [experiment protocol](protocol.md) for estimands, sample design, seeds, and decision rules.
+
+| ID | Prospective hypothesis | Primary comparison and decision rule |
+| --- | --- | --- |
+| H1 | Local-model assisted facts-then-rules meaningfully improves held-out requirement status accuracy. | Full contextual verifier versus the rules-and-negation baseline on the same patients. Require at least +0.10 macro-F1, paired 95% CI for the difference excluding zero, and safety/coverage gates. |
+| H2 | Facts-then-rules reduces false met results at equal or better met recall. | Compare full pipeline with the locked local-model direct-status comparator. Lower incorrect-met count per adjudicated non-met item and met recall at least equal. Report the incorrect fraction among predicted met separately. |
+| H3a | Exact-offset verification cuts false met by at least half. | Compare the same extracted candidates and rules with and without offset confirmation. Require incorrect-met rate ratio at most 0.50 where the comparator rate is positive. |
+| H3b | Contextual verification reduces semantic false met at usable coverage. | Compare full versus span-only on negation, temporality, subject, and numeric challenge families. Require lower pooled false-met rate, at least 70% full-pipeline coverage and no more than 10 percentage points less coverage than span-only on the semantic challenge set. |
+| H4 | A bounded evidence agent improves gold evidence recall at comparable operating cost. | Compare the same extractor and verifier with fixed retrieval versus an agent. Require +5 percentage points recall at the common evidence/tool budget and no more than 2× median latency, with safety and coverage gates. Remove the agent from the live path if it fails. |
+| H5 | Learning has marginal advantage under checklist-only payer mechanics and greater advantage under observable heterogeneous mechanics. | Logistic minus checklist average precision at most +0.02 under checklist-plus-noise, above +0.02 under the strong observed-interaction condition. Compare in-regime paired replicate means and intervals. |
+| H6 | Policy shift harms calibration and a small labeled sample restores it. | Logistic calibration slope below 0.80 out of regime. With exactly 200 separate target-regime labels for recalibration, the mean slope on untouched shifted tests returns to 0.90–1.10. Report dispersion and interval for both. |
+| H7 | Defense controls reduce failures on the prespecified local challenge distribution. | Compare defenses with the corresponding offline comparator on the same eligible fixture. Aim for observed failure rate at most 1%, and require zero prohibited state changes for deterministic invariants. Use the exact one-sided upper bound only under justified independence. |
+| H8 | An urgency and deadline queue with documentation gap information misses fewer internal deadlines without increasing upper-tail waits. | Compare urgency+deadline+gap with eligible FIFO using paired replications. The missed-deadline difference must be negative, with no urgency stratum having a larger p95 wait. |
+| H9 | Monitoring identifies a five-percentage-point injected group gap at sufficient sample size. | Synthetic detection test with two-group contrast, two-sided familywise alpha 0.05 across disparity and drift, and target power 0.80. Report power and minimum detectable effect where feasible sample sizes are smaller. |

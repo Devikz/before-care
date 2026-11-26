@@ -1,0 +1,113 @@
+{
+  "schema_version": 1,
+  "dataset_kind": "public_aggregate",
+  "source_id": "CMS-OPD-FY2024",
+  "publisher": "Centers for Medicare & Medicaid Services",
+  "title": "FY2024 Prior Authorization and Pre-Claim Review Program Statistics, page 3",
+  "source_url": "https://www.cms.gov/files/document/pre-claim-review-program-statistics-document-fy-24.pdf#page=3",
+  "source_pdf_sha256": "eeddfd4c7ef35bb718423b4268a74c7601db0f3783a3693004c8320af4508441",
+  "retrieved_at": "2026-11-24T21:03:52-05:00",
+  "market": "Traditional Medicare fee-for-service",
+  "population": "National hospital outpatient prior authorization program, all covered service lines.",
+  "period": "Federal fiscal year 2024",
+  "geography": "United States",
+  "scope_note": "Request receipts and completions are period totals. Claims and appeals are a separate reporting stage. Totals cover the full hospital outpatient program and cannot be interpreted as facet-specific or Medicare Advantage outcomes.",
+  "metrics": [
+    {
+      "metric_id": "requests_received",
+      "label": "Requests received",
+      "kind": "count",
+      "count": 422435,
+      "definition": {
+        "numerator": "Prior authorization requests received.",
+        "denominator": null,
+        "population": "National hospital outpatient prior authorization program, all covered service lines."
+      }
+    },
+    {
+      "metric_id": "requests_completed",
+      "label": "Requests completed",
+      "kind": "count",
+      "count": 423830,
+      "definition": {
+        "numerator": "Prior authorization reviews completed.",
+        "denominator": null,
+        "population": "National hospital outpatient prior authorization program, all covered service lines."
+      }
+    },
+    {
+      "metric_id": "provisional_affirmation",
+      "label": "Provisional affirmation",
+      "kind": "rate",
+      "rate_bps": 7920,
+      "precision": 1,
+      "numerator_count": 335656,
+      "denominator_count": 423830,
+      "count_limitation": null,
+      "definition": {
+        "numerator": "Completed requests with provisional affirmation.",
+        "denominator": "All completed requests in the reported period.",
+        "population": "National hospital outpatient prior authorization program, all covered service lines."
+      }
+    },
+    {
+      "metric_id": "claims_reviewed",
+      "label": "Claims reviewed",
+      "kind": "count",
+      "count": 275390,
+      "definition": {
+        "numerator": "Post-service claims reviewed.",
+        "denominator": null,
+        "population": "National hospital outpatient prior authorization program, all covered service lines."
+      }
+    },
+    {
+      "metric_id": "claims_paid",
+      "label": "Claims paid",
+      "kind": "count",
+      "count": 237524,
+      "definition": {
+        "numerator": "Reviewed claims reported paid.",
+        "denominator": null,
+        "population": "National hospital outpatient prior authorization program, all covered service lines."
+      }
+    },
+    {
+      "metric_id": "claims_denied",
+      "label": "Claims denied",
+      "kind": "count",
+      "count": 37866,
+      "definition": {
+        "numerator": "Reviewed claims reported denied.",
+        "denominator": null,
+        "population": "National hospital outpatient prior authorization program, all covered service lines."
+      }
+    },
+    {
+      "metric_id": "claims_appealed",
+      "label": "Claims appealed",
+      "kind": "count",
+      "count": 4393,
+      "definition": {
+        "numerator": "Claims reported appealed.",
+        "denominator": null,
+        "population": "National hospital outpatient prior authorization program, all covered service lines."
+      }
+    },
+    {
+      "metric_id": "level_one_overturn",
+      "label": "Level 1 overturn",
+      "kind": "rate",
+      "rate_bps": 1840,
+      "precision": 1,
+      "numerator_count": null,
+      "denominator_count": null,
+      "count_limitation": "The table does not identify the counts underlying this percent; interval omitted.",
+      "definition": {
+        "numerator": "Claims overturned at the first appeal level.",
+        "denominator": "As defined by the CMS report.",
+        "population": "National hospital outpatient prior authorization program, all covered service lines."
+      }
+    }
+  ]
+}

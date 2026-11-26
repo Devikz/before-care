@@ -1,0 +1,2241 @@
+{
+  "$defs": {
+    "AccumulatorSnapshot": {
+      "additionalProperties": false,
+      "properties": {
+        "benefit_year": {
+          "$ref": "#/$defs/CalendarYear"
+        },
+        "deductible_remaining_cents": {
+          "$ref": "#/$defs/Cents"
+        },
+        "member_id": {
+          "$ref": "#/$defs/Identifier"
+        },
+        "oop_remaining_cents": {
+          "$ref": "#/$defs/Cents"
+        },
+        "plan_id": {
+          "$ref": "#/$defs/Identifier"
+        },
+        "row_version": {
+          "$ref": "#/$defs/PositiveVersion"
+        }
+      },
+      "required": [
+        "member_id",
+        "plan_id",
+        "benefit_year",
+        "deductible_remaining_cents",
+        "oop_remaining_cents",
+        "row_version"
+      ],
+      "title": "AccumulatorSnapshot",
+      "type": "object"
+    },
+    "AllOf": {
+      "additionalProperties": false,
+      "properties": {
+        "args": {
+          "items": {
+            "$ref": "#/$defs/PolicyPredicate"
+          },
+          "maxItems": 16,
+          "minItems": 1,
+          "title": "Args",
+          "type": "array"
+        },
+        "op": {
+          "const": "all",
+          "title": "Op",
+          "type": "string"
+        }
+      },
+      "required": [
+        "op",
+        "args"
+      ],
+      "title": "AllOf",
+      "type": "object"
+    },
+    "AnyOf": {
+      "additionalProperties": false,
+      "properties": {
+        "args": {
+          "items": {
+            "$ref": "#/$defs/PolicyPredicate"
+          },
+          "maxItems": 16,
+          "minItems": 1,
+          "title": "Args",
+          "type": "array"
+        },
+        "op": {
+          "const": "any",
+          "title": "Op",
+          "type": "string"
+        }
+      },
+      "required": [
+        "op",
+        "args"
+      ],
+      "title": "AnyOf",
+      "type": "object"
+    },
+    "AtomicFact": {
+      "additionalProperties": false,
+      "properties": {
+        "acknowledgement": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/EvidenceAcknowledgement"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        },
+        "candidate": {
+          "$ref": "#/$defs/FactCandidate"
+        },
+        "episode_id": {
+          "$ref": "#/$defs/Identifier"
+        },
+        "extraction": {
+          "$ref": "#/$defs/ExtractionTrace"
+        },
+        "fact_id": {
+          "$ref": "#/$defs/Identifier"
+        },
+        "verification": {
+          "$ref": "#/$defs/EvidenceVerification"
+        }
+      },
+      "required": [
+        "fact_id",
+        "episode_id",
+        "candidate",
+        "extraction",
+        "verification"
+      ],
+      "title": "AtomicFact",
+      "type": "object"
+    },
+    "AuthorizationPath": {
+      "additionalProperties": false,
+      "properties": {
+        "allowed_cents": {
+          "$ref": "#/$defs/Cents"
+        },
+        "labor_minutes": {
+          "$ref": "#/$defs/DurationMinutes"
+        },
+        "paid_claim_bps": {
+          "$ref": "#/$defs/BasisPoints"
+        },
+        "patient_collection_bps": {
+          "$ref": "#/$defs/BasisPoints"
+        },
+        "patient_delay_days": {
+          "$ref": "#/$defs/DurationDays"
+        },
+        "payer_delay_days": {
+          "$ref": "#/$defs/DurationDays"
+        },
+        "probability_bps": {
+          "$ref": "#/$defs/BasisPoints"
+        },
+        "service_completion_bps": {
+          "$ref": "#/$defs/BasisPoints"
+        },
+        "service_delay_days": {
+          "$ref": "#/$defs/DurationDays"
+        },
+        "variable_service_cost_cents": {
+          "$ref": "#/$defs/Cents"
+        }
+      },
+      "required": [
+        "probability_bps",
+        "service_completion_bps",
+        "paid_claim_bps",
+        "patient_collection_bps",
+        "service_delay_days",
+        "payer_delay_days",
+        "patient_delay_days",
+        "labor_minutes",
+        "allowed_cents",
+        "variable_service_cost_cents"
+      ],
+      "title": "AuthorizationPath",
+      "type": "object"
+    },
+    "BasisPoints": {
+      "maximum": 10000,
+      "minimum": 0,
+      "type": "integer"
+    },
+    "BenefitCatalog": {
+      "additionalProperties": false,
+      "properties": {
+        "benefit_year": {
+          "const": "calendar_year",
+          "title": "Benefit Year",
+          "type": "string"
+        },
+        "effective_from": {
+          "format": "date",
+          "title": "Effective From",
+          "type": "string"
+        },
+        "effective_to_exclusive": {
+          "anyOf": [
+            {
+              "format": "date",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Effective To Exclusive"
+        },
+        "jurisdiction": {
+          "$ref": "#/$defs/Jurisdiction"
+        },
+        "ordering": {
+          "const": "deductible_first",
+          "title": "Ordering",
+          "type": "string"
+        },
+        "payer_id": {
+          "$ref": "#/$defs/Identifier"
+        },
+        "schema_version": {
+          "const": 1,
+          "title": "Schema Version",
+          "type": "integer"
+        },
+        "service_category": {
+          "$ref": "#/$defs/Identifier"
+        },
+        "synthetic": {
+          "$ref": "#/$defs/Synthetic"
+        },
+        "variants": {
+          "items": {
+            "$ref": "#/$defs/BenefitVariant"
+          },
+          "maxItems": 20,
+          "minItems": 1,
+          "title": "Variants",
+          "type": "array"
+        }
+      },
+      "required": [
+        "effective_from",
+        "schema_version",
+        "synthetic",
+        "payer_id",
+        "jurisdiction",
+        "service_category",
+        "ordering",
+        "benefit_year",
+        "variants"
+      ],
+      "title": "BenefitCatalog",
+      "type": "object"
+    },
+    "BenefitVariant": {
+      "additionalProperties": false,
+      "properties": {
+        "annual_deductible_cents": {
+          "$ref": "#/$defs/Cents"
+        },
+        "annual_out_of_pocket_cap_cents": {
+          "$ref": "#/$defs/Cents"
+        },
+        "cost_share": {
+          "$ref": "#/$defs/CostShare"
+        },
+        "deductible_applies": {
+          "title": "Deductible Applies",
+          "type": "boolean"
+        },
+        "label": {
+          "maxLength": 100,
+          "minLength": 1,
+          "title": "Label",
+          "type": "string"
+        },
+        "plan_id": {
+          "$ref": "#/$defs/Identifier"
+        }
+      },
+      "required": [
+        "plan_id",
+        "label",
+        "cost_share",
+        "deductible_applies",
+        "annual_deductible_cents",
+        "annual_out_of_pocket_cap_cents"
+      ],
+      "title": "BenefitVariant",
+      "type": "object"
+    },
+    "BooleanValue": {
+      "additionalProperties": false,
+      "properties": {
+        "kind": {
+          "const": "boolean",
+          "title": "Kind",
+          "type": "string"
+        },
+        "value": {
+          "title": "Value",
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "kind",
+        "value"
+      ],
+      "title": "BooleanValue",
+      "type": "object"
+    },
+    "CalendarYear": {
+      "maximum": 2200,
+      "minimum": 2000,
+      "type": "integer"
+    },
+    "Cents": {
+      "maximum": 9007199254740991,
+      "minimum": 0,
+      "type": "integer"
+    },
+    "ClaimAllocation": {
+      "additionalProperties": false,
+      "properties": {
+        "allowed_cents": {
+          "$ref": "#/$defs/Cents"
+        },
+        "deductible_credit_cents": {
+          "$ref": "#/$defs/Cents"
+        },
+        "out_of_pocket_credit_cents": {
+          "$ref": "#/$defs/Cents"
+        },
+        "patient_responsibility_cents": {
+          "$ref": "#/$defs/Cents"
+        },
+        "payer_responsibility_cents": {
+          "$ref": "#/$defs/Cents"
+        }
+      },
+      "required": [
+        "allowed_cents",
+        "patient_responsibility_cents",
+        "payer_responsibility_cents",
+        "deductible_credit_cents",
+        "out_of_pocket_credit_cents"
+      ],
+      "title": "ClaimAllocation",
+      "type": "object"
+    },
+    "Coinsurance": {
+      "additionalProperties": false,
+      "properties": {
+        "kind": {
+          "const": "coinsurance",
+          "title": "Kind",
+          "type": "string"
+        },
+        "rate_basis_points": {
+          "$ref": "#/$defs/BasisPoints"
+        }
+      },
+      "required": [
+        "kind",
+        "rate_basis_points"
+      ],
+      "title": "Coinsurance",
+      "type": "object"
+    },
+    "Comparator": {
+      "enum": [
+        "eq",
+        "gt",
+        "gte",
+        "lt",
+        "lte"
+      ],
+      "type": "string"
+    },
+    "Copay": {
+      "additionalProperties": false,
+      "properties": {
+        "amount_cents": {
+          "$ref": "#/$defs/Cents"
+        },
+        "kind": {
+          "const": "copay",
+          "title": "Kind",
+          "type": "string"
+        }
+      },
+      "required": [
+        "kind",
+        "amount_cents"
+      ],
+      "title": "Copay",
+      "type": "object"
+    },
+    "CostShare": {
+      "discriminator": {
+        "mapping": {
+          "coinsurance": "#/$defs/Coinsurance",
+          "copay": "#/$defs/Copay",
+          "none": "#/$defs/NoCostShare"
+        },
+        "propertyName": "kind"
+      },
+      "oneOf": [
+        {
+          "$ref": "#/$defs/Copay"
+        },
+        {
+          "$ref": "#/$defs/Coinsurance"
+        },
+        {
+          "$ref": "#/$defs/NoCostShare"
+        }
+      ]
+    },
+    "Count": {
+      "maximum": 9007199254740991,
+      "minimum": 0,
+      "type": "integer"
+    },
+    "CountLimit": {
+      "maximum": 1000,
+      "minimum": 0,
+      "type": "integer"
+    },
+    "CountMetric": {
+      "additionalProperties": false,
+      "properties": {
+        "approximate": {
+          "default": false,
+          "title": "Approximate",
+          "type": "boolean"
+        },
+        "count": {
+          "$ref": "#/$defs/Count"
+        },
+        "definition": {
+          "$ref": "#/$defs/Definition"
+        },
+        "kind": {
+          "const": "count",
+          "title": "Kind",
+          "type": "string"
+        },
+        "label": {
+          "title": "Label",
+          "type": "string"
+        },
+        "metric_id": {
+          "$ref": "#/$defs/FactKey"
+        }
+      },
+      "required": [
+        "metric_id",
+        "label",
+        "kind",
+        "count",
+        "definition"
+      ],
+      "title": "CountMetric",
+      "type": "object"
+    },
+    "CoverageRecord": {
+      "additionalProperties": false,
+      "properties": {
+        "coverage_id": {
+          "$ref": "#/$defs/Identifier"
+        },
+        "effective_from": {
+          "format": "date",
+          "title": "Effective From",
+          "type": "string"
+        },
+        "effective_to_exclusive": {
+          "anyOf": [
+            {
+              "format": "date",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Effective To Exclusive"
+        },
+        "jurisdiction": {
+          "$ref": "#/$defs/Jurisdiction"
+        },
+        "patient_id": {
+          "$ref": "#/$defs/Identifier"
+        },
+        "payer_id": {
+          "$ref": "#/$defs/Identifier"
+        },
+        "plan_id": {
+          "$ref": "#/$defs/Identifier"
+        },
+        "synthetic": {
+          "$ref": "#/$defs/Synthetic"
+        }
+      },
+      "required": [
+        "effective_from",
+        "synthetic",
+        "coverage_id",
+        "patient_id",
+        "payer_id",
+        "plan_id",
+        "jurisdiction"
+      ],
+      "title": "CoverageRecord",
+      "type": "object"
+    },
+    "DateValue": {
+      "additionalProperties": false,
+      "properties": {
+        "kind": {
+          "const": "date",
+          "title": "Kind",
+          "type": "string"
+        },
+        "value": {
+          "format": "date",
+          "title": "Value",
+          "type": "string"
+        }
+      },
+      "required": [
+        "kind",
+        "value"
+      ],
+      "title": "DateValue",
+      "type": "object"
+    },
+    "Definition": {
+      "additionalProperties": false,
+      "properties": {
+        "appeal_definition": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Appeal Definition"
+        },
+        "denominator": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Denominator"
+        },
+        "numerator": {
+          "title": "Numerator",
+          "type": "string"
+        },
+        "partial_denial_handling": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Partial Denial Handling"
+        },
+        "population": {
+          "title": "Population",
+          "type": "string"
+        },
+        "unit_of_analysis": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Unit Of Analysis"
+        }
+      },
+      "required": [
+        "numerator",
+        "denominator",
+        "population"
+      ],
+      "title": "Definition",
+      "type": "object"
+    },
+    "DocumentIdentity": {
+      "additionalProperties": false,
+      "properties": {
+        "document_id": {
+          "$ref": "#/$defs/Identifier"
+        },
+        "sha256": {
+          "$ref": "#/$defs/Sha256"
+        },
+        "version": {
+          "$ref": "#/$defs/PositiveVersion"
+        }
+      },
+      "required": [
+        "document_id",
+        "version",
+        "sha256"
+      ],
+      "title": "DocumentIdentity",
+      "type": "object"
+    },
+    "DurationDays": {
+      "maximum": 3650,
+      "minimum": 0,
+      "type": "integer"
+    },
+    "DurationMinutes": {
+      "maximum": 60000,
+      "minimum": 0,
+      "type": "integer"
+    },
+    "EitherEvidence": {
+      "additionalProperties": false,
+      "properties": {
+        "args": {
+          "items": {
+            "$ref": "#/$defs/PolicyPredicate"
+          },
+          "maxItems": 8,
+          "minItems": 2,
+          "title": "Args",
+          "type": "array"
+        },
+        "op": {
+          "const": "either_evidence",
+          "title": "Op",
+          "type": "string"
+        }
+      },
+      "required": [
+        "op",
+        "args"
+      ],
+      "title": "EitherEvidence",
+      "type": "object"
+    },
+    "Episode": {
+      "additionalProperties": false,
+      "properties": {
+        "coverage_id": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Identifier"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        },
+        "documents": {
+          "default": [],
+          "items": {
+            "$ref": "#/$defs/DocumentIdentity"
+          },
+          "maxItems": 250,
+          "title": "Documents",
+          "type": "array"
+        },
+        "episode_id": {
+          "$ref": "#/$defs/Identifier"
+        },
+        "index_time": {
+          "format": "date-time",
+          "title": "Index Time",
+          "type": "string"
+        },
+        "patient_id": {
+          "$ref": "#/$defs/Identifier"
+        },
+        "request": {
+          "$ref": "#/$defs/ServiceRequest"
+        },
+        "structured_sources": {
+          "default": [],
+          "items": {
+            "$ref": "#/$defs/DocumentIdentity"
+          },
+          "maxItems": 250,
+          "title": "Structured Sources",
+          "type": "array"
+        },
+        "synthetic": {
+          "$ref": "#/$defs/Synthetic"
+        }
+      },
+      "required": [
+        "synthetic",
+        "episode_id",
+        "patient_id",
+        "index_time",
+        "request"
+      ],
+      "title": "Episode",
+      "type": "object"
+    },
+    "EventCount": {
+      "additionalProperties": false,
+      "properties": {
+        "comparator": {
+          "$ref": "#/$defs/Comparator"
+        },
+        "distinct_by": {
+          "default": "event",
+          "enum": [
+            "event",
+            "service_day"
+          ],
+          "title": "Distinct By",
+          "type": "string"
+        },
+        "event_fact_key": {
+          "$ref": "#/$defs/FactKey"
+        },
+        "history_complete_fact_key": {
+          "$ref": "#/$defs/FactKey"
+        },
+        "op": {
+          "const": "count_events",
+          "title": "Op",
+          "type": "string"
+        },
+        "target": {
+          "$ref": "#/$defs/CountLimit"
+        },
+        "where": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/PolicyPredicate"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        },
+        "window": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/TemporalWindow"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        }
+      },
+      "required": [
+        "op",
+        "event_fact_key",
+        "history_complete_fact_key",
+        "comparator",
+        "target"
+      ],
+      "title": "EventCount",
+      "type": "object"
+    },
+    "EventInterval": {
+      "additionalProperties": false,
+      "properties": {
+        "anchor": {
+          "anyOf": [
+            {
+              "enum": [
+                "intended_service",
+                "index_date"
+              ],
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Anchor"
+        },
+        "comparator": {
+          "$ref": "#/$defs/Comparator"
+        },
+        "first_date_fact_key": {
+          "$ref": "#/$defs/FactKey"
+        },
+        "first_event_status": {
+          "anyOf": [
+            {
+              "enum": [
+                "observed",
+                "completed"
+              ],
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "First Event Status"
+        },
+        "op": {
+          "const": "event_interval",
+          "title": "Op",
+          "type": "string"
+        },
+        "second_date_fact_key": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/FactKey"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "target": {
+          "maximum": 3660,
+          "minimum": 0,
+          "title": "Target",
+          "type": "integer"
+        },
+        "unit": {
+          "enum": [
+            "days",
+            "calendar_months"
+          ],
+          "title": "Unit",
+          "type": "string"
+        }
+      },
+      "required": [
+        "op",
+        "first_date_fact_key",
+        "second_date_fact_key",
+        "comparator",
+        "target",
+        "unit"
+      ],
+      "title": "EventInterval",
+      "type": "object"
+    },
+    "EvidenceAcknowledgement": {
+      "additionalProperties": false,
+      "properties": {
+        "acknowledged_at": {
+          "format": "date-time",
+          "title": "Acknowledged At",
+          "type": "string"
+        },
+        "actor_id": {
+          "$ref": "#/$defs/Identifier"
+        }
+      },
+      "required": [
+        "actor_id",
+        "acknowledged_at"
+      ],
+      "title": "EvidenceAcknowledgement",
+      "type": "object"
+    },
+    "EvidenceValueText": {
+      "maxLength": 256,
+      "minLength": 1,
+      "type": "string"
+    },
+    "EvidenceVerification": {
+      "additionalProperties": false,
+      "properties": {
+        "reason": {
+          "$ref": "#/$defs/FactKey"
+        },
+        "verdict": {
+          "$ref": "#/$defs/VerificationVerdict"
+        },
+        "verified_at": {
+          "format": "date-time",
+          "title": "Verified At",
+          "type": "string"
+        },
+        "verifier_version": {
+          "$ref": "#/$defs/Identifier"
+        }
+      },
+      "required": [
+        "verdict",
+        "reason",
+        "verifier_version",
+        "verified_at"
+      ],
+      "title": "EvidenceVerification",
+      "type": "object"
+    },
+    "ExtractionBatch": {
+      "additionalProperties": false,
+      "properties": {
+        "abstain_reason": {
+          "anyOf": [
+            {
+              "enum": [
+                "no_evidence",
+                "uncertain",
+                "budget",
+                "unavailable"
+              ],
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Abstain Reason"
+        },
+        "episode_id": {
+          "$ref": "#/$defs/Identifier"
+        },
+        "facts": {
+          "default": [],
+          "items": {
+            "$ref": "#/$defs/FactCandidate"
+          },
+          "maxItems": 100,
+          "title": "Facts",
+          "type": "array"
+        },
+        "requirement_id": {
+          "$ref": "#/$defs/Identifier"
+        }
+      },
+      "required": [
+        "episode_id",
+        "requirement_id"
+      ],
+      "title": "ExtractionBatch",
+      "type": "object"
+    },
+    "ExtractionTrace": {
+      "additionalProperties": false,
+      "properties": {
+        "extractor_id": {
+          "$ref": "#/$defs/Identifier"
+        },
+        "extractor_version": {
+          "$ref": "#/$defs/Identifier"
+        },
+        "model_sha256": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Sha256"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "prompt_version": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Identifier"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "extractor_id",
+        "extractor_version",
+        "prompt_version",
+        "model_sha256"
+      ],
+      "title": "ExtractionTrace",
+      "type": "object"
+    },
+    "FactCandidate": {
+      "additionalProperties": false,
+      "properties": {
+        "context": {
+          "$ref": "#/$defs/FactContext"
+        },
+        "effective_date": {
+          "anyOf": [
+            {
+              "format": "date",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Effective Date"
+        },
+        "fact_key": {
+          "$ref": "#/$defs/FactKey"
+        },
+        "hedged": {
+          "title": "Hedged",
+          "type": "boolean"
+        },
+        "negated": {
+          "title": "Negated",
+          "type": "boolean"
+        },
+        "provenance": {
+          "$ref": "#/$defs/Provenance"
+        },
+        "value": {
+          "$ref": "#/$defs/FactValue"
+        }
+      },
+      "required": [
+        "fact_key",
+        "value",
+        "effective_date",
+        "provenance",
+        "context",
+        "negated",
+        "hedged"
+      ],
+      "title": "FactCandidate",
+      "type": "object"
+    },
+    "FactCompare": {
+      "additionalProperties": false,
+      "properties": {
+        "comparator": {
+          "$ref": "#/$defs/Comparator"
+        },
+        "fact_key": {
+          "$ref": "#/$defs/FactKey"
+        },
+        "op": {
+          "const": "compare",
+          "title": "Op",
+          "type": "string"
+        },
+        "target": {
+          "$ref": "#/$defs/PredicateValue"
+        }
+      },
+      "required": [
+        "op",
+        "fact_key",
+        "comparator",
+        "target"
+      ],
+      "title": "FactCompare",
+      "type": "object"
+    },
+    "FactContext": {
+      "additionalProperties": false,
+      "properties": {
+        "event_id": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Identifier"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        },
+        "event_status": {
+          "enum": [
+            "observed",
+            "completed",
+            "planned",
+            "hypothetical",
+            "unknown"
+          ],
+          "title": "Event Status",
+          "type": "string"
+        },
+        "laterality": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Laterality"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        },
+        "levels": {
+          "anyOf": [
+            {
+              "items": {
+                "$ref": "#/$defs/Level"
+              },
+              "maxItems": 12,
+              "type": "array"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Levels"
+        },
+        "service_id": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Identifier"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        },
+        "site": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Site"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        },
+        "subject_scope": {
+          "enum": [
+            "patient",
+            "relative",
+            "other",
+            "unknown"
+          ],
+          "title": "Subject Scope",
+          "type": "string"
+        }
+      },
+      "required": [
+        "subject_scope",
+        "event_status"
+      ],
+      "title": "FactContext",
+      "type": "object"
+    },
+    "FactInteger": {
+      "maximum": 1000000000,
+      "minimum": -1000000000,
+      "type": "integer"
+    },
+    "FactKey": {
+      "maxLength": 80,
+      "pattern": "^[a-z][a-z0-9_]+$",
+      "type": "string"
+    },
+    "FactUnit": {
+      "enum": [
+        "basis_points",
+        "days",
+        "calendar_months",
+        "levels",
+        "score_tenths",
+        "units",
+        "celsius_tenths"
+      ],
+      "type": "string"
+    },
+    "FactValue": {
+      "discriminator": {
+        "mapping": {
+          "boolean": "#/$defs/BooleanValue",
+          "date": "#/$defs/DateValue",
+          "integer": "#/$defs/IntegerValue",
+          "range": "#/$defs/RangeValue",
+          "text": "#/$defs/TextValue"
+        },
+        "propertyName": "kind"
+      },
+      "oneOf": [
+        {
+          "$ref": "#/$defs/BooleanValue"
+        },
+        {
+          "$ref": "#/$defs/IntegerValue"
+        },
+        {
+          "$ref": "#/$defs/RangeValue"
+        },
+        {
+          "$ref": "#/$defs/DateValue"
+        },
+        {
+          "$ref": "#/$defs/TextValue"
+        }
+      ]
+    },
+    "FinanceAssumptionSet": {
+      "additionalProperties": false,
+      "properties": {
+        "annual_discount_rate_bps": {
+          "$ref": "#/$defs/BasisPoints"
+        },
+        "assumption_id": {
+          "$ref": "#/$defs/Identifier"
+        },
+        "denial_recovered": {
+          "$ref": "#/$defs/AuthorizationPath"
+        },
+        "first_pass": {
+          "$ref": "#/$defs/AuthorizationPath"
+        },
+        "loaded_labor_cents_per_hour": {
+          "$ref": "#/$defs/Cents"
+        },
+        "pend_recovered": {
+          "$ref": "#/$defs/AuthorizationPath"
+        },
+        "schema_version": {
+          "const": 1,
+          "title": "Schema Version",
+          "type": "integer"
+        },
+        "synthetic": {
+          "$ref": "#/$defs/Synthetic"
+        },
+        "unrecovered": {
+          "$ref": "#/$defs/AuthorizationPath"
+        },
+        "version": {
+          "$ref": "#/$defs/ReleaseVersion"
+        }
+      },
+      "required": [
+        "schema_version",
+        "synthetic",
+        "assumption_id",
+        "version",
+        "annual_discount_rate_bps",
+        "loaded_labor_cents_per_hour",
+        "first_pass",
+        "pend_recovered",
+        "denial_recovered",
+        "unrecovered"
+      ],
+      "title": "FinanceAssumptionSet",
+      "type": "object"
+    },
+    "Identifier": {
+      "maxLength": 80,
+      "minLength": 3,
+      "pattern": "^[A-Z][A-Z0-9_.:-]+$",
+      "type": "string"
+    },
+    "Index": {
+      "maximum": 500000,
+      "minimum": 0,
+      "type": "integer"
+    },
+    "IntegerValue": {
+      "additionalProperties": false,
+      "properties": {
+        "kind": {
+          "const": "integer",
+          "title": "Kind",
+          "type": "string"
+        },
+        "unit": {
+          "$ref": "#/$defs/FactUnit"
+        },
+        "value": {
+          "$ref": "#/$defs/FactInteger"
+        }
+      },
+      "required": [
+        "kind",
+        "value",
+        "unit"
+      ],
+      "title": "IntegerValue",
+      "type": "object"
+    },
+    "Jurisdiction": {
+      "pattern": "^US-[A-Z]{2}-J[A-Z0-9]{1,4}$",
+      "type": "string"
+    },
+    "Laterality": {
+      "enum": [
+        "left",
+        "right",
+        "bilateral",
+        "midline"
+      ],
+      "title": "Laterality",
+      "type": "string"
+    },
+    "Level": {
+      "pattern": "^[CTLS][0-9]{1,2}-[CTLS][0-9]{1,2}$",
+      "type": "string"
+    },
+    "Metric": {
+      "discriminator": {
+        "mapping": {
+          "count": "#/$defs/CountMetric",
+          "rate": "#/$defs/RateMetric"
+        },
+        "propertyName": "kind"
+      },
+      "oneOf": [
+        {
+          "$ref": "#/$defs/CountMetric"
+        },
+        {
+          "$ref": "#/$defs/RateMetric"
+        }
+      ]
+    },
+    "NoCostShare": {
+      "additionalProperties": false,
+      "properties": {
+        "kind": {
+          "const": "none",
+          "title": "Kind",
+          "type": "string"
+        }
+      },
+      "required": [
+        "kind"
+      ],
+      "title": "NoCostShare",
+      "type": "object"
+    },
+    "PolicyBundle": {
+      "additionalProperties": false,
+      "properties": {
+        "effective_from": {
+          "format": "date",
+          "title": "Effective From",
+          "type": "string"
+        },
+        "effective_to_exclusive": {
+          "anyOf": [
+            {
+              "format": "date",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Effective To Exclusive"
+        },
+        "family_id": {
+          "$ref": "#/$defs/Identifier"
+        },
+        "jurisdiction": {
+          "$ref": "#/$defs/Jurisdiction"
+        },
+        "payer_id": {
+          "$ref": "#/$defs/Identifier"
+        },
+        "requirements": {
+          "items": {
+            "$ref": "#/$defs/Requirement"
+          },
+          "maxItems": 100,
+          "minItems": 1,
+          "title": "Requirements",
+          "type": "array"
+        },
+        "schema_version": {
+          "const": 1,
+          "title": "Schema Version",
+          "type": "integer"
+        },
+        "service_ids": {
+          "items": {
+            "$ref": "#/$defs/Identifier"
+          },
+          "maxItems": 20,
+          "minItems": 1,
+          "title": "Service Ids",
+          "type": "array"
+        },
+        "site": {
+          "$ref": "#/$defs/Site"
+        },
+        "synthetic": {
+          "$ref": "#/$defs/Synthetic"
+        },
+        "version": {
+          "$ref": "#/$defs/ReleaseVersion"
+        }
+      },
+      "required": [
+        "effective_from",
+        "schema_version",
+        "synthetic",
+        "family_id",
+        "version",
+        "payer_id",
+        "jurisdiction",
+        "site",
+        "service_ids",
+        "requirements"
+      ],
+      "title": "PolicyBundle",
+      "type": "object"
+    },
+    "PolicyCitation": {
+      "additionalProperties": false,
+      "properties": {
+        "lcd_id": {
+          "pattern": "^L[0-9]{5}$",
+          "title": "Lcd Id",
+          "type": "string"
+        },
+        "mcd_version": {
+          "$ref": "#/$defs/PositiveVersion"
+        },
+        "section": {
+          "$ref": "#/$defs/ShortText"
+        },
+        "source_id": {
+          "$ref": "#/$defs/Identifier"
+        }
+      },
+      "required": [
+        "source_id",
+        "lcd_id",
+        "mcd_version",
+        "section"
+      ],
+      "title": "PolicyCitation",
+      "type": "object"
+    },
+    "PolicyPredicate": {
+      "discriminator": {
+        "mapping": {
+          "all": "#/$defs/AllOf",
+          "any": "#/$defs/AnyOf",
+          "compare": "#/$defs/FactCompare",
+          "count_events": "#/$defs/EventCount",
+          "either_evidence": "#/$defs/EitherEvidence",
+          "event_interval": "#/$defs/EventInterval"
+        },
+        "propertyName": "op"
+      },
+      "oneOf": [
+        {
+          "$ref": "#/$defs/FactCompare"
+        },
+        {
+          "$ref": "#/$defs/EventCount"
+        },
+        {
+          "$ref": "#/$defs/EventInterval"
+        },
+        {
+          "$ref": "#/$defs/AllOf"
+        },
+        {
+          "$ref": "#/$defs/AnyOf"
+        },
+        {
+          "$ref": "#/$defs/EitherEvidence"
+        }
+      ]
+    },
+    "PositiveVersion": {
+      "maximum": 2147483647,
+      "minimum": 1,
+      "type": "integer"
+    },
+    "Precision": {
+      "enum": [
+        0,
+        1,
+        2
+      ],
+      "type": "integer"
+    },
+    "PredicateValue": {
+      "discriminator": {
+        "mapping": {
+          "boolean": "#/$defs/BooleanValue",
+          "date": "#/$defs/DateValue",
+          "integer": "#/$defs/IntegerValue",
+          "text": "#/$defs/TextValue"
+        },
+        "propertyName": "kind"
+      },
+      "oneOf": [
+        {
+          "$ref": "#/$defs/BooleanValue"
+        },
+        {
+          "$ref": "#/$defs/IntegerValue"
+        },
+        {
+          "$ref": "#/$defs/DateValue"
+        },
+        {
+          "$ref": "#/$defs/TextValue"
+        }
+      ]
+    },
+    "ProcedurePhase": {
+      "enum": [
+        "diagnostic_initial",
+        "diagnostic_confirmatory",
+        "ablation_initial",
+        "ablation_repeat",
+        "other"
+      ],
+      "title": "ProcedurePhase",
+      "type": "string"
+    },
+    "Provenance": {
+      "discriminator": {
+        "mapping": {
+          "structured": "#/$defs/StructuredReference",
+          "text": "#/$defs/TextReference"
+        },
+        "propertyName": "kind"
+      },
+      "oneOf": [
+        {
+          "$ref": "#/$defs/TextReference"
+        },
+        {
+          "$ref": "#/$defs/StructuredReference"
+        }
+      ]
+    },
+    "PublicAggregate": {
+      "additionalProperties": false,
+      "properties": {
+        "dataset_kind": {
+          "const": "public_aggregate",
+          "title": "Dataset Kind",
+          "type": "string"
+        },
+        "geography": {
+          "title": "Geography",
+          "type": "string"
+        },
+        "market": {
+          "title": "Market",
+          "type": "string"
+        },
+        "metrics": {
+          "items": {
+            "$ref": "#/$defs/Metric"
+          },
+          "maxItems": 200,
+          "minItems": 1,
+          "title": "Metrics",
+          "type": "array"
+        },
+        "period": {
+          "title": "Period",
+          "type": "string"
+        },
+        "population": {
+          "title": "Population",
+          "type": "string"
+        },
+        "publisher": {
+          "title": "Publisher",
+          "type": "string"
+        },
+        "redistribution": {
+          "default": "aggregate_citation",
+          "enum": [
+            "aggregate_citation",
+            "local_pending_review"
+          ],
+          "title": "Redistribution",
+          "type": "string"
+        },
+        "retrieved_at": {
+          "format": "date-time",
+          "title": "Retrieved At",
+          "type": "string"
+        },
+        "schema_version": {
+          "const": 1,
+          "title": "Schema Version",
+          "type": "integer"
+        },
+        "scope_note": {
+          "title": "Scope Note",
+          "type": "string"
+        },
+        "source_id": {
+          "$ref": "#/$defs/Identifier"
+        },
+        "source_pdf_sha256": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Sha256"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        },
+        "source_url": {
+          "format": "uri",
+          "maxLength": 2083,
+          "minLength": 1,
+          "title": "Source Url",
+          "type": "string"
+        },
+        "title": {
+          "title": "Title",
+          "type": "string"
+        }
+      },
+      "required": [
+        "schema_version",
+        "dataset_kind",
+        "source_id",
+        "publisher",
+        "title",
+        "source_url",
+        "retrieved_at",
+        "market",
+        "population",
+        "period",
+        "geography",
+        "scope_note",
+        "metrics"
+      ],
+      "title": "PublicAggregate",
+      "type": "object"
+    },
+    "Quote": {
+      "maxLength": 4096,
+      "minLength": 1,
+      "type": "string"
+    },
+    "RangeValue": {
+      "additionalProperties": false,
+      "properties": {
+        "kind": {
+          "const": "range",
+          "title": "Kind",
+          "type": "string"
+        },
+        "lower": {
+          "$ref": "#/$defs/FactInteger"
+        },
+        "unit": {
+          "$ref": "#/$defs/FactUnit"
+        },
+        "upper": {
+          "$ref": "#/$defs/FactInteger"
+        }
+      },
+      "required": [
+        "kind",
+        "lower",
+        "upper",
+        "unit"
+      ],
+      "title": "RangeValue",
+      "type": "object"
+    },
+    "RateMetric": {
+      "additionalProperties": false,
+      "properties": {
+        "count_limitation": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Count Limitation"
+        },
+        "definition": {
+          "$ref": "#/$defs/Definition"
+        },
+        "denominator_count": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Count"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "kind": {
+          "const": "rate",
+          "title": "Kind",
+          "type": "string"
+        },
+        "label": {
+          "title": "Label",
+          "type": "string"
+        },
+        "metric_id": {
+          "$ref": "#/$defs/FactKey"
+        },
+        "numerator_count": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Count"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "precision": {
+          "$ref": "#/$defs/Precision"
+        },
+        "rate_bps": {
+          "$ref": "#/$defs/BasisPoints"
+        }
+      },
+      "required": [
+        "metric_id",
+        "label",
+        "kind",
+        "rate_bps",
+        "precision",
+        "numerator_count",
+        "denominator_count",
+        "definition"
+      ],
+      "title": "RateMetric",
+      "type": "object"
+    },
+    "ReleaseVersion": {
+      "maxLength": 32,
+      "pattern": "^[0-9]+(?:\\.[0-9]+){1,2}$",
+      "type": "string"
+    },
+    "Requirement": {
+      "additionalProperties": false,
+      "properties": {
+        "applies_to": {
+          "items": {
+            "$ref": "#/$defs/ProcedurePhase"
+          },
+          "maxItems": 5,
+          "minItems": 1,
+          "title": "Applies To",
+          "type": "array"
+        },
+        "citation": {
+          "$ref": "#/$defs/PolicyCitation"
+        },
+        "fact_keys": {
+          "items": {
+            "$ref": "#/$defs/FactKey"
+          },
+          "maxItems": 100,
+          "minItems": 1,
+          "title": "Fact Keys",
+          "type": "array"
+        },
+        "label": {
+          "$ref": "#/$defs/ShortText"
+        },
+        "lookback": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/TemporalWindow"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "manual_when": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/PolicyPredicate"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        },
+        "predicate": {
+          "$ref": "#/$defs/PolicyPredicate"
+        },
+        "rationale": {
+          "$ref": "#/$defs/ShortText"
+        },
+        "requirement_id": {
+          "$ref": "#/$defs/Identifier"
+        },
+        "severity": {
+          "enum": [
+            "blocking",
+            "review",
+            "informational"
+          ],
+          "title": "Severity",
+          "type": "string"
+        }
+      },
+      "required": [
+        "requirement_id",
+        "label",
+        "rationale",
+        "severity",
+        "applies_to",
+        "fact_keys",
+        "lookback",
+        "citation",
+        "predicate"
+      ],
+      "title": "Requirement",
+      "type": "object"
+    },
+    "ServiceRequest": {
+      "additionalProperties": false,
+      "properties": {
+        "clinician_urgency": {
+          "$ref": "#/$defs/Urgency"
+        },
+        "intended_date": {
+          "anyOf": [
+            {
+              "format": "date",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Intended Date"
+        },
+        "jurisdiction": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Jurisdiction"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "laterality": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Laterality"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "levels": {
+          "anyOf": [
+            {
+              "items": {
+                "$ref": "#/$defs/Level"
+              },
+              "maxItems": 12,
+              "type": "array"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Levels"
+        },
+        "ordered_at": {
+          "format": "date-time",
+          "title": "Ordered At",
+          "type": "string"
+        },
+        "procedure_phase": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/ProcedurePhase"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "rendering_provider_id": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Identifier"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        },
+        "request_id": {
+          "$ref": "#/$defs/Identifier"
+        },
+        "service_id": {
+          "$ref": "#/$defs/Identifier"
+        },
+        "site": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Site"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "units": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Units"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        }
+      },
+      "required": [
+        "request_id",
+        "ordered_at",
+        "intended_date",
+        "service_id",
+        "procedure_phase",
+        "site",
+        "jurisdiction",
+        "laterality",
+        "levels",
+        "clinician_urgency"
+      ],
+      "title": "ServiceRequest",
+      "type": "object"
+    },
+    "Sha256": {
+      "pattern": "^[0-9a-f]{64}$",
+      "type": "string"
+    },
+    "ShortText": {
+      "maxLength": 240,
+      "minLength": 1,
+      "type": "string"
+    },
+    "Site": {
+      "enum": [
+        "hospital_outpatient",
+        "ambulatory_surgery_center",
+        "office"
+      ],
+      "title": "Site",
+      "type": "string"
+    },
+    "SourceDocument": {
+      "additionalProperties": false,
+      "properties": {
+        "author_role": {
+          "enum": [
+            "clinician",
+            "specialist",
+            "facility",
+            "patient"
+          ],
+          "title": "Author Role",
+          "type": "string"
+        },
+        "authored_at": {
+          "format": "date-time",
+          "title": "Authored At",
+          "type": "string"
+        },
+        "episode_id": {
+          "$ref": "#/$defs/Identifier"
+        },
+        "identity": {
+          "$ref": "#/$defs/DocumentIdentity"
+        },
+        "normalization": {
+          "const": "line_endings_v1",
+          "default": "line_endings_v1",
+          "title": "Normalization",
+          "type": "string"
+        },
+        "original_sha256": {
+          "$ref": "#/$defs/Sha256"
+        },
+        "original_text": {
+          "$ref": "#/$defs/TextBody"
+        },
+        "patient_id": {
+          "$ref": "#/$defs/Identifier"
+        },
+        "recorded_at": {
+          "format": "date-time",
+          "title": "Recorded At",
+          "type": "string"
+        },
+        "synthetic": {
+          "$ref": "#/$defs/Synthetic"
+        }
+      },
+      "required": [
+        "synthetic",
+        "identity",
+        "original_sha256",
+        "patient_id",
+        "episode_id",
+        "authored_at",
+        "recorded_at",
+        "author_role",
+        "original_text"
+      ],
+      "title": "SourceDocument",
+      "type": "object"
+    },
+    "StructuredReference": {
+      "additionalProperties": false,
+      "properties": {
+        "field_pointer": {
+          "maxLength": 400,
+          "pattern": "^(?:/(?:[^/~]|~[01])*)+$",
+          "title": "Field Pointer",
+          "type": "string"
+        },
+        "field_value_sha256": {
+          "$ref": "#/$defs/Sha256"
+        },
+        "kind": {
+          "const": "structured",
+          "title": "Kind",
+          "type": "string"
+        },
+        "resource": {
+          "$ref": "#/$defs/DocumentIdentity"
+        }
+      },
+      "required": [
+        "kind",
+        "resource",
+        "field_pointer",
+        "field_value_sha256"
+      ],
+      "title": "StructuredReference",
+      "type": "object"
+    },
+    "Synthetic": {
+      "const": true,
+      "type": "boolean"
+    },
+    "TemporalWindow": {
+      "additionalProperties": false,
+      "properties": {
+        "amount": {
+          "maximum": 3660,
+          "minimum": 1,
+          "title": "Amount",
+          "type": "integer"
+        },
+        "anchor": {
+          "enum": [
+            "intended_service",
+            "index_date"
+          ],
+          "title": "Anchor",
+          "type": "string"
+        },
+        "unit": {
+          "enum": [
+            "days",
+            "calendar_months"
+          ],
+          "title": "Unit",
+          "type": "string"
+        }
+      },
+      "required": [
+        "amount",
+        "unit",
+        "anchor"
+      ],
+      "title": "TemporalWindow",
+      "type": "object"
+    },
+    "TextBody": {
+      "maxLength": 500000,
+      "minLength": 1,
+      "type": "string"
+    },
+    "TextReference": {
+      "additionalProperties": false,
+      "properties": {
+        "char_end": {
+          "$ref": "#/$defs/Index"
+        },
+        "char_start": {
+          "$ref": "#/$defs/Index"
+        },
+        "document": {
+          "$ref": "#/$defs/DocumentIdentity"
+        },
+        "kind": {
+          "const": "text",
+          "title": "Kind",
+          "type": "string"
+        },
+        "quote": {
+          "$ref": "#/$defs/Quote"
+        },
+        "quote_sha256": {
+          "$ref": "#/$defs/Sha256"
+        }
+      },
+      "required": [
+        "kind",
+        "document",
+        "char_start",
+        "char_end",
+        "quote",
+        "quote_sha256"
+      ],
+      "title": "TextReference",
+      "type": "object"
+    },
+    "TextValue": {
+      "additionalProperties": false,
+      "properties": {
+        "kind": {
+          "const": "text",
+          "title": "Kind",
+          "type": "string"
+        },
+        "value": {
+          "$ref": "#/$defs/EvidenceValueText"
+        }
+      },
+      "required": [
+        "kind",
+        "value"
+      ],
+      "title": "TextValue",
+      "type": "object"
+    },
+    "Units": {
+      "maximum": 100,
+      "minimum": 1,
+      "type": "integer"
+    },
+    "Urgency": {
+      "enum": [
+        "routine",
+        "expedited",
+        "urgent"
+      ],
+      "title": "Urgency",
+      "type": "string"
+    },
+    "VerificationVerdict": {
+      "enum": [
+        "supported",
+        "ambiguous",
+        "contradicted",
+        "unverified"
+      ],
+      "title": "VerificationVerdict",
+      "type": "string"
+    }
+  },
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "description": "Validate individual Before Care contracts by their named reference.",
+  "properties": {
+    "AccumulatorSnapshot": {
+      "$ref": "#/$defs/AccumulatorSnapshot"
+    },
+    "AtomicFact": {
+      "$ref": "#/$defs/AtomicFact"
+    },
+    "BenefitCatalog": {
+      "$ref": "#/$defs/BenefitCatalog"
+    },
+    "ClaimAllocation": {
+      "$ref": "#/$defs/ClaimAllocation"
+    },
+    "CoverageRecord": {
+      "$ref": "#/$defs/CoverageRecord"
+    },
+    "Episode": {
+      "$ref": "#/$defs/Episode"
+    },
+    "ExtractionBatch": {
+      "$ref": "#/$defs/ExtractionBatch"
+    },
+    "FinanceAssumptionSet": {
+      "$ref": "#/$defs/FinanceAssumptionSet"
+    },
+    "PolicyBundle": {
+      "$ref": "#/$defs/PolicyBundle"
+    },
+    "PublicAggregate": {
+      "$ref": "#/$defs/PublicAggregate"
+    },
+    "SourceDocument": {
+      "$ref": "#/$defs/SourceDocument"
+    }
+  },
+  "title": "BeforeCareContracts",
+  "type": "object"
+}

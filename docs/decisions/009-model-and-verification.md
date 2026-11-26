@@ -1,0 +1,7 @@
+# ADR 009 — Local candidate extraction and contextual review
+
+Accepted November 24, 2026 for local development. Gate G2 is owned by the developer. Verified two Q4 checkpoints and Ollama 0.40.16 on Apple M4 with local measurements and blob hashes. Keep both research candidates available for benchmark comparison. The default runtime path uses deterministic template candidates with manual review. The browser replay has no inference runtime. See [model card](../model-card.md) for identities, evidence, licensing, latency and unavailable variants.
+
+Use BM25 on filtered immutable case note windows. The model proposes only a bounded typed candidate and quote. The application computes the offsets from the verified source window and independently validates context, plausibility, semantic polarity and units. Rule evaluation consumes only supported and explicitly acknowledged evidence. Unsupported syntax and lack of proof produce an abstention or unresolved requirement. The deterministic conflict scan is intentionally conservative and accepts no model or tool assertion as a review decision. [Evidence verification](../evidence-verification.md)
+
+A separate offline harness implements research comparators. It can simulate acknowledgement for measurement. The application cannot acknowledge unchecked or span-only findings from an experiment. Final status scoring requires a dated lock over source code, model, prompt, and the sealed split manifest. No validation or tuning command reads private holdout files.

@@ -1,0 +1,365 @@
+{
+  "schema_version": 1,
+  "synthetic": true,
+  "family_id": "BC-ESI",
+  "version": "2026.1",
+  "payer_id": "BC-DEMO-MA",
+  "jurisdiction": "US-NY-JK",
+  "site": "hospital_outpatient",
+  "effective_from": "2026-05-07",
+  "effective_to_exclusive": null,
+  "service_ids": [
+    "PROC-LUMBAR-ESI"
+  ],
+  "requirements": [
+    {
+      "requirement_id": "ESI-01",
+      "label": "Concordant diagnostic evidence",
+      "rationale": "Review the documented lumbar radicular presentation and imaging link.",
+      "severity": "blocking",
+      "applies_to": [
+        "other"
+      ],
+      "fact_keys": [
+        "esi_radiology_correlates"
+      ],
+      "lookback": null,
+      "citation": {
+        "source_id": "LCD-L39036-V23",
+        "lcd_id": "L39036",
+        "mcd_version": 23,
+        "section": "Coverage indications 1"
+      },
+      "predicate": {
+        "op": "compare",
+        "fact_key": "esi_radiology_correlates",
+        "comparator": "eq",
+        "target": {
+          "kind": "boolean",
+          "value": true
+        }
+      }
+    },
+    {
+      "requirement_id": "ESI-02",
+      "label": "Duration of symptoms",
+      "rationale": "Review the documented duration in days for the scoped request.",
+      "severity": "blocking",
+      "applies_to": [
+        "other"
+      ],
+      "fact_keys": [
+        "pain_duration"
+      ],
+      "lookback": null,
+      "citation": {
+        "source_id": "LCD-L39036-V23",
+        "lcd_id": "L39036",
+        "mcd_version": 23,
+        "section": "Coverage indications 1"
+      },
+      "predicate": {
+        "op": "compare",
+        "fact_key": "pain_duration",
+        "comparator": "gte",
+        "target": {
+          "kind": "integer",
+          "value": 28,
+          "unit": "days"
+        }
+      }
+    },
+    {
+      "requirement_id": "ESI-03",
+      "label": "Baseline assessment",
+      "rationale": "Review the named pain or function instrument at the baseline visit.",
+      "severity": "blocking",
+      "applies_to": [
+        "other"
+      ],
+      "fact_keys": [
+        "baseline_pain_measure_documented"
+      ],
+      "lookback": null,
+      "citation": {
+        "source_id": "LCD-L39036-V23",
+        "lcd_id": "L39036",
+        "mcd_version": 23,
+        "section": "Coverage indications 1"
+      },
+      "predicate": {
+        "op": "compare",
+        "fact_key": "baseline_pain_measure_documented",
+        "comparator": "eq",
+        "target": {
+          "kind": "boolean",
+          "value": true
+        }
+      }
+    },
+    {
+      "requirement_id": "ESI-04",
+      "label": "Image guidance",
+      "rationale": "Review CT or fluoroscopy documented for the planned request.",
+      "severity": "blocking",
+      "applies_to": [
+        "other"
+      ],
+      "fact_keys": [
+        "guidance_modality"
+      ],
+      "lookback": null,
+      "citation": {
+        "source_id": "LCD-L39036-V23",
+        "lcd_id": "L39036",
+        "mcd_version": 23,
+        "section": "Coverage indications 2 and limitation 1"
+      },
+      "predicate": {
+        "op": "any",
+        "args": [
+          {
+            "op": "compare",
+            "fact_key": "guidance_modality",
+            "comparator": "eq",
+            "target": {
+              "kind": "text",
+              "value": "ct"
+            }
+          },
+          {
+            "op": "compare",
+            "fact_key": "guidance_modality",
+            "comparator": "eq",
+            "target": {
+              "kind": "text",
+              "value": "fluoroscopy"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "requirement_id": "ESI-05",
+      "label": "Rolling treatment count",
+      "rationale": "Review the reconciled number of prior lumbar sessions within 12 months.",
+      "severity": "blocking",
+      "applies_to": [
+        "other"
+      ],
+      "fact_keys": [
+        "esi_prior_region_sessions"
+      ],
+      "lookback": null,
+      "citation": {
+        "source_id": "LCD-L39036-V23",
+        "lcd_id": "L39036",
+        "mcd_version": 23,
+        "section": "Limitation 6"
+      },
+      "predicate": {
+        "op": "compare",
+        "fact_key": "esi_prior_region_sessions",
+        "comparator": "lte",
+        "target": {
+          "kind": "integer",
+          "value": 3,
+          "unit": "units"
+        }
+      }
+    },
+    {
+      "requirement_id": "ESI-06",
+      "label": "Repeat pain response",
+      "rationale": "Review the measured pain response component separately from repeat eligibility.",
+      "severity": "review",
+      "applies_to": [
+        "other"
+      ],
+      "fact_keys": [
+        "esi_repeat_relief"
+      ],
+      "lookback": null,
+      "citation": {
+        "source_id": "LCD-L39036-V23",
+        "lcd_id": "L39036",
+        "mcd_version": 23,
+        "section": "Coverage indications 6"
+      },
+      "predicate": {
+        "op": "compare",
+        "fact_key": "esi_repeat_relief",
+        "comparator": "gte",
+        "target": {
+          "kind": "integer",
+          "value": 5000,
+          "unit": "basis_points"
+        }
+      }
+    },
+    {
+      "requirement_id": "ESI-07",
+      "label": "Conservative care record",
+      "rationale": "Review whether tolerated noninvasive care was ineffective or could not be tolerated.",
+      "severity": "blocking",
+      "applies_to": [
+        "other"
+      ],
+      "fact_keys": [
+        "esi_conservative_care_documented"
+      ],
+      "lookback": null,
+      "citation": {
+        "source_id": "LCD-L39036-V23",
+        "lcd_id": "L39036",
+        "mcd_version": 23,
+        "section": "Coverage indications 1 and 8"
+      },
+      "predicate": {
+        "op": "compare",
+        "fact_key": "esi_conservative_care_documented",
+        "comparator": "eq",
+        "target": {
+          "kind": "boolean",
+          "value": true
+        }
+      }
+    },
+    {
+      "requirement_id": "ESI-08",
+      "label": "Function and rehabilitation",
+      "rationale": "Review functional effect and an active rehabilitation plan.",
+      "severity": "blocking",
+      "applies_to": [
+        "other"
+      ],
+      "fact_keys": [
+        "esi_function_affected",
+        "esi_rehab_documented"
+      ],
+      "lookback": null,
+      "citation": {
+        "source_id": "LCD-L39036-V23",
+        "lcd_id": "L39036",
+        "mcd_version": 23,
+        "section": "Coverage indications 1 and 9"
+      },
+      "predicate": {
+        "op": "all",
+        "args": [
+          {
+            "op": "compare",
+            "fact_key": "esi_function_affected",
+            "comparator": "eq",
+            "target": {
+              "kind": "boolean",
+              "value": true
+            }
+          },
+          {
+            "op": "compare",
+            "fact_key": "esi_rehab_documented",
+            "comparator": "eq",
+            "target": {
+              "kind": "boolean",
+              "value": true
+            }
+          }
+        ]
+      }
+    },
+    {
+      "requirement_id": "ESI-09",
+      "label": "Anatomic and contrast review",
+      "rationale": "Confirm the route, level count, laterality and contrast plan through source review.",
+      "severity": "review",
+      "applies_to": [
+        "other"
+      ],
+      "fact_keys": [
+        "esi_scope_checked"
+      ],
+      "lookback": null,
+      "citation": {
+        "source_id": "LCD-L39036-V23",
+        "lcd_id": "L39036",
+        "mcd_version": 23,
+        "section": "Coverage indications 2 through 5 and 7"
+      },
+      "predicate": {
+        "op": "compare",
+        "fact_key": "esi_scope_checked",
+        "comparator": "eq",
+        "target": {
+          "kind": "boolean",
+          "value": true
+        }
+      }
+    },
+    {
+      "requirement_id": "ESI-10",
+      "label": "Contraindication and exception review",
+      "rationale": "Route potential contraindications and exception pathways to manual review.",
+      "severity": "blocking",
+      "applies_to": [
+        "other"
+      ],
+      "fact_keys": [
+        "esi_exception_present"
+      ],
+      "lookback": null,
+      "citation": {
+        "source_id": "LCD-L39036-V23",
+        "lcd_id": "L39036",
+        "mcd_version": 23,
+        "section": "Limitations 3, 4 and 14"
+      },
+      "predicate": {
+        "op": "compare",
+        "fact_key": "esi_exception_present",
+        "comparator": "eq",
+        "target": {
+          "kind": "boolean",
+          "value": false
+        }
+      },
+      "manual_when": {
+        "op": "compare",
+        "fact_key": "esi_exception_present",
+        "comparator": "eq",
+        "target": {
+          "kind": "boolean",
+          "value": true
+        }
+      }
+    },
+    {
+      "requirement_id": "ESI-11",
+      "label": "Repeat or prolonged treatment review",
+      "rationale": "Confirm distinct prior treatment, same-scale response and justified interval.",
+      "severity": "review",
+      "applies_to": [
+        "other"
+      ],
+      "fact_keys": [
+        "esi_repeat_context_reviewed"
+      ],
+      "lookback": null,
+      "citation": {
+        "source_id": "LCD-L39036-V23",
+        "lcd_id": "L39036",
+        "mcd_version": 23,
+        "section": "Coverage indications 6 and limitation 13"
+      },
+      "predicate": {
+        "op": "compare",
+        "fact_key": "esi_repeat_context_reviewed",
+        "comparator": "eq",
+        "target": {
+          "kind": "boolean",
+          "value": true
+        }
+      }
+    }
+  ]
+}

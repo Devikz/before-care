@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "synthetic": true,
+  "seed": 20261124,
+  "experiment_code": 4,
+  "cohort": {
+    "members": 80,
+    "visits_days_after_first": [0, 49, 110],
+    "enrollment_days": 28,
+    "start": "2026-10-12",
+    "forecast_weeks": 52
+  },
+  "parameter_uncertainty": {
+    "path_concentration": 180,
+    "rate_concentration": 120,
+    "paired_rate_copula_rho": 0.55
+  },
+  "event_uncertainty": {
+    "delay_log_sigma": [0.35, 0.28, 0.45],
+    "delay_minimum_days": [1, 1, 1],
+    "abandonment_probability_if_not_served": 0.55
+  },
+  "replications": {
+    "initial": 2000,
+    "increment": 1000,
+    "cap": 20000,
+    "maximum_total_receipts_mcse_cents_per_episode": 100,
+    "maximum_served_share_mcse": 0.005
+  },
+  "sobol": {
+    "base_draws": 256,
+    "resamples": 300,
+    "event_realizations": 3,
+    "tornado_quantiles": [0.10, 0.90]
+  }
+}

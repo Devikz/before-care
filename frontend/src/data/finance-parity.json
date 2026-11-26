@@ -1,0 +1,986 @@
+{
+  "estimates": [
+    {
+      "plan": "BC-DEMO-MA-A",
+      "deductible": 0,
+      "capacity": 0,
+      "assumptions": "reference",
+      "expected": {
+        "payer": 84196,
+        "patient": 0,
+        "payerPv": 83598,
+        "patientPv": 0,
+        "labor": 2103,
+        "contribution": 51197,
+        "receiptsLessLabor": 81495,
+        "served": 0.868
+      }
+    },
+    {
+      "plan": "BC-DEMO-MA-A",
+      "deductible": 0,
+      "capacity": 0,
+      "assumptions": "documentation-scenario",
+      "expected": {
+        "payer": 85651,
+        "patient": 0,
+        "payerPv": 85061,
+        "patientPv": 0,
+        "labor": 2553,
+        "contribution": 51679,
+        "receiptsLessLabor": 82507,
+        "served": 0.883
+      }
+    },
+    {
+      "plan": "BC-DEMO-MA-A",
+      "deductible": 0,
+      "capacity": 400000,
+      "assumptions": "reference",
+      "expected": {
+        "payer": 71567,
+        "patient": 7578,
+        "payerPv": 71058,
+        "patientPv": 7382,
+        "labor": 2103,
+        "contribution": 46039,
+        "receiptsLessLabor": 76337,
+        "served": 0.868
+      }
+    },
+    {
+      "plan": "BC-DEMO-MA-A",
+      "deductible": 0,
+      "capacity": 400000,
+      "assumptions": "documentation-scenario",
+      "expected": {
+        "payer": 72803,
+        "patient": 7709,
+        "payerPv": 72302,
+        "patientPv": 7512,
+        "labor": 2553,
+        "contribution": 46432,
+        "receiptsLessLabor": 77260,
+        "served": 0.883
+      }
+    },
+    {
+      "plan": "BC-DEMO-MA-A",
+      "deductible": 500,
+      "capacity": 100000,
+      "assumptions": "reference",
+      "expected": {
+        "payer": 71567,
+        "patient": 7578,
+        "payerPv": 71058,
+        "patientPv": 7382,
+        "labor": 2103,
+        "contribution": 46039,
+        "receiptsLessLabor": 76337,
+        "served": 0.868
+      }
+    },
+    {
+      "plan": "BC-DEMO-MA-A",
+      "deductible": 500,
+      "capacity": 100000,
+      "assumptions": "documentation-scenario",
+      "expected": {
+        "payer": 72803,
+        "patient": 7709,
+        "payerPv": 72302,
+        "patientPv": 7512,
+        "labor": 2553,
+        "contribution": 46432,
+        "receiptsLessLabor": 77260,
+        "served": 0.883
+      }
+    },
+    {
+      "plan": "BC-DEMO-MA-A",
+      "deductible": 20000,
+      "capacity": 5000,
+      "assumptions": "reference",
+      "expected": {
+        "payer": 79986,
+        "patient": 2526,
+        "payerPv": 79418,
+        "patientPv": 2461,
+        "labor": 2103,
+        "contribution": 49477,
+        "receiptsLessLabor": 79776,
+        "served": 0.868
+      }
+    },
+    {
+      "plan": "BC-DEMO-MA-A",
+      "deductible": 20000,
+      "capacity": 5000,
+      "assumptions": "documentation-scenario",
+      "expected": {
+        "payer": 81368,
+        "patient": 2570,
+        "payerPv": 80808,
+        "patientPv": 2504,
+        "labor": 2553,
+        "contribution": 49930,
+        "receiptsLessLabor": 80758,
+        "served": 0.883
+      }
+    },
+    {
+      "plan": "BC-DEMO-MA-A",
+      "deductible": 250000,
+      "capacity": 900000,
+      "assumptions": "reference",
+      "expected": {
+        "payer": 71567,
+        "patient": 7578,
+        "payerPv": 71058,
+        "patientPv": 7382,
+        "labor": 2103,
+        "contribution": 46039,
+        "receiptsLessLabor": 76337,
+        "served": 0.868
+      }
+    },
+    {
+      "plan": "BC-DEMO-MA-A",
+      "deductible": 250000,
+      "capacity": 900000,
+      "assumptions": "documentation-scenario",
+      "expected": {
+        "payer": 72803,
+        "patient": 7709,
+        "payerPv": 72302,
+        "patientPv": 7512,
+        "labor": 2553,
+        "contribution": 46432,
+        "receiptsLessLabor": 77260,
+        "served": 0.883
+      }
+    },
+    {
+      "plan": "BC-DEMO-MA-B",
+      "deductible": 0,
+      "capacity": 0,
+      "assumptions": "reference",
+      "expected": {
+        "payer": 84196,
+        "patient": 0,
+        "payerPv": 83598,
+        "patientPv": 0,
+        "labor": 2103,
+        "contribution": 51197,
+        "receiptsLessLabor": 81495,
+        "served": 0.868
+      }
+    },
+    {
+      "plan": "BC-DEMO-MA-B",
+      "deductible": 0,
+      "capacity": 0,
+      "assumptions": "documentation-scenario",
+      "expected": {
+        "payer": 85651,
+        "patient": 0,
+        "payerPv": 85061,
+        "patientPv": 0,
+        "labor": 2553,
+        "contribution": 51679,
+        "receiptsLessLabor": 82507,
+        "served": 0.883
+      }
+    },
+    {
+      "plan": "BC-DEMO-MA-B",
+      "deductible": 0,
+      "capacity": 400000,
+      "assumptions": "reference",
+      "expected": {
+        "payer": 67357,
+        "patient": 10104,
+        "payerPv": 66878,
+        "patientPv": 9843,
+        "labor": 2103,
+        "contribution": 44320,
+        "receiptsLessLabor": 74618,
+        "served": 0.868
+      }
+    },
+    {
+      "plan": "BC-DEMO-MA-B",
+      "deductible": 0,
+      "capacity": 400000,
+      "assumptions": "documentation-scenario",
+      "expected": {
+        "payer": 68521,
+        "patient": 10278,
+        "payerPv": 68048,
+        "patientPv": 10015,
+        "labor": 2553,
+        "contribution": 44682,
+        "receiptsLessLabor": 75511,
+        "served": 0.883
+      }
+    },
+    {
+      "plan": "BC-DEMO-MA-B",
+      "deductible": 500,
+      "capacity": 100000,
+      "assumptions": "reference",
+      "expected": {
+        "payer": 67020,
+        "patient": 10306,
+        "payerPv": 66544,
+        "patientPv": 10040,
+        "labor": 2103,
+        "contribution": 44183,
+        "receiptsLessLabor": 74481,
+        "served": 0.868
+      }
+    },
+    {
+      "plan": "BC-DEMO-MA-B",
+      "deductible": 500,
+      "capacity": 100000,
+      "assumptions": "documentation-scenario",
+      "expected": {
+        "payer": 68178,
+        "patient": 10484,
+        "payerPv": 67708,
+        "patientPv": 10216,
+        "labor": 2553,
+        "contribution": 44542,
+        "receiptsLessLabor": 75371,
+        "served": 0.883
+      }
+    },
+    {
+      "plan": "BC-DEMO-MA-B",
+      "deductible": 20000,
+      "capacity": 5000,
+      "assumptions": "reference",
+      "expected": {
+        "payer": 79986,
+        "patient": 2526,
+        "payerPv": 79418,
+        "patientPv": 2461,
+        "labor": 2103,
+        "contribution": 49477,
+        "receiptsLessLabor": 79776,
+        "served": 0.868
+      }
+    },
+    {
+      "plan": "BC-DEMO-MA-B",
+      "deductible": 20000,
+      "capacity": 5000,
+      "assumptions": "documentation-scenario",
+      "expected": {
+        "payer": 81368,
+        "patient": 2570,
+        "payerPv": 80808,
+        "patientPv": 2504,
+        "labor": 2553,
+        "contribution": 49930,
+        "receiptsLessLabor": 80758,
+        "served": 0.883
+      }
+    },
+    {
+      "plan": "BC-DEMO-MA-B",
+      "deductible": 250000,
+      "capacity": 900000,
+      "assumptions": "reference",
+      "expected": {
+        "payer": 0,
+        "patient": 50518,
+        "payerPv": 0,
+        "patientPv": 49216,
+        "labor": 2103,
+        "contribution": 16814,
+        "receiptsLessLabor": 47113,
+        "served": 0.868
+      }
+    },
+    {
+      "plan": "BC-DEMO-MA-B",
+      "deductible": 250000,
+      "capacity": 900000,
+      "assumptions": "documentation-scenario",
+      "expected": {
+        "payer": 0,
+        "patient": 51391,
+        "payerPv": 0,
+        "patientPv": 50077,
+        "labor": 2553,
+        "contribution": 16695,
+        "receiptsLessLabor": 47524,
+        "served": 0.883
+      }
+    }
+  ],
+  "allocations": [
+    {
+      "plan": "BC-DEMO-MA-A",
+      "deductible": 0,
+      "capacity": 0,
+      "allowed": 0,
+      "expected": {
+        "patient": 0,
+        "payer": 0,
+        "deductibleCredit": 0
+      }
+    },
+    {
+      "plan": "BC-DEMO-MA-A",
+      "deductible": 0,
+      "capacity": 0,
+      "allowed": 1,
+      "expected": {
+        "patient": 0,
+        "payer": 1,
+        "deductibleCredit": 0
+      }
+    },
+    {
+      "plan": "BC-DEMO-MA-A",
+      "deductible": 0,
+      "capacity": 0,
+      "allowed": 3,
+      "expected": {
+        "patient": 0,
+        "payer": 3,
+        "deductibleCredit": 0
+      }
+    },
+    {
+      "plan": "BC-DEMO-MA-A",
+      "deductible": 0,
+      "capacity": 0,
+      "allowed": 499,
+      "expected": {
+        "patient": 0,
+        "payer": 499,
+        "deductibleCredit": 0
+      }
+    },
+    {
+      "plan": "BC-DEMO-MA-A",
+      "deductible": 0,
+      "capacity": 0,
+      "allowed": 100000,
+      "expected": {
+        "patient": 0,
+        "payer": 100000,
+        "deductibleCredit": 0
+      }
+    },
+    {
+      "plan": "BC-DEMO-MA-A",
+      "deductible": 0,
+      "capacity": 0,
+      "allowed": 9007199254740991,
+      "expected": {
+        "patient": 0,
+        "payer": 9007199254740991,
+        "deductibleCredit": 0
+      }
+    },
+    {
+      "plan": "BC-DEMO-MA-A",
+      "deductible": 0,
+      "capacity": 400000,
+      "allowed": 0,
+      "expected": {
+        "patient": 0,
+        "payer": 0,
+        "deductibleCredit": 0
+      }
+    },
+    {
+      "plan": "BC-DEMO-MA-A",
+      "deductible": 0,
+      "capacity": 400000,
+      "allowed": 1,
+      "expected": {
+        "patient": 1,
+        "payer": 0,
+        "deductibleCredit": 0
+      }
+    },
+    {
+      "plan": "BC-DEMO-MA-A",
+      "deductible": 0,
+      "capacity": 400000,
+      "allowed": 3,
+      "expected": {
+        "patient": 3,
+        "payer": 0,
+        "deductibleCredit": 0
+      }
+    },
+    {
+      "plan": "BC-DEMO-MA-A",
+      "deductible": 0,
+      "capacity": 400000,
+      "allowed": 499,
+      "expected": {
+        "patient": 499,
+        "payer": 0,
+        "deductibleCredit": 0
+      }
+    },
+    {
+      "plan": "BC-DEMO-MA-A",
+      "deductible": 0,
+      "capacity": 400000,
+      "allowed": 100000,
+      "expected": {
+        "patient": 15000,
+        "payer": 85000,
+        "deductibleCredit": 0
+      }
+    },
+    {
+      "plan": "BC-DEMO-MA-A",
+      "deductible": 0,
+      "capacity": 400000,
+      "allowed": 9007199254740991,
+      "expected": {
+        "patient": 15000,
+        "payer": 9007199254725991,
+        "deductibleCredit": 0
+      }
+    },
+    {
+      "plan": "BC-DEMO-MA-A",
+      "deductible": 500,
+      "capacity": 100000,
+      "allowed": 0,
+      "expected": {
+        "patient": 0,
+        "payer": 0,
+        "deductibleCredit": 0
+      }
+    },
+    {
+      "plan": "BC-DEMO-MA-A",
+      "deductible": 500,
+      "capacity": 100000,
+      "allowed": 1,
+      "expected": {
+        "patient": 1,
+        "payer": 0,
+        "deductibleCredit": 0
+      }
+    },
+    {
+      "plan": "BC-DEMO-MA-A",
+      "deductible": 500,
+      "capacity": 100000,
+      "allowed": 3,
+      "expected": {
+        "patient": 3,
+        "payer": 0,
+        "deductibleCredit": 0
+      }
+    },
+    {
+      "plan": "BC-DEMO-MA-A",
+      "deductible": 500,
+      "capacity": 100000,
+      "allowed": 499,
+      "expected": {
+        "patient": 499,
+        "payer": 0,
+        "deductibleCredit": 0
+      }
+    },
+    {
+      "plan": "BC-DEMO-MA-A",
+      "deductible": 500,
+      "capacity": 100000,
+      "allowed": 100000,
+      "expected": {
+        "patient": 15000,
+        "payer": 85000,
+        "deductibleCredit": 0
+      }
+    },
+    {
+      "plan": "BC-DEMO-MA-A",
+      "deductible": 500,
+      "capacity": 100000,
+      "allowed": 9007199254740991,
+      "expected": {
+        "patient": 15000,
+        "payer": 9007199254725991,
+        "deductibleCredit": 0
+      }
+    },
+    {
+      "plan": "BC-DEMO-MA-A",
+      "deductible": 20000,
+      "capacity": 5000,
+      "allowed": 0,
+      "expected": {
+        "patient": 0,
+        "payer": 0,
+        "deductibleCredit": 0
+      }
+    },
+    {
+      "plan": "BC-DEMO-MA-A",
+      "deductible": 20000,
+      "capacity": 5000,
+      "allowed": 1,
+      "expected": {
+        "patient": 1,
+        "payer": 0,
+        "deductibleCredit": 0
+      }
+    },
+    {
+      "plan": "BC-DEMO-MA-A",
+      "deductible": 20000,
+      "capacity": 5000,
+      "allowed": 3,
+      "expected": {
+        "patient": 3,
+        "payer": 0,
+        "deductibleCredit": 0
+      }
+    },
+    {
+      "plan": "BC-DEMO-MA-A",
+      "deductible": 20000,
+      "capacity": 5000,
+      "allowed": 499,
+      "expected": {
+        "patient": 499,
+        "payer": 0,
+        "deductibleCredit": 0
+      }
+    },
+    {
+      "plan": "BC-DEMO-MA-A",
+      "deductible": 20000,
+      "capacity": 5000,
+      "allowed": 100000,
+      "expected": {
+        "patient": 5000,
+        "payer": 95000,
+        "deductibleCredit": 0
+      }
+    },
+    {
+      "plan": "BC-DEMO-MA-A",
+      "deductible": 20000,
+      "capacity": 5000,
+      "allowed": 9007199254740991,
+      "expected": {
+        "patient": 5000,
+        "payer": 9007199254735991,
+        "deductibleCredit": 0
+      }
+    },
+    {
+      "plan": "BC-DEMO-MA-A",
+      "deductible": 250000,
+      "capacity": 900000,
+      "allowed": 0,
+      "expected": {
+        "patient": 0,
+        "payer": 0,
+        "deductibleCredit": 0
+      }
+    },
+    {
+      "plan": "BC-DEMO-MA-A",
+      "deductible": 250000,
+      "capacity": 900000,
+      "allowed": 1,
+      "expected": {
+        "patient": 1,
+        "payer": 0,
+        "deductibleCredit": 0
+      }
+    },
+    {
+      "plan": "BC-DEMO-MA-A",
+      "deductible": 250000,
+      "capacity": 900000,
+      "allowed": 3,
+      "expected": {
+        "patient": 3,
+        "payer": 0,
+        "deductibleCredit": 0
+      }
+    },
+    {
+      "plan": "BC-DEMO-MA-A",
+      "deductible": 250000,
+      "capacity": 900000,
+      "allowed": 499,
+      "expected": {
+        "patient": 499,
+        "payer": 0,
+        "deductibleCredit": 0
+      }
+    },
+    {
+      "plan": "BC-DEMO-MA-A",
+      "deductible": 250000,
+      "capacity": 900000,
+      "allowed": 100000,
+      "expected": {
+        "patient": 15000,
+        "payer": 85000,
+        "deductibleCredit": 0
+      }
+    },
+    {
+      "plan": "BC-DEMO-MA-A",
+      "deductible": 250000,
+      "capacity": 900000,
+      "allowed": 9007199254740991,
+      "expected": {
+        "patient": 15000,
+        "payer": 9007199254725991,
+        "deductibleCredit": 0
+      }
+    },
+    {
+      "plan": "BC-DEMO-MA-B",
+      "deductible": 0,
+      "capacity": 0,
+      "allowed": 0,
+      "expected": {
+        "patient": 0,
+        "payer": 0,
+        "deductibleCredit": 0
+      }
+    },
+    {
+      "plan": "BC-DEMO-MA-B",
+      "deductible": 0,
+      "capacity": 0,
+      "allowed": 1,
+      "expected": {
+        "patient": 0,
+        "payer": 1,
+        "deductibleCredit": 0
+      }
+    },
+    {
+      "plan": "BC-DEMO-MA-B",
+      "deductible": 0,
+      "capacity": 0,
+      "allowed": 3,
+      "expected": {
+        "patient": 0,
+        "payer": 3,
+        "deductibleCredit": 0
+      }
+    },
+    {
+      "plan": "BC-DEMO-MA-B",
+      "deductible": 0,
+      "capacity": 0,
+      "allowed": 499,
+      "expected": {
+        "patient": 0,
+        "payer": 499,
+        "deductibleCredit": 0
+      }
+    },
+    {
+      "plan": "BC-DEMO-MA-B",
+      "deductible": 0,
+      "capacity": 0,
+      "allowed": 100000,
+      "expected": {
+        "patient": 0,
+        "payer": 100000,
+        "deductibleCredit": 0
+      }
+    },
+    {
+      "plan": "BC-DEMO-MA-B",
+      "deductible": 0,
+      "capacity": 0,
+      "allowed": 9007199254740991,
+      "expected": {
+        "patient": 0,
+        "payer": 9007199254740991,
+        "deductibleCredit": 0
+      }
+    },
+    {
+      "plan": "BC-DEMO-MA-B",
+      "deductible": 0,
+      "capacity": 400000,
+      "allowed": 0,
+      "expected": {
+        "patient": 0,
+        "payer": 0,
+        "deductibleCredit": 0
+      }
+    },
+    {
+      "plan": "BC-DEMO-MA-B",
+      "deductible": 0,
+      "capacity": 400000,
+      "allowed": 1,
+      "expected": {
+        "patient": 0,
+        "payer": 1,
+        "deductibleCredit": 0
+      }
+    },
+    {
+      "plan": "BC-DEMO-MA-B",
+      "deductible": 0,
+      "capacity": 400000,
+      "allowed": 3,
+      "expected": {
+        "patient": 1,
+        "payer": 2,
+        "deductibleCredit": 0
+      }
+    },
+    {
+      "plan": "BC-DEMO-MA-B",
+      "deductible": 0,
+      "capacity": 400000,
+      "allowed": 499,
+      "expected": {
+        "patient": 100,
+        "payer": 399,
+        "deductibleCredit": 0
+      }
+    },
+    {
+      "plan": "BC-DEMO-MA-B",
+      "deductible": 0,
+      "capacity": 400000,
+      "allowed": 100000,
+      "expected": {
+        "patient": 20000,
+        "payer": 80000,
+        "deductibleCredit": 0
+      }
+    },
+    {
+      "plan": "BC-DEMO-MA-B",
+      "deductible": 0,
+      "capacity": 400000,
+      "allowed": 9007199254740991,
+      "expected": {
+        "patient": 400000,
+        "payer": 9007199254340991,
+        "deductibleCredit": 0
+      }
+    },
+    {
+      "plan": "BC-DEMO-MA-B",
+      "deductible": 500,
+      "capacity": 100000,
+      "allowed": 0,
+      "expected": {
+        "patient": 0,
+        "payer": 0,
+        "deductibleCredit": 0
+      }
+    },
+    {
+      "plan": "BC-DEMO-MA-B",
+      "deductible": 500,
+      "capacity": 100000,
+      "allowed": 1,
+      "expected": {
+        "patient": 1,
+        "payer": 0,
+        "deductibleCredit": 1
+      }
+    },
+    {
+      "plan": "BC-DEMO-MA-B",
+      "deductible": 500,
+      "capacity": 100000,
+      "allowed": 3,
+      "expected": {
+        "patient": 3,
+        "payer": 0,
+        "deductibleCredit": 3
+      }
+    },
+    {
+      "plan": "BC-DEMO-MA-B",
+      "deductible": 500,
+      "capacity": 100000,
+      "allowed": 499,
+      "expected": {
+        "patient": 499,
+        "payer": 0,
+        "deductibleCredit": 499
+      }
+    },
+    {
+      "plan": "BC-DEMO-MA-B",
+      "deductible": 500,
+      "capacity": 100000,
+      "allowed": 100000,
+      "expected": {
+        "patient": 20400,
+        "payer": 79600,
+        "deductibleCredit": 500
+      }
+    },
+    {
+      "plan": "BC-DEMO-MA-B",
+      "deductible": 500,
+      "capacity": 100000,
+      "allowed": 9007199254740991,
+      "expected": {
+        "patient": 100000,
+        "payer": 9007199254640991,
+        "deductibleCredit": 500
+      }
+    },
+    {
+      "plan": "BC-DEMO-MA-B",
+      "deductible": 20000,
+      "capacity": 5000,
+      "allowed": 0,
+      "expected": {
+        "patient": 0,
+        "payer": 0,
+        "deductibleCredit": 0
+      }
+    },
+    {
+      "plan": "BC-DEMO-MA-B",
+      "deductible": 20000,
+      "capacity": 5000,
+      "allowed": 1,
+      "expected": {
+        "patient": 1,
+        "payer": 0,
+        "deductibleCredit": 1
+      }
+    },
+    {
+      "plan": "BC-DEMO-MA-B",
+      "deductible": 20000,
+      "capacity": 5000,
+      "allowed": 3,
+      "expected": {
+        "patient": 3,
+        "payer": 0,
+        "deductibleCredit": 3
+      }
+    },
+    {
+      "plan": "BC-DEMO-MA-B",
+      "deductible": 20000,
+      "capacity": 5000,
+      "allowed": 499,
+      "expected": {
+        "patient": 499,
+        "payer": 0,
+        "deductibleCredit": 499
+      }
+    },
+    {
+      "plan": "BC-DEMO-MA-B",
+      "deductible": 20000,
+      "capacity": 5000,
+      "allowed": 100000,
+      "expected": {
+        "patient": 5000,
+        "payer": 95000,
+        "deductibleCredit": 5000
+      }
+    },
+    {
+      "plan": "BC-DEMO-MA-B",
+      "deductible": 20000,
+      "capacity": 5000,
+      "allowed": 9007199254740991,
+      "expected": {
+        "patient": 5000,
+        "payer": 9007199254735991,
+        "deductibleCredit": 5000
+      }
+    },
+    {
+      "plan": "BC-DEMO-MA-B",
+      "deductible": 250000,
+      "capacity": 900000,
+      "allowed": 0,
+      "expected": {
+        "patient": 0,
+        "payer": 0,
+        "deductibleCredit": 0
+      }
+    },
+    {
+      "plan": "BC-DEMO-MA-B",
+      "deductible": 250000,
+      "capacity": 900000,
+      "allowed": 1,
+      "expected": {
+        "patient": 1,
+        "payer": 0,
+        "deductibleCredit": 1
+      }
+    },
+    {
+      "plan": "BC-DEMO-MA-B",
+      "deductible": 250000,
+      "capacity": 900000,
+      "allowed": 3,
+      "expected": {
+        "patient": 3,
+        "payer": 0,
+        "deductibleCredit": 3
+      }
+    },
+    {
+      "plan": "BC-DEMO-MA-B",
+      "deductible": 250000,
+      "capacity": 900000,
+      "allowed": 499,
+      "expected": {
+        "patient": 499,
+        "payer": 0,
+        "deductibleCredit": 499
+      }
+    },
+    {
+      "plan": "BC-DEMO-MA-B",
+      "deductible": 250000,
+      "capacity": 900000,
+      "allowed": 100000,
+      "expected": {
+        "patient": 100000,
+        "payer": 0,
+        "deductibleCredit": 100000
+      }
+    },
+    {
+      "plan": "BC-DEMO-MA-B",
+      "deductible": 250000,
+      "capacity": 900000,
+      "allowed": 9007199254740991,
+      "expected": {
+        "patient": 900000,
+        "payer": 9007199253840991,
+        "deductibleCredit": 250000
+      }
+    }
+  ]
+}

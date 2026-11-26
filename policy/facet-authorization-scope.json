@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "synthetic": true,
+  "effective_from": "2025-07-17",
+  "effective_to_exclusive": null,
+  "payer_id": "BC-DEMO-MA",
+  "plan_ids": ["BC-DEMO-MA-A", "BC-DEMO-MA-B"],
+  "jurisdiction": "US-NY-JK",
+  "site": "hospital_outpatient",
+  "benefit_category": "FACET-OPD-IN-NETWORK",
+  "services": [
+    {
+      "service_id": "PROC-LUMBAR-MBB",
+      "phases": ["diagnostic_initial", "diagnostic_confirmatory"],
+      "authorization_required": true
+    },
+    {
+      "service_id": "PROC-LUMBAR-RFA",
+      "phases": ["ablation_initial", "ablation_repeat"],
+      "authorization_required": true
+    }
+  ]
+}

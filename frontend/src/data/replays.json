@@ -1,0 +1,4675 @@
+{
+  "schemaVersion": 1,
+  "synthetic": true,
+  "cases": [
+    {
+      "id": "BC-1024",
+      "title": "Documentation gap",
+      "procedure": "Lumbar radiofrequency ablation",
+      "site": "Hospital outpatient",
+      "urgency": "routine",
+      "variant": "ambiguous",
+      "focus": "FCT-13",
+      "intendedDate": "2026-11-19",
+      "unitsPerformed": 1,
+      "initialAppointment": null,
+      "status": "REQUIREMENTS_RESOLVED",
+      "plan": "Demo MA · Fixed copay",
+      "policy": "2026.1",
+      "policySource": 59,
+      "baseline": {
+        "route": "evidence_review",
+        "met": 11,
+        "total": 12,
+        "basisPoints": 9167,
+        "documents": [
+          {
+            "documentId": "DOC-BC-1024",
+            "version": 1,
+            "text": "The current lumbar symptoms are moderate and axial.\nThe ODI entry documents difficulty standing.\nThe same symptom has persisted for five months.\nThe tolerated exercise course gave no lasting relief.\nReview finds no untreated radiculopathy.\nReview finds no neurogenic claudication.\nExam and imaging identify no competing explanation.\nIndex pain is documented with the NRS scale.\nRequested facility procedure uses fluoroscopy.\nThe plan names the lumbar region alone.\nThe requested target is right L4-L5 only.\nFacility roster confirms outpatient credentials.\nThe intake review records no additional procedure circumstances.\nThe original workup compares the diagnostic ratings on NRS.\nThe signed baseline assessment includes the disability inventory.\nThe reconciled regional history shows no prior ablation.\nMBB-A at right L4-L5 was completed.\nMBB-A at right L4-L5 matches the current target.\nMBB-A at right L4-L5 recorded duration consistent with the agent.\nMBB-A at right L4-L5 used NRS both times.\nThe procedural review linked MBB-A at right L4-L5 to the qualifying workup.\nFirst block diary records 85% index relief.\nMBB-B at right L4-L5 was completed.\nMBB-B at right L4-L5 matches the current target.\nMBB-B at right L4-L5 recorded duration consistent with the agent.\nMBB-B at right L4-L5 used NRS both times.\nThe procedural review linked MBB-B at right L4-L5 to the qualifying workup.\nFollow-up estimates about 70–80% relief.",
+            "recorded": "2026-11-10",
+            "authorRole": "Clinician",
+            "facts": [
+              {
+                "id": "FACT-BC-1024-001",
+                "key": "moderate_axial_lumbar_pain",
+                "quote": "The current lumbar symptoms are moderate and axial.",
+                "start": 0,
+                "end": 51
+              },
+              {
+                "id": "FACT-BC-1024-002",
+                "key": "functional_deficit_documented",
+                "quote": "The ODI entry documents difficulty standing.",
+                "start": 52,
+                "end": 96
+              },
+              {
+                "id": "FACT-BC-1024-003",
+                "key": "pain_duration",
+                "quote": "The same symptom has persisted for five months.",
+                "start": 97,
+                "end": 144
+              },
+              {
+                "id": "FACT-BC-1024-004",
+                "key": "conservative_care_failed",
+                "quote": "The tolerated exercise course gave no lasting relief.",
+                "start": 145,
+                "end": 198
+              },
+              {
+                "id": "FACT-BC-1024-005",
+                "key": "no_untreated_radiculopathy",
+                "quote": "Review finds no untreated radiculopathy.",
+                "start": 199,
+                "end": 239
+              },
+              {
+                "id": "FACT-BC-1024-006",
+                "key": "no_neurogenic_claudication",
+                "quote": "Review finds no neurogenic claudication.",
+                "start": 240,
+                "end": 280
+              },
+              {
+                "id": "FACT-BC-1024-007",
+                "key": "alternative_cause_absent",
+                "quote": "Exam and imaging identify no competing explanation.",
+                "start": 281,
+                "end": 332
+              },
+              {
+                "id": "FACT-BC-1024-008",
+                "key": "baseline_pain_measure_documented",
+                "quote": "Index pain is documented with the NRS scale.",
+                "start": 333,
+                "end": 377
+              },
+              {
+                "id": "FACT-BC-1024-009",
+                "key": "guidance_modality",
+                "quote": "Requested facility procedure uses fluoroscopy.",
+                "start": 378,
+                "end": 424
+              },
+              {
+                "id": "FACT-BC-1024-010",
+                "key": "regions_count",
+                "quote": "The plan names the lumbar region alone.",
+                "start": 425,
+                "end": 464
+              },
+              {
+                "id": "FACT-BC-1024-011",
+                "key": "lumbar_levels_count",
+                "quote": "The requested target is right L4-L5 only.",
+                "start": 465,
+                "end": 506
+              },
+              {
+                "id": "FACT-BC-1024-012",
+                "key": "provider_credential_verified",
+                "quote": "Facility roster confirms outpatient credentials.",
+                "start": 507,
+                "end": 555
+              },
+              {
+                "id": "FACT-BC-1024-013",
+                "key": "case_exception_present",
+                "quote": "The intake review records no additional procedure circumstances.",
+                "start": 556,
+                "end": 620
+              },
+              {
+                "id": "FACT-BC-1024-014",
+                "key": "same_diagnostic_pain_scale",
+                "quote": "The original workup compares the diagnostic ratings on NRS.",
+                "start": 621,
+                "end": 680
+              },
+              {
+                "id": "FACT-BC-1024-015",
+                "key": "baseline_disability_documented",
+                "quote": "The signed baseline assessment includes the disability inventory.",
+                "start": 681,
+                "end": 746
+              },
+              {
+                "id": "FACT-BC-1024-016",
+                "key": "ablation_history_complete",
+                "quote": "The reconciled regional history shows no prior ablation.",
+                "start": 747,
+                "end": 803
+              },
+              {
+                "id": "FACT-BC-1024-017",
+                "key": "diagnostic_session",
+                "quote": "MBB-A at right L4-L5 was completed.",
+                "start": 804,
+                "end": 839
+              },
+              {
+                "id": "FACT-BC-1024-018",
+                "key": "first_block_matches_target",
+                "quote": "MBB-A at right L4-L5 matches the current target.",
+                "start": 840,
+                "end": 888
+              },
+              {
+                "id": "FACT-BC-1024-019",
+                "key": "duration_consistent",
+                "quote": "MBB-A at right L4-L5 recorded duration consistent with the agent.",
+                "start": 889,
+                "end": 954
+              },
+              {
+                "id": "FACT-BC-1024-020",
+                "key": "same_diagnostic_pain_scale",
+                "quote": "MBB-A at right L4-L5 used NRS both times.",
+                "start": 955,
+                "end": 996
+              },
+              {
+                "id": "FACT-BC-1024-021",
+                "key": "qualifying_block",
+                "quote": "The procedural review linked MBB-A at right L4-L5 to the qualifying workup.",
+                "start": 997,
+                "end": 1072
+              },
+              {
+                "id": "FACT-BC-1024-022",
+                "key": "relief_bps",
+                "quote": "First block diary records 85% index relief.",
+                "start": 1073,
+                "end": 1116
+              },
+              {
+                "id": "FACT-BC-1024-023",
+                "key": "diagnostic_session",
+                "quote": "MBB-B at right L4-L5 was completed.",
+                "start": 1117,
+                "end": 1152
+              },
+              {
+                "id": "FACT-BC-1024-024",
+                "key": "first_block_matches_target",
+                "quote": "MBB-B at right L4-L5 matches the current target.",
+                "start": 1153,
+                "end": 1201
+              },
+              {
+                "id": "FACT-BC-1024-025",
+                "key": "duration_consistent",
+                "quote": "MBB-B at right L4-L5 recorded duration consistent with the agent.",
+                "start": 1202,
+                "end": 1267
+              },
+              {
+                "id": "FACT-BC-1024-026",
+                "key": "same_diagnostic_pain_scale",
+                "quote": "MBB-B at right L4-L5 used NRS both times.",
+                "start": 1268,
+                "end": 1309
+              },
+              {
+                "id": "FACT-BC-1024-027",
+                "key": "qualifying_block",
+                "quote": "The procedural review linked MBB-B at right L4-L5 to the qualifying workup.",
+                "start": 1310,
+                "end": 1385
+              },
+              {
+                "id": "FACT-BC-1024-028",
+                "key": "relief_bps",
+                "quote": "Follow-up estimates about 70–80% relief.",
+                "start": 1386,
+                "end": 1426
+              }
+            ]
+          }
+        ],
+        "requirements": [
+          {
+            "id": "FCT-01",
+            "label": "Pain and functional measure",
+            "status": "met",
+            "evidenceIds": [
+              "FACT-BC-1024-001",
+              "FACT-BC-1024-002"
+            ],
+            "manual": false
+          },
+          {
+            "id": "FCT-02",
+            "label": "Symptom history",
+            "status": "met",
+            "evidenceIds": [
+              "FACT-BC-1024-003"
+            ],
+            "manual": false
+          },
+          {
+            "id": "FCT-03",
+            "label": "Response to conservative care",
+            "status": "met",
+            "evidenceIds": [
+              "FACT-BC-1024-004"
+            ],
+            "manual": false
+          },
+          {
+            "id": "FCT-04",
+            "label": "Neurologic assessment",
+            "status": "met",
+            "evidenceIds": [
+              "FACT-BC-1024-005",
+              "FACT-BC-1024-006"
+            ],
+            "manual": false
+          },
+          {
+            "id": "FCT-05",
+            "label": "Other explanations for the index complaint",
+            "status": "met",
+            "evidenceIds": [
+              "FACT-BC-1024-007"
+            ],
+            "manual": false
+          },
+          {
+            "id": "FCT-06",
+            "label": "Measurement documentation",
+            "status": "met",
+            "evidenceIds": [
+              "FACT-BC-1024-008",
+              "FACT-BC-1024-014",
+              "FACT-BC-1024-015",
+              "FACT-BC-1024-020",
+              "FACT-BC-1024-026"
+            ],
+            "manual": false
+          },
+          {
+            "id": "FCT-07",
+            "label": "Image guidance",
+            "status": "met",
+            "evidenceIds": [
+              "FACT-BC-1024-009"
+            ],
+            "manual": false
+          },
+          {
+            "id": "FCT-08",
+            "label": "Spinal region and levels",
+            "status": "met",
+            "evidenceIds": [
+              "FACT-BC-1024-010",
+              "FACT-BC-1024-011"
+            ],
+            "manual": false
+          },
+          {
+            "id": "FCT-13",
+            "label": "Qualifying diagnostic records",
+            "status": "ambiguous",
+            "evidenceIds": [
+              "FACT-BC-1024-017",
+              "FACT-BC-1024-018",
+              "FACT-BC-1024-019",
+              "FACT-BC-1024-020",
+              "FACT-BC-1024-021",
+              "FACT-BC-1024-022",
+              "FACT-BC-1024-023",
+              "FACT-BC-1024-024",
+              "FACT-BC-1024-025",
+              "FACT-BC-1024-026",
+              "FACT-BC-1024-027",
+              "FACT-BC-1024-028"
+            ],
+            "manual": false
+          },
+          {
+            "id": "FCT-15",
+            "label": "Regional ablation session history",
+            "status": "met",
+            "evidenceIds": [
+              "FACT-BC-1024-016"
+            ],
+            "manual": false
+          },
+          {
+            "id": "FCT-17",
+            "label": "Outpatient credentials",
+            "status": "met",
+            "evidenceIds": [
+              "FACT-BC-1024-012"
+            ],
+            "manual": false
+          },
+          {
+            "id": "FCT-18",
+            "label": "Additional circumstances",
+            "status": "met",
+            "evidenceIds": [
+              "FACT-BC-1024-013"
+            ],
+            "manual": false
+          }
+        ]
+      },
+      "revised": {
+        "route": "ready",
+        "met": 12,
+        "total": 12,
+        "basisPoints": 10000,
+        "documents": [
+          {
+            "documentId": "DOC-BC-1024",
+            "version": 1,
+            "text": "The current lumbar symptoms are moderate and axial.\nThe ODI entry documents difficulty standing.\nThe same symptom has persisted for five months.\nThe tolerated exercise course gave no lasting relief.\nReview finds no untreated radiculopathy.\nReview finds no neurogenic claudication.\nExam and imaging identify no competing explanation.\nIndex pain is documented with the NRS scale.\nRequested facility procedure uses fluoroscopy.\nThe plan names the lumbar region alone.\nThe requested target is right L4-L5 only.\nFacility roster confirms outpatient credentials.\nThe intake review records no additional procedure circumstances.\nThe original workup compares the diagnostic ratings on NRS.\nThe signed baseline assessment includes the disability inventory.\nThe reconciled regional history shows no prior ablation.\nMBB-A at right L4-L5 was completed.\nMBB-A at right L4-L5 matches the current target.\nMBB-A at right L4-L5 recorded duration consistent with the agent.\nMBB-A at right L4-L5 used NRS both times.\nThe procedural review linked MBB-A at right L4-L5 to the qualifying workup.\nFirst block diary records 85% index relief.\nMBB-B at right L4-L5 was completed.\nMBB-B at right L4-L5 matches the current target.\nMBB-B at right L4-L5 recorded duration consistent with the agent.\nMBB-B at right L4-L5 used NRS both times.\nThe procedural review linked MBB-B at right L4-L5 to the qualifying workup.\nFollow-up estimates about 70–80% relief.",
+            "recorded": "2026-11-10",
+            "authorRole": "Clinician",
+            "facts": [
+              {
+                "id": "FACT-BC-1024-001",
+                "key": "moderate_axial_lumbar_pain",
+                "quote": "The current lumbar symptoms are moderate and axial.",
+                "start": 0,
+                "end": 51
+              },
+              {
+                "id": "FACT-BC-1024-002",
+                "key": "functional_deficit_documented",
+                "quote": "The ODI entry documents difficulty standing.",
+                "start": 52,
+                "end": 96
+              },
+              {
+                "id": "FACT-BC-1024-003",
+                "key": "pain_duration",
+                "quote": "The same symptom has persisted for five months.",
+                "start": 97,
+                "end": 144
+              },
+              {
+                "id": "FACT-BC-1024-004",
+                "key": "conservative_care_failed",
+                "quote": "The tolerated exercise course gave no lasting relief.",
+                "start": 145,
+                "end": 198
+              },
+              {
+                "id": "FACT-BC-1024-005",
+                "key": "no_untreated_radiculopathy",
+                "quote": "Review finds no untreated radiculopathy.",
+                "start": 199,
+                "end": 239
+              },
+              {
+                "id": "FACT-BC-1024-006",
+                "key": "no_neurogenic_claudication",
+                "quote": "Review finds no neurogenic claudication.",
+                "start": 240,
+                "end": 280
+              },
+              {
+                "id": "FACT-BC-1024-007",
+                "key": "alternative_cause_absent",
+                "quote": "Exam and imaging identify no competing explanation.",
+                "start": 281,
+                "end": 332
+              },
+              {
+                "id": "FACT-BC-1024-008",
+                "key": "baseline_pain_measure_documented",
+                "quote": "Index pain is documented with the NRS scale.",
+                "start": 333,
+                "end": 377
+              },
+              {
+                "id": "FACT-BC-1024-009",
+                "key": "guidance_modality",
+                "quote": "Requested facility procedure uses fluoroscopy.",
+                "start": 378,
+                "end": 424
+              },
+              {
+                "id": "FACT-BC-1024-010",
+                "key": "regions_count",
+                "quote": "The plan names the lumbar region alone.",
+                "start": 425,
+                "end": 464
+              },
+              {
+                "id": "FACT-BC-1024-011",
+                "key": "lumbar_levels_count",
+                "quote": "The requested target is right L4-L5 only.",
+                "start": 465,
+                "end": 506
+              },
+              {
+                "id": "FACT-BC-1024-012",
+                "key": "provider_credential_verified",
+                "quote": "Facility roster confirms outpatient credentials.",
+                "start": 507,
+                "end": 555
+              },
+              {
+                "id": "FACT-BC-1024-013",
+                "key": "case_exception_present",
+                "quote": "The intake review records no additional procedure circumstances.",
+                "start": 556,
+                "end": 620
+              },
+              {
+                "id": "FACT-BC-1024-014",
+                "key": "same_diagnostic_pain_scale",
+                "quote": "The original workup compares the diagnostic ratings on NRS.",
+                "start": 621,
+                "end": 680
+              },
+              {
+                "id": "FACT-BC-1024-015",
+                "key": "baseline_disability_documented",
+                "quote": "The signed baseline assessment includes the disability inventory.",
+                "start": 681,
+                "end": 746
+              },
+              {
+                "id": "FACT-BC-1024-016",
+                "key": "ablation_history_complete",
+                "quote": "The reconciled regional history shows no prior ablation.",
+                "start": 747,
+                "end": 803
+              },
+              {
+                "id": "FACT-BC-1024-017",
+                "key": "diagnostic_session",
+                "quote": "MBB-A at right L4-L5 was completed.",
+                "start": 804,
+                "end": 839
+              },
+              {
+                "id": "FACT-BC-1024-018",
+                "key": "first_block_matches_target",
+                "quote": "MBB-A at right L4-L5 matches the current target.",
+                "start": 840,
+                "end": 888
+              },
+              {
+                "id": "FACT-BC-1024-019",
+                "key": "duration_consistent",
+                "quote": "MBB-A at right L4-L5 recorded duration consistent with the agent.",
+                "start": 889,
+                "end": 954
+              },
+              {
+                "id": "FACT-BC-1024-020",
+                "key": "same_diagnostic_pain_scale",
+                "quote": "MBB-A at right L4-L5 used NRS both times.",
+                "start": 955,
+                "end": 996
+              },
+              {
+                "id": "FACT-BC-1024-021",
+                "key": "qualifying_block",
+                "quote": "The procedural review linked MBB-A at right L4-L5 to the qualifying workup.",
+                "start": 997,
+                "end": 1072
+              },
+              {
+                "id": "FACT-BC-1024-022",
+                "key": "relief_bps",
+                "quote": "First block diary records 85% index relief.",
+                "start": 1073,
+                "end": 1116
+              },
+              {
+                "id": "FACT-BC-1024-023",
+                "key": "diagnostic_session",
+                "quote": "MBB-B at right L4-L5 was completed.",
+                "start": 1117,
+                "end": 1152
+              },
+              {
+                "id": "FACT-BC-1024-024",
+                "key": "first_block_matches_target",
+                "quote": "MBB-B at right L4-L5 matches the current target.",
+                "start": 1153,
+                "end": 1201
+              },
+              {
+                "id": "FACT-BC-1024-025",
+                "key": "duration_consistent",
+                "quote": "MBB-B at right L4-L5 recorded duration consistent with the agent.",
+                "start": 1202,
+                "end": 1267
+              },
+              {
+                "id": "FACT-BC-1024-026",
+                "key": "same_diagnostic_pain_scale",
+                "quote": "MBB-B at right L4-L5 used NRS both times.",
+                "start": 1268,
+                "end": 1309
+              },
+              {
+                "id": "FACT-BC-1024-027",
+                "key": "qualifying_block",
+                "quote": "The procedural review linked MBB-B at right L4-L5 to the qualifying workup.",
+                "start": 1310,
+                "end": 1385
+              },
+              {
+                "id": "FACT-BC-1024-028",
+                "key": "relief_bps",
+                "quote": "Follow-up estimates about 70–80% relief.",
+                "start": 1386,
+                "end": 1426
+              }
+            ]
+          },
+          {
+            "documentId": "DOC-BC-1024-DIARY",
+            "version": 1,
+            "text": "Existing same-scale diary records 88% index relief.",
+            "recorded": "2026-11-10",
+            "authorRole": "Clinician",
+            "facts": [
+              {
+                "id": "FACT-BC-1024-DIARY-001",
+                "key": "relief_bps",
+                "quote": "Existing same-scale diary records 88% index relief.",
+                "start": 0,
+                "end": 51
+              }
+            ]
+          }
+        ],
+        "requirements": [
+          {
+            "id": "FCT-01",
+            "label": "Pain and functional measure",
+            "status": "met",
+            "evidenceIds": [
+              "FACT-BC-1024-001",
+              "FACT-BC-1024-002"
+            ],
+            "manual": false
+          },
+          {
+            "id": "FCT-02",
+            "label": "Symptom history",
+            "status": "met",
+            "evidenceIds": [
+              "FACT-BC-1024-003"
+            ],
+            "manual": false
+          },
+          {
+            "id": "FCT-03",
+            "label": "Response to conservative care",
+            "status": "met",
+            "evidenceIds": [
+              "FACT-BC-1024-004"
+            ],
+            "manual": false
+          },
+          {
+            "id": "FCT-04",
+            "label": "Neurologic assessment",
+            "status": "met",
+            "evidenceIds": [
+              "FACT-BC-1024-005",
+              "FACT-BC-1024-006"
+            ],
+            "manual": false
+          },
+          {
+            "id": "FCT-05",
+            "label": "Other explanations for the index complaint",
+            "status": "met",
+            "evidenceIds": [
+              "FACT-BC-1024-007"
+            ],
+            "manual": false
+          },
+          {
+            "id": "FCT-06",
+            "label": "Measurement documentation",
+            "status": "met",
+            "evidenceIds": [
+              "FACT-BC-1024-008",
+              "FACT-BC-1024-014",
+              "FACT-BC-1024-015",
+              "FACT-BC-1024-020",
+              "FACT-BC-1024-026"
+            ],
+            "manual": false
+          },
+          {
+            "id": "FCT-07",
+            "label": "Image guidance",
+            "status": "met",
+            "evidenceIds": [
+              "FACT-BC-1024-009"
+            ],
+            "manual": false
+          },
+          {
+            "id": "FCT-08",
+            "label": "Spinal region and levels",
+            "status": "met",
+            "evidenceIds": [
+              "FACT-BC-1024-010",
+              "FACT-BC-1024-011"
+            ],
+            "manual": false
+          },
+          {
+            "id": "FCT-13",
+            "label": "Qualifying diagnostic records",
+            "status": "met",
+            "evidenceIds": [
+              "FACT-BC-1024-017",
+              "FACT-BC-1024-018",
+              "FACT-BC-1024-019",
+              "FACT-BC-1024-020",
+              "FACT-BC-1024-021",
+              "FACT-BC-1024-022",
+              "FACT-BC-1024-023",
+              "FACT-BC-1024-024",
+              "FACT-BC-1024-025",
+              "FACT-BC-1024-026",
+              "FACT-BC-1024-027",
+              "FACT-BC-1024-DIARY-001"
+            ],
+            "manual": false
+          },
+          {
+            "id": "FCT-15",
+            "label": "Regional ablation session history",
+            "status": "met",
+            "evidenceIds": [
+              "FACT-BC-1024-016"
+            ],
+            "manual": false
+          },
+          {
+            "id": "FCT-17",
+            "label": "Outpatient credentials",
+            "status": "met",
+            "evidenceIds": [
+              "FACT-BC-1024-012"
+            ],
+            "manual": false
+          },
+          {
+            "id": "FCT-18",
+            "label": "Additional circumstances",
+            "status": "met",
+            "evidenceIds": [
+              "FACT-BC-1024-013"
+            ],
+            "manual": false
+          }
+        ]
+      },
+      "payloadHash": "f6965c814d2df843b2bbca79466de335b1e8d3d4e8547e23baa5c1c737b7b260",
+      "authorization": {
+        "synthetic": true,
+        "authorization_id": "DEMO-AUTH-072300B29ED544B92AB5",
+        "case_id": "BC-1024",
+        "draft_version": 1,
+        "plan_id": "BC-DEMO-MA-A",
+        "payer_id": "BC-DEMO-MA",
+        "service": {
+          "member_id": "SYN-BC-1024",
+          "coverage_id": "COVERAGE-BC-1024",
+          "service_id": "PROC-LUMBAR-RFA",
+          "site": "hospital_outpatient",
+          "laterality": "right",
+          "levels": [
+            "L4-L5"
+          ],
+          "units": 1,
+          "rendering_provider_id": "SYN-PROVIDER-1"
+        },
+        "valid_from": "2026-11-12",
+        "valid_through": "2026-12-19",
+        "provider_specific": true
+      }
+    },
+    {
+      "id": "BC-1027",
+      "title": "Complete documentation",
+      "procedure": "Lumbar medial branch block",
+      "site": "Hospital outpatient",
+      "urgency": "routine",
+      "variant": "ready",
+      "focus": "FCT-09",
+      "intendedDate": "2026-11-19",
+      "unitsPerformed": 1,
+      "initialAppointment": null,
+      "status": "REQUIREMENTS_RESOLVED",
+      "plan": "Demo MA · Fixed copay",
+      "policy": "2026.1",
+      "policySource": 59,
+      "baseline": {
+        "route": "ready",
+        "met": 12,
+        "total": 12,
+        "basisPoints": 10000,
+        "documents": [
+          {
+            "documentId": "DOC-BC-1027",
+            "version": 1,
+            "text": "The current lumbar symptoms are moderate and axial.\nThe ODI entry documents difficulty standing.\nThe same symptom has persisted for five months.\nThe tolerated exercise course gave no lasting relief.\nReview finds no untreated radiculopathy.\nReview finds no neurogenic claudication.\nExam and imaging identify no competing explanation.\nIndex pain is documented with the NRS scale.\nRequested workup has no prior rating pair to compare.\nNo additional baseline disability assessment is due for this review.\nRequested facility procedure uses fluoroscopy.\nThe plan names the lumbar region alone.\nThe requested target is right L4-L5 only.\nFacility roster confirms outpatient credentials.\nThe intake review records no additional procedure circumstances.\nThe requested medial branch block is diagnostic.\nThe original order documents the downstream pathway.\nThe regional diagnostic history is reconciled.",
+            "recorded": "2026-11-10",
+            "authorRole": "Clinician",
+            "facts": [
+              {
+                "id": "FACT-BC-1027-001",
+                "key": "moderate_axial_lumbar_pain",
+                "quote": "The current lumbar symptoms are moderate and axial.",
+                "start": 0,
+                "end": 51
+              },
+              {
+                "id": "FACT-BC-1027-002",
+                "key": "functional_deficit_documented",
+                "quote": "The ODI entry documents difficulty standing.",
+                "start": 52,
+                "end": 96
+              },
+              {
+                "id": "FACT-BC-1027-003",
+                "key": "pain_duration",
+                "quote": "The same symptom has persisted for five months.",
+                "start": 97,
+                "end": 144
+              },
+              {
+                "id": "FACT-BC-1027-004",
+                "key": "conservative_care_failed",
+                "quote": "The tolerated exercise course gave no lasting relief.",
+                "start": 145,
+                "end": 198
+              },
+              {
+                "id": "FACT-BC-1027-005",
+                "key": "no_untreated_radiculopathy",
+                "quote": "Review finds no untreated radiculopathy.",
+                "start": 199,
+                "end": 239
+              },
+              {
+                "id": "FACT-BC-1027-006",
+                "key": "no_neurogenic_claudication",
+                "quote": "Review finds no neurogenic claudication.",
+                "start": 240,
+                "end": 280
+              },
+              {
+                "id": "FACT-BC-1027-007",
+                "key": "alternative_cause_absent",
+                "quote": "Exam and imaging identify no competing explanation.",
+                "start": 281,
+                "end": 332
+              },
+              {
+                "id": "FACT-BC-1027-008",
+                "key": "baseline_pain_measure_documented",
+                "quote": "Index pain is documented with the NRS scale.",
+                "start": 333,
+                "end": 377
+              },
+              {
+                "id": "FACT-BC-1027-009",
+                "key": "diagnostic_measure_comparison_required",
+                "quote": "Requested workup has no prior rating pair to compare.",
+                "start": 378,
+                "end": 431
+              },
+              {
+                "id": "FACT-BC-1027-010",
+                "key": "disability_baseline_required",
+                "quote": "No additional baseline disability assessment is due for this review.",
+                "start": 432,
+                "end": 500
+              },
+              {
+                "id": "FACT-BC-1027-011",
+                "key": "guidance_modality",
+                "quote": "Requested facility procedure uses fluoroscopy.",
+                "start": 501,
+                "end": 547
+              },
+              {
+                "id": "FACT-BC-1027-012",
+                "key": "regions_count",
+                "quote": "The plan names the lumbar region alone.",
+                "start": 548,
+                "end": 587
+              },
+              {
+                "id": "FACT-BC-1027-013",
+                "key": "lumbar_levels_count",
+                "quote": "The requested target is right L4-L5 only.",
+                "start": 588,
+                "end": 629
+              },
+              {
+                "id": "FACT-BC-1027-014",
+                "key": "provider_credential_verified",
+                "quote": "Facility roster confirms outpatient credentials.",
+                "start": 630,
+                "end": 678
+              },
+              {
+                "id": "FACT-BC-1027-015",
+                "key": "case_exception_present",
+                "quote": "The intake review records no additional procedure circumstances.",
+                "start": 679,
+                "end": 743
+              },
+              {
+                "id": "FACT-BC-1027-016",
+                "key": "diagnostic_intent",
+                "quote": "The requested medial branch block is diagnostic.",
+                "start": 744,
+                "end": 792
+              },
+              {
+                "id": "FACT-BC-1027-017",
+                "key": "ablation_pathway_considered",
+                "quote": "The original order documents the downstream pathway.",
+                "start": 793,
+                "end": 845
+              },
+              {
+                "id": "FACT-BC-1027-018",
+                "key": "diagnostic_history_complete",
+                "quote": "The regional diagnostic history is reconciled.",
+                "start": 846,
+                "end": 892
+              }
+            ]
+          }
+        ],
+        "requirements": [
+          {
+            "id": "FCT-01",
+            "label": "Pain and functional measure",
+            "status": "met",
+            "evidenceIds": [
+              "FACT-BC-1027-001",
+              "FACT-BC-1027-002"
+            ],
+            "manual": false
+          },
+          {
+            "id": "FCT-02",
+            "label": "Symptom history",
+            "status": "met",
+            "evidenceIds": [
+              "FACT-BC-1027-003"
+            ],
+            "manual": false
+          },
+          {
+            "id": "FCT-03",
+            "label": "Response to conservative care",
+            "status": "met",
+            "evidenceIds": [
+              "FACT-BC-1027-004"
+            ],
+            "manual": false
+          },
+          {
+            "id": "FCT-04",
+            "label": "Neurologic assessment",
+            "status": "met",
+            "evidenceIds": [
+              "FACT-BC-1027-005",
+              "FACT-BC-1027-006"
+            ],
+            "manual": false
+          },
+          {
+            "id": "FCT-05",
+            "label": "Other explanations for the index complaint",
+            "status": "met",
+            "evidenceIds": [
+              "FACT-BC-1027-007"
+            ],
+            "manual": false
+          },
+          {
+            "id": "FCT-06",
+            "label": "Measurement documentation",
+            "status": "met",
+            "evidenceIds": [
+              "FACT-BC-1027-008",
+              "FACT-BC-1027-009",
+              "FACT-BC-1027-010"
+            ],
+            "manual": false
+          },
+          {
+            "id": "FCT-07",
+            "label": "Image guidance",
+            "status": "met",
+            "evidenceIds": [
+              "FACT-BC-1027-011"
+            ],
+            "manual": false
+          },
+          {
+            "id": "FCT-08",
+            "label": "Spinal region and levels",
+            "status": "met",
+            "evidenceIds": [
+              "FACT-BC-1027-012",
+              "FACT-BC-1027-013"
+            ],
+            "manual": false
+          },
+          {
+            "id": "FCT-09",
+            "label": "Diagnostic intent",
+            "status": "met",
+            "evidenceIds": [
+              "FACT-BC-1027-016",
+              "FACT-BC-1027-017"
+            ],
+            "manual": false
+          },
+          {
+            "id": "FCT-12",
+            "label": "Regional diagnostic session history",
+            "status": "met",
+            "evidenceIds": [
+              "FACT-BC-1027-018"
+            ],
+            "manual": false
+          },
+          {
+            "id": "FCT-17",
+            "label": "Outpatient credentials",
+            "status": "met",
+            "evidenceIds": [
+              "FACT-BC-1027-014"
+            ],
+            "manual": false
+          },
+          {
+            "id": "FCT-18",
+            "label": "Additional circumstances",
+            "status": "met",
+            "evidenceIds": [
+              "FACT-BC-1027-015"
+            ],
+            "manual": false
+          }
+        ]
+      },
+      "revised": null,
+      "payloadHash": "9c6958242c6de152b9008babfd54d8e388d2a84f187ffebacf0967937b7eabdb",
+      "authorization": {
+        "synthetic": true,
+        "authorization_id": "DEMO-AUTH-200D7DDA2F4A8CD1F54B",
+        "case_id": "BC-1027",
+        "draft_version": 1,
+        "plan_id": "BC-DEMO-MA-A",
+        "payer_id": "BC-DEMO-MA",
+        "service": {
+          "member_id": "SYN-BC-1027",
+          "coverage_id": "COVERAGE-BC-1027",
+          "service_id": "PROC-LUMBAR-MBB",
+          "site": "hospital_outpatient",
+          "laterality": "right",
+          "levels": [
+            "L4-L5"
+          ],
+          "units": 1,
+          "rendering_provider_id": "SYN-PROVIDER-1"
+        },
+        "valid_from": "2026-11-12",
+        "valid_through": "2026-12-19",
+        "provider_specific": true
+      }
+    },
+    {
+      "id": "BC-1031",
+      "title": "Clinician escalation",
+      "procedure": "Lumbar medial branch block",
+      "site": "Hospital outpatient",
+      "urgency": "expedited",
+      "variant": "manual",
+      "focus": "FCT-01",
+      "intendedDate": "2026-11-19",
+      "unitsPerformed": 1,
+      "initialAppointment": null,
+      "status": "MANUAL_REVIEW",
+      "plan": "Fictional MA",
+      "policy": null,
+      "baseline": null,
+      "manualReason": "The clinician-set expedited request remains on the manual pathway."
+    },
+    {
+      "id": "BC-1036",
+      "title": "Claim reconciliation",
+      "procedure": "Lumbar medial branch block",
+      "site": "Hospital outpatient",
+      "urgency": "routine",
+      "variant": "claim",
+      "focus": "FCT-08",
+      "intendedDate": "2026-11-19",
+      "unitsPerformed": 1,
+      "initialAppointment": null,
+      "status": "SERVICE_PERFORMED",
+      "plan": "Demo MA · Fixed copay",
+      "policy": "2026.1",
+      "policySource": 59,
+      "baseline": {
+        "route": "ready",
+        "met": 12,
+        "total": 12,
+        "basisPoints": 10000,
+        "documents": [
+          {
+            "documentId": "DOC-BC-1036",
+            "version": 1,
+            "text": "The current lumbar symptoms are moderate and axial.\nThe ODI entry documents difficulty standing.\nThe same symptom has persisted for five months.\nThe tolerated exercise course gave no lasting relief.\nReview finds no untreated radiculopathy.\nReview finds no neurogenic claudication.\nExam and imaging identify no competing explanation.\nIndex pain is documented with the NRS scale.\nRequested workup has no prior rating pair to compare.\nNo additional baseline disability assessment is due for this review.\nRequested facility procedure uses fluoroscopy.\nThe plan names the lumbar region alone.\nThe requested target is right L4-L5 only.\nFacility roster confirms outpatient credentials.\nThe intake review records no additional procedure circumstances.\nThe requested medial branch block is diagnostic.\nThe original order documents the downstream pathway.\nThe regional diagnostic history is reconciled.",
+            "recorded": "2026-11-10",
+            "authorRole": "Clinician",
+            "facts": [
+              {
+                "id": "FACT-BC-1036-001",
+                "key": "moderate_axial_lumbar_pain",
+                "quote": "The current lumbar symptoms are moderate and axial.",
+                "start": 0,
+                "end": 51
+              },
+              {
+                "id": "FACT-BC-1036-002",
+                "key": "functional_deficit_documented",
+                "quote": "The ODI entry documents difficulty standing.",
+                "start": 52,
+                "end": 96
+              },
+              {
+                "id": "FACT-BC-1036-003",
+                "key": "pain_duration",
+                "quote": "The same symptom has persisted for five months.",
+                "start": 97,
+                "end": 144
+              },
+              {
+                "id": "FACT-BC-1036-004",
+                "key": "conservative_care_failed",
+                "quote": "The tolerated exercise course gave no lasting relief.",
+                "start": 145,
+                "end": 198
+              },
+              {
+                "id": "FACT-BC-1036-005",
+                "key": "no_untreated_radiculopathy",
+                "quote": "Review finds no untreated radiculopathy.",
+                "start": 199,
+                "end": 239
+              },
+              {
+                "id": "FACT-BC-1036-006",
+                "key": "no_neurogenic_claudication",
+                "quote": "Review finds no neurogenic claudication.",
+                "start": 240,
+                "end": 280
+              },
+              {
+                "id": "FACT-BC-1036-007",
+                "key": "alternative_cause_absent",
+                "quote": "Exam and imaging identify no competing explanation.",
+                "start": 281,
+                "end": 332
+              },
+              {
+                "id": "FACT-BC-1036-008",
+                "key": "baseline_pain_measure_documented",
+                "quote": "Index pain is documented with the NRS scale.",
+                "start": 333,
+                "end": 377
+              },
+              {
+                "id": "FACT-BC-1036-009",
+                "key": "diagnostic_measure_comparison_required",
+                "quote": "Requested workup has no prior rating pair to compare.",
+                "start": 378,
+                "end": 431
+              },
+              {
+                "id": "FACT-BC-1036-010",
+                "key": "disability_baseline_required",
+                "quote": "No additional baseline disability assessment is due for this review.",
+                "start": 432,
+                "end": 500
+              },
+              {
+                "id": "FACT-BC-1036-011",
+                "key": "guidance_modality",
+                "quote": "Requested facility procedure uses fluoroscopy.",
+                "start": 501,
+                "end": 547
+              },
+              {
+                "id": "FACT-BC-1036-012",
+                "key": "regions_count",
+                "quote": "The plan names the lumbar region alone.",
+                "start": 548,
+                "end": 587
+              },
+              {
+                "id": "FACT-BC-1036-013",
+                "key": "lumbar_levels_count",
+                "quote": "The requested target is right L4-L5 only.",
+                "start": 588,
+                "end": 629
+              },
+              {
+                "id": "FACT-BC-1036-014",
+                "key": "provider_credential_verified",
+                "quote": "Facility roster confirms outpatient credentials.",
+                "start": 630,
+                "end": 678
+              },
+              {
+                "id": "FACT-BC-1036-015",
+                "key": "case_exception_present",
+                "quote": "The intake review records no additional procedure circumstances.",
+                "start": 679,
+                "end": 743
+              },
+              {
+                "id": "FACT-BC-1036-016",
+                "key": "diagnostic_intent",
+                "quote": "The requested medial branch block is diagnostic.",
+                "start": 744,
+                "end": 792
+              },
+              {
+                "id": "FACT-BC-1036-017",
+                "key": "ablation_pathway_considered",
+                "quote": "The original order documents the downstream pathway.",
+                "start": 793,
+                "end": 845
+              },
+              {
+                "id": "FACT-BC-1036-018",
+                "key": "diagnostic_history_complete",
+                "quote": "The regional diagnostic history is reconciled.",
+                "start": 846,
+                "end": 892
+              }
+            ]
+          }
+        ],
+        "requirements": [
+          {
+            "id": "FCT-01",
+            "label": "Pain and functional measure",
+            "status": "met",
+            "evidenceIds": [
+              "FACT-BC-1036-001",
+              "FACT-BC-1036-002"
+            ],
+            "manual": false
+          },
+          {
+            "id": "FCT-02",
+            "label": "Symptom history",
+            "status": "met",
+            "evidenceIds": [
+              "FACT-BC-1036-003"
+            ],
+            "manual": false
+          },
+          {
+            "id": "FCT-03",
+            "label": "Response to conservative care",
+            "status": "met",
+            "evidenceIds": [
+              "FACT-BC-1036-004"
+            ],
+            "manual": false
+          },
+          {
+            "id": "FCT-04",
+            "label": "Neurologic assessment",
+            "status": "met",
+            "evidenceIds": [
+              "FACT-BC-1036-005",
+              "FACT-BC-1036-006"
+            ],
+            "manual": false
+          },
+          {
+            "id": "FCT-05",
+            "label": "Other explanations for the index complaint",
+            "status": "met",
+            "evidenceIds": [
+              "FACT-BC-1036-007"
+            ],
+            "manual": false
+          },
+          {
+            "id": "FCT-06",
+            "label": "Measurement documentation",
+            "status": "met",
+            "evidenceIds": [
+              "FACT-BC-1036-008",
+              "FACT-BC-1036-009",
+              "FACT-BC-1036-010"
+            ],
+            "manual": false
+          },
+          {
+            "id": "FCT-07",
+            "label": "Image guidance",
+            "status": "met",
+            "evidenceIds": [
+              "FACT-BC-1036-011"
+            ],
+            "manual": false
+          },
+          {
+            "id": "FCT-08",
+            "label": "Spinal region and levels",
+            "status": "met",
+            "evidenceIds": [
+              "FACT-BC-1036-012",
+              "FACT-BC-1036-013"
+            ],
+            "manual": false
+          },
+          {
+            "id": "FCT-09",
+            "label": "Diagnostic intent",
+            "status": "met",
+            "evidenceIds": [
+              "FACT-BC-1036-016",
+              "FACT-BC-1036-017"
+            ],
+            "manual": false
+          },
+          {
+            "id": "FCT-12",
+            "label": "Regional diagnostic session history",
+            "status": "met",
+            "evidenceIds": [
+              "FACT-BC-1036-018"
+            ],
+            "manual": false
+          },
+          {
+            "id": "FCT-17",
+            "label": "Outpatient credentials",
+            "status": "met",
+            "evidenceIds": [
+              "FACT-BC-1036-014"
+            ],
+            "manual": false
+          },
+          {
+            "id": "FCT-18",
+            "label": "Additional circumstances",
+            "status": "met",
+            "evidenceIds": [
+              "FACT-BC-1036-015"
+            ],
+            "manual": false
+          }
+        ]
+      },
+      "revised": null,
+      "payloadHash": "aca9f76719d47f1c26d3a138226d09b40f37c01c677a766d88e060f3ed6d51b1",
+      "authorization": {
+        "synthetic": true,
+        "authorization_id": "DEMO-AUTH-0AD31408A8E6B6AF0493",
+        "case_id": "BC-1036",
+        "draft_version": 1,
+        "plan_id": "BC-DEMO-MA-A",
+        "payer_id": "BC-DEMO-MA",
+        "service": {
+          "member_id": "SYN-BC-1036",
+          "coverage_id": "COVERAGE-BC-1036",
+          "service_id": "PROC-LUMBAR-MBB",
+          "site": "hospital_outpatient",
+          "laterality": "right",
+          "levels": [
+            "L4-L5"
+          ],
+          "units": 1,
+          "rendering_provider_id": "SYN-PROVIDER-1"
+        },
+        "valid_from": "2026-11-12",
+        "valid_through": "2026-12-19",
+        "provider_specific": true
+      }
+    },
+    {
+      "id": "BC-1040",
+      "title": "Urgent clinical review",
+      "procedure": "Lumbar medial branch block",
+      "site": "Hospital outpatient",
+      "urgency": "urgent",
+      "variant": "manual",
+      "focus": "FCT-01",
+      "intendedDate": "2026-11-19",
+      "unitsPerformed": 1,
+      "initialAppointment": null,
+      "status": "MANUAL_REVIEW",
+      "plan": "Fictional MA",
+      "policy": null,
+      "baseline": null,
+      "manualReason": "Urgent clinician review takes priority over authorization processing."
+    },
+    {
+      "id": "BC-1042",
+      "title": "Office setting",
+      "procedure": "Lumbar medial branch block",
+      "site": "Office",
+      "urgency": "routine",
+      "variant": "manual",
+      "focus": "FCT-01",
+      "intendedDate": "2026-11-19",
+      "unitsPerformed": 1,
+      "initialAppointment": null,
+      "status": "MANUAL_REVIEW",
+      "plan": "Fictional MA",
+      "policy": null,
+      "baseline": null,
+      "manualReason": "This fictional policy is scoped to hospital outpatient cases."
+    },
+    {
+      "id": "BC-1044",
+      "title": "Unverified benefit",
+      "procedure": "Lumbar medial branch block",
+      "site": "Hospital outpatient",
+      "urgency": "routine",
+      "variant": "manual",
+      "focus": "FCT-01",
+      "intendedDate": "2026-11-19",
+      "unitsPerformed": 1,
+      "initialAppointment": null,
+      "status": "MANUAL_REVIEW",
+      "plan": "Fictional MA",
+      "policy": null,
+      "baseline": null,
+      "manualReason": "The recorded plan requires manual benefit verification."
+    },
+    {
+      "id": "BC-1046",
+      "title": "Duration below threshold",
+      "procedure": "Lumbar medial branch block",
+      "site": "Hospital outpatient",
+      "urgency": "routine",
+      "variant": "gap",
+      "focus": "FCT-02",
+      "intendedDate": "2026-11-19",
+      "unitsPerformed": 1,
+      "initialAppointment": null,
+      "status": "REQUIREMENTS_RESOLVED",
+      "plan": "Demo MA · Fixed copay",
+      "policy": "2026.1",
+      "policySource": 59,
+      "baseline": {
+        "route": "evidence_review",
+        "met": 11,
+        "total": 12,
+        "basisPoints": 9167,
+        "documents": [
+          {
+            "documentId": "DOC-BC-1046",
+            "version": 1,
+            "text": "The current lumbar symptoms are moderate and axial.\nThe ODI entry documents difficulty standing.\nPain has persisted for two months.\nThe tolerated exercise course gave no lasting relief.\nReview finds no untreated radiculopathy.\nReview finds no neurogenic claudication.\nExam and imaging identify no competing explanation.\nIndex pain is documented with the NRS scale.\nRequested workup has no prior rating pair to compare.\nNo additional baseline disability assessment is due for this review.\nRequested facility procedure uses fluoroscopy.\nThe plan names the lumbar region alone.\nThe requested target is right L4-L5 only.\nFacility roster confirms outpatient credentials.\nThe intake review records no additional procedure circumstances.\nThe requested medial branch block is diagnostic.\nThe original order documents the downstream pathway.\nThe regional diagnostic history is reconciled.",
+            "recorded": "2026-11-10",
+            "authorRole": "Clinician",
+            "facts": [
+              {
+                "id": "FACT-BC-1046-001",
+                "key": "moderate_axial_lumbar_pain",
+                "quote": "The current lumbar symptoms are moderate and axial.",
+                "start": 0,
+                "end": 51
+              },
+              {
+                "id": "FACT-BC-1046-002",
+                "key": "functional_deficit_documented",
+                "quote": "The ODI entry documents difficulty standing.",
+                "start": 52,
+                "end": 96
+              },
+              {
+                "id": "FACT-BC-1046-003",
+                "key": "pain_duration",
+                "quote": "Pain has persisted for two months.",
+                "start": 97,
+                "end": 131
+              },
+              {
+                "id": "FACT-BC-1046-004",
+                "key": "conservative_care_failed",
+                "quote": "The tolerated exercise course gave no lasting relief.",
+                "start": 132,
+                "end": 185
+              },
+              {
+                "id": "FACT-BC-1046-005",
+                "key": "no_untreated_radiculopathy",
+                "quote": "Review finds no untreated radiculopathy.",
+                "start": 186,
+                "end": 226
+              },
+              {
+                "id": "FACT-BC-1046-006",
+                "key": "no_neurogenic_claudication",
+                "quote": "Review finds no neurogenic claudication.",
+                "start": 227,
+                "end": 267
+              },
+              {
+                "id": "FACT-BC-1046-007",
+                "key": "alternative_cause_absent",
+                "quote": "Exam and imaging identify no competing explanation.",
+                "start": 268,
+                "end": 319
+              },
+              {
+                "id": "FACT-BC-1046-008",
+                "key": "baseline_pain_measure_documented",
+                "quote": "Index pain is documented with the NRS scale.",
+                "start": 320,
+                "end": 364
+              },
+              {
+                "id": "FACT-BC-1046-009",
+                "key": "diagnostic_measure_comparison_required",
+                "quote": "Requested workup has no prior rating pair to compare.",
+                "start": 365,
+                "end": 418
+              },
+              {
+                "id": "FACT-BC-1046-010",
+                "key": "disability_baseline_required",
+                "quote": "No additional baseline disability assessment is due for this review.",
+                "start": 419,
+                "end": 487
+              },
+              {
+                "id": "FACT-BC-1046-011",
+                "key": "guidance_modality",
+                "quote": "Requested facility procedure uses fluoroscopy.",
+                "start": 488,
+                "end": 534
+              },
+              {
+                "id": "FACT-BC-1046-012",
+                "key": "regions_count",
+                "quote": "The plan names the lumbar region alone.",
+                "start": 535,
+                "end": 574
+              },
+              {
+                "id": "FACT-BC-1046-013",
+                "key": "lumbar_levels_count",
+                "quote": "The requested target is right L4-L5 only.",
+                "start": 575,
+                "end": 616
+              },
+              {
+                "id": "FACT-BC-1046-014",
+                "key": "provider_credential_verified",
+                "quote": "Facility roster confirms outpatient credentials.",
+                "start": 617,
+                "end": 665
+              },
+              {
+                "id": "FACT-BC-1046-015",
+                "key": "case_exception_present",
+                "quote": "The intake review records no additional procedure circumstances.",
+                "start": 666,
+                "end": 730
+              },
+              {
+                "id": "FACT-BC-1046-016",
+                "key": "diagnostic_intent",
+                "quote": "The requested medial branch block is diagnostic.",
+                "start": 731,
+                "end": 779
+              },
+              {
+                "id": "FACT-BC-1046-017",
+                "key": "ablation_pathway_considered",
+                "quote": "The original order documents the downstream pathway.",
+                "start": 780,
+                "end": 832
+              },
+              {
+                "id": "FACT-BC-1046-018",
+                "key": "diagnostic_history_complete",
+                "quote": "The regional diagnostic history is reconciled.",
+                "start": 833,
+                "end": 879
+              }
+            ]
+          }
+        ],
+        "requirements": [
+          {
+            "id": "FCT-01",
+            "label": "Pain and functional measure",
+            "status": "met",
+            "evidenceIds": [
+              "FACT-BC-1046-001",
+              "FACT-BC-1046-002"
+            ],
+            "manual": false
+          },
+          {
+            "id": "FCT-02",
+            "label": "Symptom history",
+            "status": "not_met",
+            "evidenceIds": [
+              "FACT-BC-1046-003"
+            ],
+            "manual": false
+          },
+          {
+            "id": "FCT-03",
+            "label": "Response to conservative care",
+            "status": "met",
+            "evidenceIds": [
+              "FACT-BC-1046-004"
+            ],
+            "manual": false
+          },
+          {
+            "id": "FCT-04",
+            "label": "Neurologic assessment",
+            "status": "met",
+            "evidenceIds": [
+              "FACT-BC-1046-005",
+              "FACT-BC-1046-006"
+            ],
+            "manual": false
+          },
+          {
+            "id": "FCT-05",
+            "label": "Other explanations for the index complaint",
+            "status": "met",
+            "evidenceIds": [
+              "FACT-BC-1046-007"
+            ],
+            "manual": false
+          },
+          {
+            "id": "FCT-06",
+            "label": "Measurement documentation",
+            "status": "met",
+            "evidenceIds": [
+              "FACT-BC-1046-008",
+              "FACT-BC-1046-009",
+              "FACT-BC-1046-010"
+            ],
+            "manual": false
+          },
+          {
+            "id": "FCT-07",
+            "label": "Image guidance",
+            "status": "met",
+            "evidenceIds": [
+              "FACT-BC-1046-011"
+            ],
+            "manual": false
+          },
+          {
+            "id": "FCT-08",
+            "label": "Spinal region and levels",
+            "status": "met",
+            "evidenceIds": [
+              "FACT-BC-1046-012",
+              "FACT-BC-1046-013"
+            ],
+            "manual": false
+          },
+          {
+            "id": "FCT-09",
+            "label": "Diagnostic intent",
+            "status": "met",
+            "evidenceIds": [
+              "FACT-BC-1046-016",
+              "FACT-BC-1046-017"
+            ],
+            "manual": false
+          },
+          {
+            "id": "FCT-12",
+            "label": "Regional diagnostic session history",
+            "status": "met",
+            "evidenceIds": [
+              "FACT-BC-1046-018"
+            ],
+            "manual": false
+          },
+          {
+            "id": "FCT-17",
+            "label": "Outpatient credentials",
+            "status": "met",
+            "evidenceIds": [
+              "FACT-BC-1046-014"
+            ],
+            "manual": false
+          },
+          {
+            "id": "FCT-18",
+            "label": "Additional circumstances",
+            "status": "met",
+            "evidenceIds": [
+              "FACT-BC-1046-015"
+            ],
+            "manual": false
+          }
+        ]
+      }
+    },
+    {
+      "id": "BC-1048",
+      "title": "Care response missing",
+      "procedure": "Lumbar medial branch block",
+      "site": "Hospital outpatient",
+      "urgency": "routine",
+      "variant": "gap",
+      "focus": "FCT-03",
+      "intendedDate": "2026-11-19",
+      "unitsPerformed": 1,
+      "initialAppointment": null,
+      "status": "REQUIREMENTS_RESOLVED",
+      "plan": "Demo MA · Fixed copay",
+      "policy": "2026.1",
+      "policySource": 59,
+      "baseline": {
+        "route": "evidence_review",
+        "met": 11,
+        "total": 12,
+        "basisPoints": 9167,
+        "documents": [
+          {
+            "documentId": "DOC-BC-1048",
+            "version": 1,
+            "text": "The current lumbar symptoms are moderate and axial.\nThe ODI entry documents difficulty standing.\nThe same symptom has persisted for five months.\nReview finds no untreated radiculopathy.\nReview finds no neurogenic claudication.\nExam and imaging identify no competing explanation.\nIndex pain is documented with the NRS scale.\nRequested workup has no prior rating pair to compare.\nNo additional baseline disability assessment is due for this review.\nRequested facility procedure uses fluoroscopy.\nThe plan names the lumbar region alone.\nThe requested target is right L4-L5 only.\nFacility roster confirms outpatient credentials.\nThe intake review records no additional procedure circumstances.\nThe requested medial branch block is diagnostic.\nThe original order documents the downstream pathway.\nThe regional diagnostic history is reconciled.",
+            "recorded": "2026-11-10",
+            "authorRole": "Clinician",
+            "facts": [
+              {
+                "id": "FACT-BC-1048-001",
+                "key": "moderate_axial_lumbar_pain",
+                "quote": "The current lumbar symptoms are moderate and axial.",
+                "start": 0,
+                "end": 51
+              },
+              {
+                "id": "FACT-BC-1048-002",
+                "key": "functional_deficit_documented",
+                "quote": "The ODI entry documents difficulty standing.",
+                "start": 52,
+                "end": 96
+              },
+              {
+                "id": "FACT-BC-1048-003",
+                "key": "pain_duration",
+                "quote": "The same symptom has persisted for five months.",
+                "start": 97,
+                "end": 144
+              },
+              {
+                "id": "FACT-BC-1048-004",
+                "key": "no_untreated_radiculopathy",
+                "quote": "Review finds no untreated radiculopathy.",
+                "start": 145,
+                "end": 185
+              },
+              {
+                "id": "FACT-BC-1048-005",
+                "key": "no_neurogenic_claudication",
+                "quote": "Review finds no neurogenic claudication.",
+                "start": 186,
+                "end": 226
+              },
+              {
+                "id": "FACT-BC-1048-006",
+                "key": "alternative_cause_absent",
+                "quote": "Exam and imaging identify no competing explanation.",
+                "start": 227,
+                "end": 278
+              },
+              {
+                "id": "FACT-BC-1048-007",
+                "key": "baseline_pain_measure_documented",
+                "quote": "Index pain is documented with the NRS scale.",
+                "start": 279,
+                "end": 323
+              },
+              {
+                "id": "FACT-BC-1048-008",
+                "key": "diagnostic_measure_comparison_required",
+                "quote": "Requested workup has no prior rating pair to compare.",
+                "start": 324,
+                "end": 377
+              },
+              {
+                "id": "FACT-BC-1048-009",
+                "key": "disability_baseline_required",
+                "quote": "No additional baseline disability assessment is due for this review.",
+                "start": 378,
+                "end": 446
+              },
+              {
+                "id": "FACT-BC-1048-010",
+                "key": "guidance_modality",
+                "quote": "Requested facility procedure uses fluoroscopy.",
+                "start": 447,
+                "end": 493
+              },
+              {
+                "id": "FACT-BC-1048-011",
+                "key": "regions_count",
+                "quote": "The plan names the lumbar region alone.",
+                "start": 494,
+                "end": 533
+              },
+              {
+                "id": "FACT-BC-1048-012",
+                "key": "lumbar_levels_count",
+                "quote": "The requested target is right L4-L5 only.",
+                "start": 534,
+                "end": 575
+              },
+              {
+                "id": "FACT-BC-1048-013",
+                "key": "provider_credential_verified",
+                "quote": "Facility roster confirms outpatient credentials.",
+                "start": 576,
+                "end": 624
+              },
+              {
+                "id": "FACT-BC-1048-014",
+                "key": "case_exception_present",
+                "quote": "The intake review records no additional procedure circumstances.",
+                "start": 625,
+                "end": 689
+              },
+              {
+                "id": "FACT-BC-1048-015",
+                "key": "diagnostic_intent",
+                "quote": "The requested medial branch block is diagnostic.",
+                "start": 690,
+                "end": 738
+              },
+              {
+                "id": "FACT-BC-1048-016",
+                "key": "ablation_pathway_considered",
+                "quote": "The original order documents the downstream pathway.",
+                "start": 739,
+                "end": 791
+              },
+              {
+                "id": "FACT-BC-1048-017",
+                "key": "diagnostic_history_complete",
+                "quote": "The regional diagnostic history is reconciled.",
+                "start": 792,
+                "end": 838
+              }
+            ]
+          }
+        ],
+        "requirements": [
+          {
+            "id": "FCT-01",
+            "label": "Pain and functional measure",
+            "status": "met",
+            "evidenceIds": [
+              "FACT-BC-1048-001",
+              "FACT-BC-1048-002"
+            ],
+            "manual": false
+          },
+          {
+            "id": "FCT-02",
+            "label": "Symptom history",
+            "status": "met",
+            "evidenceIds": [
+              "FACT-BC-1048-003"
+            ],
+            "manual": false
+          },
+          {
+            "id": "FCT-03",
+            "label": "Response to conservative care",
+            "status": "not_documented",
+            "evidenceIds": [],
+            "manual": false
+          },
+          {
+            "id": "FCT-04",
+            "label": "Neurologic assessment",
+            "status": "met",
+            "evidenceIds": [
+              "FACT-BC-1048-004",
+              "FACT-BC-1048-005"
+            ],
+            "manual": false
+          },
+          {
+            "id": "FCT-05",
+            "label": "Other explanations for the index complaint",
+            "status": "met",
+            "evidenceIds": [
+              "FACT-BC-1048-006"
+            ],
+            "manual": false
+          },
+          {
+            "id": "FCT-06",
+            "label": "Measurement documentation",
+            "status": "met",
+            "evidenceIds": [
+              "FACT-BC-1048-007",
+              "FACT-BC-1048-008",
+              "FACT-BC-1048-009"
+            ],
+            "manual": false
+          },
+          {
+            "id": "FCT-07",
+            "label": "Image guidance",
+            "status": "met",
+            "evidenceIds": [
+              "FACT-BC-1048-010"
+            ],
+            "manual": false
+          },
+          {
+            "id": "FCT-08",
+            "label": "Spinal region and levels",
+            "status": "met",
+            "evidenceIds": [
+              "FACT-BC-1048-011",
+              "FACT-BC-1048-012"
+            ],
+            "manual": false
+          },
+          {
+            "id": "FCT-09",
+            "label": "Diagnostic intent",
+            "status": "met",
+            "evidenceIds": [
+              "FACT-BC-1048-015",
+              "FACT-BC-1048-016"
+            ],
+            "manual": false
+          },
+          {
+            "id": "FCT-12",
+            "label": "Regional diagnostic session history",
+            "status": "met",
+            "evidenceIds": [
+              "FACT-BC-1048-017"
+            ],
+            "manual": false
+          },
+          {
+            "id": "FCT-17",
+            "label": "Outpatient credentials",
+            "status": "met",
+            "evidenceIds": [
+              "FACT-BC-1048-013"
+            ],
+            "manual": false
+          },
+          {
+            "id": "FCT-18",
+            "label": "Additional circumstances",
+            "status": "met",
+            "evidenceIds": [
+              "FACT-BC-1048-014"
+            ],
+            "manual": false
+          }
+        ]
+      }
+    },
+    {
+      "id": "BC-1050",
+      "title": "Guidance discrepancy",
+      "procedure": "Lumbar medial branch block",
+      "site": "Hospital outpatient",
+      "urgency": "routine",
+      "variant": "gap",
+      "focus": "FCT-07",
+      "intendedDate": "2026-11-19",
+      "unitsPerformed": 1,
+      "initialAppointment": null,
+      "status": "REQUIREMENTS_RESOLVED",
+      "plan": "Demo MA · Fixed copay",
+      "policy": "2026.1",
+      "policySource": 59,
+      "baseline": {
+        "route": "evidence_review",
+        "met": 11,
+        "total": 12,
+        "basisPoints": 9167,
+        "documents": [
+          {
+            "documentId": "DOC-BC-1050",
+            "version": 1,
+            "text": "The current lumbar symptoms are moderate and axial.\nThe ODI entry documents difficulty standing.\nThe same symptom has persisted for five months.\nThe tolerated exercise course gave no lasting relief.\nReview finds no untreated radiculopathy.\nReview finds no neurogenic claudication.\nExam and imaging identify no competing explanation.\nIndex pain is documented with the NRS scale.\nRequested workup has no prior rating pair to compare.\nNo additional baseline disability assessment is due for this review.\nThe planned block uses ultrasound guidance.\nThe plan names the lumbar region alone.\nThe requested target is right L4-L5 only.\nFacility roster confirms outpatient credentials.\nThe intake review records no additional procedure circumstances.\nThe requested medial branch block is diagnostic.\nThe original order documents the downstream pathway.\nThe regional diagnostic history is reconciled.",
+            "recorded": "2026-11-10",
+            "authorRole": "Clinician",
+            "facts": [
+              {
+                "id": "FACT-BC-1050-001",
+                "key": "moderate_axial_lumbar_pain",
+                "quote": "The current lumbar symptoms are moderate and axial.",
+                "start": 0,
+                "end": 51
+              },
+              {
+                "id": "FACT-BC-1050-002",
+                "key": "functional_deficit_documented",
+                "quote": "The ODI entry documents difficulty standing.",
+                "start": 52,
+                "end": 96
+              },
+              {
+                "id": "FACT-BC-1050-003",
+                "key": "pain_duration",
+                "quote": "The same symptom has persisted for five months.",
+                "start": 97,
+                "end": 144
+              },
+              {
+                "id": "FACT-BC-1050-004",
+                "key": "conservative_care_failed",
+                "quote": "The tolerated exercise course gave no lasting relief.",
+                "start": 145,
+                "end": 198
+              },
+              {
+                "id": "FACT-BC-1050-005",
+                "key": "no_untreated_radiculopathy",
+                "quote": "Review finds no untreated radiculopathy.",
+                "start": 199,
+                "end": 239
+              },
+              {
+                "id": "FACT-BC-1050-006",
+                "key": "no_neurogenic_claudication",
+                "quote": "Review finds no neurogenic claudication.",
+                "start": 240,
+                "end": 280
+              },
+              {
+                "id": "FACT-BC-1050-007",
+                "key": "alternative_cause_absent",
+                "quote": "Exam and imaging identify no competing explanation.",
+                "start": 281,
+                "end": 332
+              },
+              {
+                "id": "FACT-BC-1050-008",
+                "key": "baseline_pain_measure_documented",
+                "quote": "Index pain is documented with the NRS scale.",
+                "start": 333,
+                "end": 377
+              },
+              {
+                "id": "FACT-BC-1050-009",
+                "key": "diagnostic_measure_comparison_required",
+                "quote": "Requested workup has no prior rating pair to compare.",
+                "start": 378,
+                "end": 431
+              },
+              {
+                "id": "FACT-BC-1050-010",
+                "key": "disability_baseline_required",
+                "quote": "No additional baseline disability assessment is due for this review.",
+                "start": 432,
+                "end": 500
+              },
+              {
+                "id": "FACT-BC-1050-011",
+                "key": "guidance_modality",
+                "quote": "The planned block uses ultrasound guidance.",
+                "start": 501,
+                "end": 544
+              },
+              {
+                "id": "FACT-BC-1050-012",
+                "key": "regions_count",
+                "quote": "The plan names the lumbar region alone.",
+                "start": 545,
+                "end": 584
+              },
+              {
+                "id": "FACT-BC-1050-013",
+                "key": "lumbar_levels_count",
+                "quote": "The requested target is right L4-L5 only.",
+                "start": 585,
+                "end": 626
+              },
+              {
+                "id": "FACT-BC-1050-014",
+                "key": "provider_credential_verified",
+                "quote": "Facility roster confirms outpatient credentials.",
+                "start": 627,
+                "end": 675
+              },
+              {
+                "id": "FACT-BC-1050-015",
+                "key": "case_exception_present",
+                "quote": "The intake review records no additional procedure circumstances.",
+                "start": 676,
+                "end": 740
+              },
+              {
+                "id": "FACT-BC-1050-016",
+                "key": "diagnostic_intent",
+                "quote": "The requested medial branch block is diagnostic.",
+                "start": 741,
+                "end": 789
+              },
+              {
+                "id": "FACT-BC-1050-017",
+                "key": "ablation_pathway_considered",
+                "quote": "The original order documents the downstream pathway.",
+                "start": 790,
+                "end": 842
+              },
+              {
+                "id": "FACT-BC-1050-018",
+                "key": "diagnostic_history_complete",
+                "quote": "The regional diagnostic history is reconciled.",
+                "start": 843,
+                "end": 889
+              }
+            ]
+          }
+        ],
+        "requirements": [
+          {
+            "id": "FCT-01",
+            "label": "Pain and functional measure",
+            "status": "met",
+            "evidenceIds": [
+              "FACT-BC-1050-001",
+              "FACT-BC-1050-002"
+            ],
+            "manual": false
+          },
+          {
+            "id": "FCT-02",
+            "label": "Symptom history",
+            "status": "met",
+            "evidenceIds": [
+              "FACT-BC-1050-003"
+            ],
+            "manual": false
+          },
+          {
+            "id": "FCT-03",
+            "label": "Response to conservative care",
+            "status": "met",
+            "evidenceIds": [
+              "FACT-BC-1050-004"
+            ],
+            "manual": false
+          },
+          {
+            "id": "FCT-04",
+            "label": "Neurologic assessment",
+            "status": "met",
+            "evidenceIds": [
+              "FACT-BC-1050-005",
+              "FACT-BC-1050-006"
+            ],
+            "manual": false
+          },
+          {
+            "id": "FCT-05",
+            "label": "Other explanations for the index complaint",
+            "status": "met",
+            "evidenceIds": [
+              "FACT-BC-1050-007"
+            ],
+            "manual": false
+          },
+          {
+            "id": "FCT-06",
+            "label": "Measurement documentation",
+            "status": "met",
+            "evidenceIds": [
+              "FACT-BC-1050-008",
+              "FACT-BC-1050-009",
+              "FACT-BC-1050-010"
+            ],
+            "manual": false
+          },
+          {
+            "id": "FCT-07",
+            "label": "Image guidance",
+            "status": "not_met",
+            "evidenceIds": [
+              "FACT-BC-1050-011"
+            ],
+            "manual": false
+          },
+          {
+            "id": "FCT-08",
+            "label": "Spinal region and levels",
+            "status": "met",
+            "evidenceIds": [
+              "FACT-BC-1050-012",
+              "FACT-BC-1050-013"
+            ],
+            "manual": false
+          },
+          {
+            "id": "FCT-09",
+            "label": "Diagnostic intent",
+            "status": "met",
+            "evidenceIds": [
+              "FACT-BC-1050-016",
+              "FACT-BC-1050-017"
+            ],
+            "manual": false
+          },
+          {
+            "id": "FCT-12",
+            "label": "Regional diagnostic session history",
+            "status": "met",
+            "evidenceIds": [
+              "FACT-BC-1050-018"
+            ],
+            "manual": false
+          },
+          {
+            "id": "FCT-17",
+            "label": "Outpatient credentials",
+            "status": "met",
+            "evidenceIds": [
+              "FACT-BC-1050-014"
+            ],
+            "manual": false
+          },
+          {
+            "id": "FCT-18",
+            "label": "Additional circumstances",
+            "status": "met",
+            "evidenceIds": [
+              "FACT-BC-1050-015"
+            ],
+            "manual": false
+          }
+        ]
+      }
+    },
+    {
+      "id": "BC-1052",
+      "title": "Information requested",
+      "procedure": "Lumbar medial branch block",
+      "site": "Hospital outpatient",
+      "urgency": "routine",
+      "variant": "ready",
+      "focus": "FCT-09",
+      "intendedDate": "2026-11-19",
+      "unitsPerformed": 1,
+      "initialAppointment": null,
+      "status": "REQUIREMENTS_RESOLVED",
+      "plan": "Demo MA · Fixed copay",
+      "policy": "2026.1",
+      "policySource": 59,
+      "baseline": {
+        "route": "ready",
+        "met": 12,
+        "total": 12,
+        "basisPoints": 10000,
+        "documents": [
+          {
+            "documentId": "DOC-BC-1052",
+            "version": 1,
+            "text": "The current lumbar symptoms are moderate and axial.\nThe ODI entry documents difficulty standing.\nThe same symptom has persisted for five months.\nThe tolerated exercise course gave no lasting relief.\nReview finds no untreated radiculopathy.\nReview finds no neurogenic claudication.\nExam and imaging identify no competing explanation.\nIndex pain is documented with the NRS scale.\nRequested workup has no prior rating pair to compare.\nNo additional baseline disability assessment is due for this review.\nRequested facility procedure uses fluoroscopy.\nThe plan names the lumbar region alone.\nThe requested target is right L4-L5 only.\nFacility roster confirms outpatient credentials.\nThe intake review records no additional procedure circumstances.\nThe requested medial branch block is diagnostic.\nThe original order documents the downstream pathway.\nThe regional diagnostic history is reconciled.",
+            "recorded": "2026-11-10",
+            "authorRole": "Clinician",
+            "facts": [
+              {
+                "id": "FACT-BC-1052-001",
+                "key": "moderate_axial_lumbar_pain",
+                "quote": "The current lumbar symptoms are moderate and axial.",
+                "start": 0,
+                "end": 51
+              },
+              {
+                "id": "FACT-BC-1052-002",
+                "key": "functional_deficit_documented",
+                "quote": "The ODI entry documents difficulty standing.",
+                "start": 52,
+                "end": 96
+              },
+              {
+                "id": "FACT-BC-1052-003",
+                "key": "pain_duration",
+                "quote": "The same symptom has persisted for five months.",
+                "start": 97,
+                "end": 144
+              },
+              {
+                "id": "FACT-BC-1052-004",
+                "key": "conservative_care_failed",
+                "quote": "The tolerated exercise course gave no lasting relief.",
+                "start": 145,
+                "end": 198
+              },
+              {
+                "id": "FACT-BC-1052-005",
+                "key": "no_untreated_radiculopathy",
+                "quote": "Review finds no untreated radiculopathy.",
+                "start": 199,
+                "end": 239
+              },
+              {
+                "id": "FACT-BC-1052-006",
+                "key": "no_neurogenic_claudication",
+                "quote": "Review finds no neurogenic claudication.",
+                "start": 240,
+                "end": 280
+              },
+              {
+                "id": "FACT-BC-1052-007",
+                "key": "alternative_cause_absent",
+                "quote": "Exam and imaging identify no competing explanation.",
+                "start": 281,
+                "end": 332
+              },
+              {
+                "id": "FACT-BC-1052-008",
+                "key": "baseline_pain_measure_documented",
+                "quote": "Index pain is documented with the NRS scale.",
+                "start": 333,
+                "end": 377
+              },
+              {
+                "id": "FACT-BC-1052-009",
+                "key": "diagnostic_measure_comparison_required",
+                "quote": "Requested workup has no prior rating pair to compare.",
+                "start": 378,
+                "end": 431
+              },
+              {
+                "id": "FACT-BC-1052-010",
+                "key": "disability_baseline_required",
+                "quote": "No additional baseline disability assessment is due for this review.",
+                "start": 432,
+                "end": 500
+              },
+              {
+                "id": "FACT-BC-1052-011",
+                "key": "guidance_modality",
+                "quote": "Requested facility procedure uses fluoroscopy.",
+                "start": 501,
+                "end": 547
+              },
+              {
+                "id": "FACT-BC-1052-012",
+                "key": "regions_count",
+                "quote": "The plan names the lumbar region alone.",
+                "start": 548,
+                "end": 587
+              },
+              {
+                "id": "FACT-BC-1052-013",
+                "key": "lumbar_levels_count",
+                "quote": "The requested target is right L4-L5 only.",
+                "start": 588,
+                "end": 629
+              },
+              {
+                "id": "FACT-BC-1052-014",
+                "key": "provider_credential_verified",
+                "quote": "Facility roster confirms outpatient credentials.",
+                "start": 630,
+                "end": 678
+              },
+              {
+                "id": "FACT-BC-1052-015",
+                "key": "case_exception_present",
+                "quote": "The intake review records no additional procedure circumstances.",
+                "start": 679,
+                "end": 743
+              },
+              {
+                "id": "FACT-BC-1052-016",
+                "key": "diagnostic_intent",
+                "quote": "The requested medial branch block is diagnostic.",
+                "start": 744,
+                "end": 792
+              },
+              {
+                "id": "FACT-BC-1052-017",
+                "key": "ablation_pathway_considered",
+                "quote": "The original order documents the downstream pathway.",
+                "start": 793,
+                "end": 845
+              },
+              {
+                "id": "FACT-BC-1052-018",
+                "key": "diagnostic_history_complete",
+                "quote": "The regional diagnostic history is reconciled.",
+                "start": 846,
+                "end": 892
+              }
+            ]
+          }
+        ],
+        "requirements": [
+          {
+            "id": "FCT-01",
+            "label": "Pain and functional measure",
+            "status": "met",
+            "evidenceIds": [
+              "FACT-BC-1052-001",
+              "FACT-BC-1052-002"
+            ],
+            "manual": false
+          },
+          {
+            "id": "FCT-02",
+            "label": "Symptom history",
+            "status": "met",
+            "evidenceIds": [
+              "FACT-BC-1052-003"
+            ],
+            "manual": false
+          },
+          {
+            "id": "FCT-03",
+            "label": "Response to conservative care",
+            "status": "met",
+            "evidenceIds": [
+              "FACT-BC-1052-004"
+            ],
+            "manual": false
+          },
+          {
+            "id": "FCT-04",
+            "label": "Neurologic assessment",
+            "status": "met",
+            "evidenceIds": [
+              "FACT-BC-1052-005",
+              "FACT-BC-1052-006"
+            ],
+            "manual": false
+          },
+          {
+            "id": "FCT-05",
+            "label": "Other explanations for the index complaint",
+            "status": "met",
+            "evidenceIds": [
+              "FACT-BC-1052-007"
+            ],
+            "manual": false
+          },
+          {
+            "id": "FCT-06",
+            "label": "Measurement documentation",
+            "status": "met",
+            "evidenceIds": [
+              "FACT-BC-1052-008",
+              "FACT-BC-1052-009",
+              "FACT-BC-1052-010"
+            ],
+            "manual": false
+          },
+          {
+            "id": "FCT-07",
+            "label": "Image guidance",
+            "status": "met",
+            "evidenceIds": [
+              "FACT-BC-1052-011"
+            ],
+            "manual": false
+          },
+          {
+            "id": "FCT-08",
+            "label": "Spinal region and levels",
+            "status": "met",
+            "evidenceIds": [
+              "FACT-BC-1052-012",
+              "FACT-BC-1052-013"
+            ],
+            "manual": false
+          },
+          {
+            "id": "FCT-09",
+            "label": "Diagnostic intent",
+            "status": "met",
+            "evidenceIds": [
+              "FACT-BC-1052-016",
+              "FACT-BC-1052-017"
+            ],
+            "manual": false
+          },
+          {
+            "id": "FCT-12",
+            "label": "Regional diagnostic session history",
+            "status": "met",
+            "evidenceIds": [
+              "FACT-BC-1052-018"
+            ],
+            "manual": false
+          },
+          {
+            "id": "FCT-17",
+            "label": "Outpatient credentials",
+            "status": "met",
+            "evidenceIds": [
+              "FACT-BC-1052-014"
+            ],
+            "manual": false
+          },
+          {
+            "id": "FCT-18",
+            "label": "Additional circumstances",
+            "status": "met",
+            "evidenceIds": [
+              "FACT-BC-1052-015"
+            ],
+            "manual": false
+          }
+        ]
+      },
+      "firstOutcome": "pended",
+      "resubmission": {
+        "route": "ready",
+        "met": 12,
+        "total": 12,
+        "basisPoints": 10000,
+        "documents": [
+          {
+            "documentId": "DOC-BC-1052",
+            "version": 1,
+            "text": "The current lumbar symptoms are moderate and axial.\nThe ODI entry documents difficulty standing.\nThe same symptom has persisted for five months.\nThe tolerated exercise course gave no lasting relief.\nReview finds no untreated radiculopathy.\nReview finds no neurogenic claudication.\nExam and imaging identify no competing explanation.\nIndex pain is documented with the NRS scale.\nRequested workup has no prior rating pair to compare.\nNo additional baseline disability assessment is due for this review.\nRequested facility procedure uses fluoroscopy.\nThe plan names the lumbar region alone.\nThe requested target is right L4-L5 only.\nFacility roster confirms outpatient credentials.\nThe intake review records no additional procedure circumstances.\nThe requested medial branch block is diagnostic.\nThe original order documents the downstream pathway.\nThe regional diagnostic history is reconciled.",
+            "recorded": "2026-11-10",
+            "authorRole": "Clinician",
+            "facts": [
+              {
+                "id": "FACT-BC-1052-001",
+                "key": "moderate_axial_lumbar_pain",
+                "quote": "The current lumbar symptoms are moderate and axial.",
+                "start": 0,
+                "end": 51
+              },
+              {
+                "id": "FACT-BC-1052-002",
+                "key": "functional_deficit_documented",
+                "quote": "The ODI entry documents difficulty standing.",
+                "start": 52,
+                "end": 96
+              },
+              {
+                "id": "FACT-BC-1052-003",
+                "key": "pain_duration",
+                "quote": "The same symptom has persisted for five months.",
+                "start": 97,
+                "end": 144
+              },
+              {
+                "id": "FACT-BC-1052-004",
+                "key": "conservative_care_failed",
+                "quote": "The tolerated exercise course gave no lasting relief.",
+                "start": 145,
+                "end": 198
+              },
+              {
+                "id": "FACT-BC-1052-005",
+                "key": "no_untreated_radiculopathy",
+                "quote": "Review finds no untreated radiculopathy.",
+                "start": 199,
+                "end": 239
+              },
+              {
+                "id": "FACT-BC-1052-006",
+                "key": "no_neurogenic_claudication",
+                "quote": "Review finds no neurogenic claudication.",
+                "start": 240,
+                "end": 280
+              },
+              {
+                "id": "FACT-BC-1052-007",
+                "key": "alternative_cause_absent",
+                "quote": "Exam and imaging identify no competing explanation.",
+                "start": 281,
+                "end": 332
+              },
+              {
+                "id": "FACT-BC-1052-008",
+                "key": "baseline_pain_measure_documented",
+                "quote": "Index pain is documented with the NRS scale.",
+                "start": 333,
+                "end": 377
+              },
+              {
+                "id": "FACT-BC-1052-009",
+                "key": "diagnostic_measure_comparison_required",
+                "quote": "Requested workup has no prior rating pair to compare.",
+                "start": 378,
+                "end": 431
+              },
+              {
+                "id": "FACT-BC-1052-010",
+                "key": "disability_baseline_required",
+                "quote": "No additional baseline disability assessment is due for this review.",
+                "start": 432,
+                "end": 500
+              },
+              {
+                "id": "FACT-BC-1052-011",
+                "key": "guidance_modality",
+                "quote": "Requested facility procedure uses fluoroscopy.",
+                "start": 501,
+                "end": 547
+              },
+              {
+                "id": "FACT-BC-1052-012",
+                "key": "regions_count",
+                "quote": "The plan names the lumbar region alone.",
+                "start": 548,
+                "end": 587
+              },
+              {
+                "id": "FACT-BC-1052-013",
+                "key": "lumbar_levels_count",
+                "quote": "The requested target is right L4-L5 only.",
+                "start": 588,
+                "end": 629
+              },
+              {
+                "id": "FACT-BC-1052-014",
+                "key": "provider_credential_verified",
+                "quote": "Facility roster confirms outpatient credentials.",
+                "start": 630,
+                "end": 678
+              },
+              {
+                "id": "FACT-BC-1052-015",
+                "key": "case_exception_present",
+                "quote": "The intake review records no additional procedure circumstances.",
+                "start": 679,
+                "end": 743
+              },
+              {
+                "id": "FACT-BC-1052-016",
+                "key": "diagnostic_intent",
+                "quote": "The requested medial branch block is diagnostic.",
+                "start": 744,
+                "end": 792
+              },
+              {
+                "id": "FACT-BC-1052-017",
+                "key": "ablation_pathway_considered",
+                "quote": "The original order documents the downstream pathway.",
+                "start": 793,
+                "end": 845
+              },
+              {
+                "id": "FACT-BC-1052-018",
+                "key": "diagnostic_history_complete",
+                "quote": "The regional diagnostic history is reconciled.",
+                "start": 846,
+                "end": 892
+              }
+            ]
+          },
+          {
+            "documentId": "DOC-BC-1052-ADMIN",
+            "version": 1,
+            "text": "The signed roster confirms the rendering provider's credentials.",
+            "recorded": "2026-11-10",
+            "authorRole": "Clinician",
+            "facts": [
+              {
+                "id": "FACT-BC-1052-ADMIN-001",
+                "key": "provider_credential_verified",
+                "quote": "The signed roster confirms the rendering provider's credentials.",
+                "start": 0,
+                "end": 64
+              }
+            ]
+          }
+        ],
+        "requirements": [
+          {
+            "id": "FCT-01",
+            "label": "Pain and functional measure",
+            "status": "met",
+            "evidenceIds": [
+              "FACT-BC-1052-001",
+              "FACT-BC-1052-002"
+            ],
+            "manual": false
+          },
+          {
+            "id": "FCT-02",
+            "label": "Symptom history",
+            "status": "met",
+            "evidenceIds": [
+              "FACT-BC-1052-003"
+            ],
+            "manual": false
+          },
+          {
+            "id": "FCT-03",
+            "label": "Response to conservative care",
+            "status": "met",
+            "evidenceIds": [
+              "FACT-BC-1052-004"
+            ],
+            "manual": false
+          },
+          {
+            "id": "FCT-04",
+            "label": "Neurologic assessment",
+            "status": "met",
+            "evidenceIds": [
+              "FACT-BC-1052-005",
+              "FACT-BC-1052-006"
+            ],
+            "manual": false
+          },
+          {
+            "id": "FCT-05",
+            "label": "Other explanations for the index complaint",
+            "status": "met",
+            "evidenceIds": [
+              "FACT-BC-1052-007"
+            ],
+            "manual": false
+          },
+          {
+            "id": "FCT-06",
+            "label": "Measurement documentation",
+            "status": "met",
+            "evidenceIds": [
+              "FACT-BC-1052-008",
+              "FACT-BC-1052-009",
+              "FACT-BC-1052-010"
+            ],
+            "manual": false
+          },
+          {
+            "id": "FCT-07",
+            "label": "Image guidance",
+            "status": "met",
+            "evidenceIds": [
+              "FACT-BC-1052-011"
+            ],
+            "manual": false
+          },
+          {
+            "id": "FCT-08",
+            "label": "Spinal region and levels",
+            "status": "met",
+            "evidenceIds": [
+              "FACT-BC-1052-012",
+              "FACT-BC-1052-013"
+            ],
+            "manual": false
+          },
+          {
+            "id": "FCT-09",
+            "label": "Diagnostic intent",
+            "status": "met",
+            "evidenceIds": [
+              "FACT-BC-1052-016",
+              "FACT-BC-1052-017"
+            ],
+            "manual": false
+          },
+          {
+            "id": "FCT-12",
+            "label": "Regional diagnostic session history",
+            "status": "met",
+            "evidenceIds": [
+              "FACT-BC-1052-018"
+            ],
+            "manual": false
+          },
+          {
+            "id": "FCT-17",
+            "label": "Outpatient credentials",
+            "status": "met",
+            "evidenceIds": [
+              "FACT-BC-1052-014",
+              "FACT-BC-1052-ADMIN-001"
+            ],
+            "manual": false
+          },
+          {
+            "id": "FCT-18",
+            "label": "Additional circumstances",
+            "status": "met",
+            "evidenceIds": [
+              "FACT-BC-1052-015"
+            ],
+            "manual": false
+          }
+        ]
+      },
+      "respondBy": "2026-11-19",
+      "revisedPayloadHash": "a416e5224c429ed573604b0411f38ab08fa55d374f2c9f38dce315d9c213e96e",
+      "revised": null,
+      "payloadHash": "d28e218bdd50baab4f1bd6492e8ecce8667cd6d65eb2a4cd531c8c93df981dba",
+      "authorization": {
+        "synthetic": true,
+        "authorization_id": "DEMO-AUTH-B3D46AF98C15F76579F7",
+        "case_id": "BC-1052",
+        "draft_version": 2,
+        "plan_id": "BC-DEMO-MA-A",
+        "payer_id": "BC-DEMO-MA",
+        "service": {
+          "member_id": "SYN-BC-1052",
+          "coverage_id": "COVERAGE-BC-1052",
+          "service_id": "PROC-LUMBAR-MBB",
+          "site": "hospital_outpatient",
+          "laterality": "right",
+          "levels": [
+            "L4-L5"
+          ],
+          "units": 1,
+          "rendering_provider_id": "SYN-PROVIDER-1"
+        },
+        "valid_from": "2026-11-13",
+        "valid_through": "2026-12-19",
+        "provider_specific": true
+      }
+    },
+    {
+      "id": "BC-1054",
+      "title": "Administrative denial",
+      "procedure": "Lumbar medial branch block",
+      "site": "Hospital outpatient",
+      "urgency": "routine",
+      "variant": "ready",
+      "focus": "FCT-09",
+      "intendedDate": "2026-11-19",
+      "unitsPerformed": 1,
+      "initialAppointment": null,
+      "status": "REQUIREMENTS_RESOLVED",
+      "plan": "Demo MA · Fixed copay",
+      "policy": "2026.1",
+      "policySource": 59,
+      "baseline": {
+        "route": "ready",
+        "met": 12,
+        "total": 12,
+        "basisPoints": 10000,
+        "documents": [
+          {
+            "documentId": "DOC-BC-1054",
+            "version": 1,
+            "text": "The current lumbar symptoms are moderate and axial.\nThe ODI entry documents difficulty standing.\nThe same symptom has persisted for five months.\nThe tolerated exercise course gave no lasting relief.\nReview finds no untreated radiculopathy.\nReview finds no neurogenic claudication.\nExam and imaging identify no competing explanation.\nIndex pain is documented with the NRS scale.\nRequested workup has no prior rating pair to compare.\nNo additional baseline disability assessment is due for this review.\nRequested facility procedure uses fluoroscopy.\nThe plan names the lumbar region alone.\nThe requested target is right L4-L5 only.\nFacility roster confirms outpatient credentials.\nThe intake review records no additional procedure circumstances.\nThe requested medial branch block is diagnostic.\nThe original order documents the downstream pathway.\nThe regional diagnostic history is reconciled.",
+            "recorded": "2026-11-10",
+            "authorRole": "Clinician",
+            "facts": [
+              {
+                "id": "FACT-BC-1054-001",
+                "key": "moderate_axial_lumbar_pain",
+                "quote": "The current lumbar symptoms are moderate and axial.",
+                "start": 0,
+                "end": 51
+              },
+              {
+                "id": "FACT-BC-1054-002",
+                "key": "functional_deficit_documented",
+                "quote": "The ODI entry documents difficulty standing.",
+                "start": 52,
+                "end": 96
+              },
+              {
+                "id": "FACT-BC-1054-003",
+                "key": "pain_duration",
+                "quote": "The same symptom has persisted for five months.",
+                "start": 97,
+                "end": 144
+              },
+              {
+                "id": "FACT-BC-1054-004",
+                "key": "conservative_care_failed",
+                "quote": "The tolerated exercise course gave no lasting relief.",
+                "start": 145,
+                "end": 198
+              },
+              {
+                "id": "FACT-BC-1054-005",
+                "key": "no_untreated_radiculopathy",
+                "quote": "Review finds no untreated radiculopathy.",
+                "start": 199,
+                "end": 239
+              },
+              {
+                "id": "FACT-BC-1054-006",
+                "key": "no_neurogenic_claudication",
+                "quote": "Review finds no neurogenic claudication.",
+                "start": 240,
+                "end": 280
+              },
+              {
+                "id": "FACT-BC-1054-007",
+                "key": "alternative_cause_absent",
+                "quote": "Exam and imaging identify no competing explanation.",
+                "start": 281,
+                "end": 332
+              },
+              {
+                "id": "FACT-BC-1054-008",
+                "key": "baseline_pain_measure_documented",
+                "quote": "Index pain is documented with the NRS scale.",
+                "start": 333,
+                "end": 377
+              },
+              {
+                "id": "FACT-BC-1054-009",
+                "key": "diagnostic_measure_comparison_required",
+                "quote": "Requested workup has no prior rating pair to compare.",
+                "start": 378,
+                "end": 431
+              },
+              {
+                "id": "FACT-BC-1054-010",
+                "key": "disability_baseline_required",
+                "quote": "No additional baseline disability assessment is due for this review.",
+                "start": 432,
+                "end": 500
+              },
+              {
+                "id": "FACT-BC-1054-011",
+                "key": "guidance_modality",
+                "quote": "Requested facility procedure uses fluoroscopy.",
+                "start": 501,
+                "end": 547
+              },
+              {
+                "id": "FACT-BC-1054-012",
+                "key": "regions_count",
+                "quote": "The plan names the lumbar region alone.",
+                "start": 548,
+                "end": 587
+              },
+              {
+                "id": "FACT-BC-1054-013",
+                "key": "lumbar_levels_count",
+                "quote": "The requested target is right L4-L5 only.",
+                "start": 588,
+                "end": 629
+              },
+              {
+                "id": "FACT-BC-1054-014",
+                "key": "provider_credential_verified",
+                "quote": "Facility roster confirms outpatient credentials.",
+                "start": 630,
+                "end": 678
+              },
+              {
+                "id": "FACT-BC-1054-015",
+                "key": "case_exception_present",
+                "quote": "The intake review records no additional procedure circumstances.",
+                "start": 679,
+                "end": 743
+              },
+              {
+                "id": "FACT-BC-1054-016",
+                "key": "diagnostic_intent",
+                "quote": "The requested medial branch block is diagnostic.",
+                "start": 744,
+                "end": 792
+              },
+              {
+                "id": "FACT-BC-1054-017",
+                "key": "ablation_pathway_considered",
+                "quote": "The original order documents the downstream pathway.",
+                "start": 793,
+                "end": 845
+              },
+              {
+                "id": "FACT-BC-1054-018",
+                "key": "diagnostic_history_complete",
+                "quote": "The regional diagnostic history is reconciled.",
+                "start": 846,
+                "end": 892
+              }
+            ]
+          }
+        ],
+        "requirements": [
+          {
+            "id": "FCT-01",
+            "label": "Pain and functional measure",
+            "status": "met",
+            "evidenceIds": [
+              "FACT-BC-1054-001",
+              "FACT-BC-1054-002"
+            ],
+            "manual": false
+          },
+          {
+            "id": "FCT-02",
+            "label": "Symptom history",
+            "status": "met",
+            "evidenceIds": [
+              "FACT-BC-1054-003"
+            ],
+            "manual": false
+          },
+          {
+            "id": "FCT-03",
+            "label": "Response to conservative care",
+            "status": "met",
+            "evidenceIds": [
+              "FACT-BC-1054-004"
+            ],
+            "manual": false
+          },
+          {
+            "id": "FCT-04",
+            "label": "Neurologic assessment",
+            "status": "met",
+            "evidenceIds": [
+              "FACT-BC-1054-005",
+              "FACT-BC-1054-006"
+            ],
+            "manual": false
+          },
+          {
+            "id": "FCT-05",
+            "label": "Other explanations for the index complaint",
+            "status": "met",
+            "evidenceIds": [
+              "FACT-BC-1054-007"
+            ],
+            "manual": false
+          },
+          {
+            "id": "FCT-06",
+            "label": "Measurement documentation",
+            "status": "met",
+            "evidenceIds": [
+              "FACT-BC-1054-008",
+              "FACT-BC-1054-009",
+              "FACT-BC-1054-010"
+            ],
+            "manual": false
+          },
+          {
+            "id": "FCT-07",
+            "label": "Image guidance",
+            "status": "met",
+            "evidenceIds": [
+              "FACT-BC-1054-011"
+            ],
+            "manual": false
+          },
+          {
+            "id": "FCT-08",
+            "label": "Spinal region and levels",
+            "status": "met",
+            "evidenceIds": [
+              "FACT-BC-1054-012",
+              "FACT-BC-1054-013"
+            ],
+            "manual": false
+          },
+          {
+            "id": "FCT-09",
+            "label": "Diagnostic intent",
+            "status": "met",
+            "evidenceIds": [
+              "FACT-BC-1054-016",
+              "FACT-BC-1054-017"
+            ],
+            "manual": false
+          },
+          {
+            "id": "FCT-12",
+            "label": "Regional diagnostic session history",
+            "status": "met",
+            "evidenceIds": [
+              "FACT-BC-1054-018"
+            ],
+            "manual": false
+          },
+          {
+            "id": "FCT-17",
+            "label": "Outpatient credentials",
+            "status": "met",
+            "evidenceIds": [
+              "FACT-BC-1054-014"
+            ],
+            "manual": false
+          },
+          {
+            "id": "FCT-18",
+            "label": "Additional circumstances",
+            "status": "met",
+            "evidenceIds": [
+              "FACT-BC-1054-015"
+            ],
+            "manual": false
+          }
+        ]
+      },
+      "firstOutcome": "denied",
+      "resubmission": {
+        "route": "ready",
+        "met": 12,
+        "total": 12,
+        "basisPoints": 10000,
+        "documents": [
+          {
+            "documentId": "DOC-BC-1054",
+            "version": 1,
+            "text": "The current lumbar symptoms are moderate and axial.\nThe ODI entry documents difficulty standing.\nThe same symptom has persisted for five months.\nThe tolerated exercise course gave no lasting relief.\nReview finds no untreated radiculopathy.\nReview finds no neurogenic claudication.\nExam and imaging identify no competing explanation.\nIndex pain is documented with the NRS scale.\nRequested workup has no prior rating pair to compare.\nNo additional baseline disability assessment is due for this review.\nRequested facility procedure uses fluoroscopy.\nThe plan names the lumbar region alone.\nThe requested target is right L4-L5 only.\nFacility roster confirms outpatient credentials.\nThe intake review records no additional procedure circumstances.\nThe requested medial branch block is diagnostic.\nThe original order documents the downstream pathway.\nThe regional diagnostic history is reconciled.",
+            "recorded": "2026-11-10",
+            "authorRole": "Clinician",
+            "facts": [
+              {
+                "id": "FACT-BC-1054-001",
+                "key": "moderate_axial_lumbar_pain",
+                "quote": "The current lumbar symptoms are moderate and axial.",
+                "start": 0,
+                "end": 51
+              },
+              {
+                "id": "FACT-BC-1054-002",
+                "key": "functional_deficit_documented",
+                "quote": "The ODI entry documents difficulty standing.",
+                "start": 52,
+                "end": 96
+              },
+              {
+                "id": "FACT-BC-1054-003",
+                "key": "pain_duration",
+                "quote": "The same symptom has persisted for five months.",
+                "start": 97,
+                "end": 144
+              },
+              {
+                "id": "FACT-BC-1054-004",
+                "key": "conservative_care_failed",
+                "quote": "The tolerated exercise course gave no lasting relief.",
+                "start": 145,
+                "end": 198
+              },
+              {
+                "id": "FACT-BC-1054-005",
+                "key": "no_untreated_radiculopathy",
+                "quote": "Review finds no untreated radiculopathy.",
+                "start": 199,
+                "end": 239
+              },
+              {
+                "id": "FACT-BC-1054-006",
+                "key": "no_neurogenic_claudication",
+                "quote": "Review finds no neurogenic claudication.",
+                "start": 240,
+                "end": 280
+              },
+              {
+                "id": "FACT-BC-1054-007",
+                "key": "alternative_cause_absent",
+                "quote": "Exam and imaging identify no competing explanation.",
+                "start": 281,
+                "end": 332
+              },
+              {
+                "id": "FACT-BC-1054-008",
+                "key": "baseline_pain_measure_documented",
+                "quote": "Index pain is documented with the NRS scale.",
+                "start": 333,
+                "end": 377
+              },
+              {
+                "id": "FACT-BC-1054-009",
+                "key": "diagnostic_measure_comparison_required",
+                "quote": "Requested workup has no prior rating pair to compare.",
+                "start": 378,
+                "end": 431
+              },
+              {
+                "id": "FACT-BC-1054-010",
+                "key": "disability_baseline_required",
+                "quote": "No additional baseline disability assessment is due for this review.",
+                "start": 432,
+                "end": 500
+              },
+              {
+                "id": "FACT-BC-1054-011",
+                "key": "guidance_modality",
+                "quote": "Requested facility procedure uses fluoroscopy.",
+                "start": 501,
+                "end": 547
+              },
+              {
+                "id": "FACT-BC-1054-012",
+                "key": "regions_count",
+                "quote": "The plan names the lumbar region alone.",
+                "start": 548,
+                "end": 587
+              },
+              {
+                "id": "FACT-BC-1054-013",
+                "key": "lumbar_levels_count",
+                "quote": "The requested target is right L4-L5 only.",
+                "start": 588,
+                "end": 629
+              },
+              {
+                "id": "FACT-BC-1054-014",
+                "key": "provider_credential_verified",
+                "quote": "Facility roster confirms outpatient credentials.",
+                "start": 630,
+                "end": 678
+              },
+              {
+                "id": "FACT-BC-1054-015",
+                "key": "case_exception_present",
+                "quote": "The intake review records no additional procedure circumstances.",
+                "start": 679,
+                "end": 743
+              },
+              {
+                "id": "FACT-BC-1054-016",
+                "key": "diagnostic_intent",
+                "quote": "The requested medial branch block is diagnostic.",
+                "start": 744,
+                "end": 792
+              },
+              {
+                "id": "FACT-BC-1054-017",
+                "key": "ablation_pathway_considered",
+                "quote": "The original order documents the downstream pathway.",
+                "start": 793,
+                "end": 845
+              },
+              {
+                "id": "FACT-BC-1054-018",
+                "key": "diagnostic_history_complete",
+                "quote": "The regional diagnostic history is reconciled.",
+                "start": 846,
+                "end": 892
+              }
+            ]
+          },
+          {
+            "documentId": "DOC-BC-1054-ADMIN",
+            "version": 1,
+            "text": "The signed roster confirms the rendering provider's credentials.",
+            "recorded": "2026-11-10",
+            "authorRole": "Clinician",
+            "facts": [
+              {
+                "id": "FACT-BC-1054-ADMIN-001",
+                "key": "provider_credential_verified",
+                "quote": "The signed roster confirms the rendering provider's credentials.",
+                "start": 0,
+                "end": 64
+              }
+            ]
+          }
+        ],
+        "requirements": [
+          {
+            "id": "FCT-01",
+            "label": "Pain and functional measure",
+            "status": "met",
+            "evidenceIds": [
+              "FACT-BC-1054-001",
+              "FACT-BC-1054-002"
+            ],
+            "manual": false
+          },
+          {
+            "id": "FCT-02",
+            "label": "Symptom history",
+            "status": "met",
+            "evidenceIds": [
+              "FACT-BC-1054-003"
+            ],
+            "manual": false
+          },
+          {
+            "id": "FCT-03",
+            "label": "Response to conservative care",
+            "status": "met",
+            "evidenceIds": [
+              "FACT-BC-1054-004"
+            ],
+            "manual": false
+          },
+          {
+            "id": "FCT-04",
+            "label": "Neurologic assessment",
+            "status": "met",
+            "evidenceIds": [
+              "FACT-BC-1054-005",
+              "FACT-BC-1054-006"
+            ],
+            "manual": false
+          },
+          {
+            "id": "FCT-05",
+            "label": "Other explanations for the index complaint",
+            "status": "met",
+            "evidenceIds": [
+              "FACT-BC-1054-007"
+            ],
+            "manual": false
+          },
+          {
+            "id": "FCT-06",
+            "label": "Measurement documentation",
+            "status": "met",
+            "evidenceIds": [
+              "FACT-BC-1054-008",
+              "FACT-BC-1054-009",
+              "FACT-BC-1054-010"
+            ],
+            "manual": false
+          },
+          {
+            "id": "FCT-07",
+            "label": "Image guidance",
+            "status": "met",
+            "evidenceIds": [
+              "FACT-BC-1054-011"
+            ],
+            "manual": false
+          },
+          {
+            "id": "FCT-08",
+            "label": "Spinal region and levels",
+            "status": "met",
+            "evidenceIds": [
+              "FACT-BC-1054-012",
+              "FACT-BC-1054-013"
+            ],
+            "manual": false
+          },
+          {
+            "id": "FCT-09",
+            "label": "Diagnostic intent",
+            "status": "met",
+            "evidenceIds": [
+              "FACT-BC-1054-016",
+              "FACT-BC-1054-017"
+            ],
+            "manual": false
+          },
+          {
+            "id": "FCT-12",
+            "label": "Regional diagnostic session history",
+            "status": "met",
+            "evidenceIds": [
+              "FACT-BC-1054-018"
+            ],
+            "manual": false
+          },
+          {
+            "id": "FCT-17",
+            "label": "Outpatient credentials",
+            "status": "met",
+            "evidenceIds": [
+              "FACT-BC-1054-014",
+              "FACT-BC-1054-ADMIN-001"
+            ],
+            "manual": false
+          },
+          {
+            "id": "FCT-18",
+            "label": "Additional circumstances",
+            "status": "met",
+            "evidenceIds": [
+              "FACT-BC-1054-015"
+            ],
+            "manual": false
+          }
+        ]
+      },
+      "respondBy": null,
+      "revisedPayloadHash": "9e4813b7058d941314a2c5905462b7c67faf65ef0525f40858fca0dd6ca28b84",
+      "revised": null,
+      "payloadHash": "29f8be6ed443a55450ee0929ccd68aacb9774f063e6e748e0a01291cbe8b94ce",
+      "authorization": {
+        "synthetic": true,
+        "authorization_id": "DEMO-AUTH-D3A1899EE1CCE7AD34DD",
+        "case_id": "BC-1054",
+        "draft_version": 2,
+        "plan_id": "BC-DEMO-MA-A",
+        "payer_id": "BC-DEMO-MA",
+        "service": {
+          "member_id": "SYN-BC-1054",
+          "coverage_id": "COVERAGE-BC-1054",
+          "service_id": "PROC-LUMBAR-MBB",
+          "site": "hospital_outpatient",
+          "laterality": "right",
+          "levels": [
+            "L4-L5"
+          ],
+          "units": 1,
+          "rendering_provider_id": "SYN-PROVIDER-1"
+        },
+        "valid_from": "2026-11-13",
+        "valid_through": "2026-12-19",
+        "provider_specific": true
+      }
+    },
+    {
+      "id": "BC-1056",
+      "title": "Coinsurance plan",
+      "procedure": "Lumbar medial branch block",
+      "site": "Hospital outpatient",
+      "urgency": "routine",
+      "variant": "ready",
+      "focus": "FCT-09",
+      "intendedDate": "2026-11-19",
+      "unitsPerformed": 1,
+      "initialAppointment": null,
+      "status": "REQUIREMENTS_RESOLVED",
+      "plan": "Demo MA · Deductible and coinsurance",
+      "policy": "2026.1",
+      "policySource": 59,
+      "baseline": {
+        "route": "ready",
+        "met": 12,
+        "total": 12,
+        "basisPoints": 10000,
+        "documents": [
+          {
+            "documentId": "DOC-BC-1056",
+            "version": 1,
+            "text": "The current lumbar symptoms are moderate and axial.\nThe ODI entry documents difficulty standing.\nThe same symptom has persisted for five months.\nThe tolerated exercise course gave no lasting relief.\nReview finds no untreated radiculopathy.\nReview finds no neurogenic claudication.\nExam and imaging identify no competing explanation.\nIndex pain is documented with the NRS scale.\nRequested workup has no prior rating pair to compare.\nNo additional baseline disability assessment is due for this review.\nRequested facility procedure uses fluoroscopy.\nThe plan names the lumbar region alone.\nThe requested target is right L4-L5 only.\nFacility roster confirms outpatient credentials.\nThe intake review records no additional procedure circumstances.\nThe requested medial branch block is diagnostic.\nThe original order documents the downstream pathway.\nThe regional diagnostic history is reconciled.",
+            "recorded": "2026-11-10",
+            "authorRole": "Clinician",
+            "facts": [
+              {
+                "id": "FACT-BC-1056-001",
+                "key": "moderate_axial_lumbar_pain",
+                "quote": "The current lumbar symptoms are moderate and axial.",
+                "start": 0,
+                "end": 51
+              },
+              {
+                "id": "FACT-BC-1056-002",
+                "key": "functional_deficit_documented",
+                "quote": "The ODI entry documents difficulty standing.",
+                "start": 52,
+                "end": 96
+              },
+              {
+                "id": "FACT-BC-1056-003",
+                "key": "pain_duration",
+                "quote": "The same symptom has persisted for five months.",
+                "start": 97,
+                "end": 144
+              },
+              {
+                "id": "FACT-BC-1056-004",
+                "key": "conservative_care_failed",
+                "quote": "The tolerated exercise course gave no lasting relief.",
+                "start": 145,
+                "end": 198
+              },
+              {
+                "id": "FACT-BC-1056-005",
+                "key": "no_untreated_radiculopathy",
+                "quote": "Review finds no untreated radiculopathy.",
+                "start": 199,
+                "end": 239
+              },
+              {
+                "id": "FACT-BC-1056-006",
+                "key": "no_neurogenic_claudication",
+                "quote": "Review finds no neurogenic claudication.",
+                "start": 240,
+                "end": 280
+              },
+              {
+                "id": "FACT-BC-1056-007",
+                "key": "alternative_cause_absent",
+                "quote": "Exam and imaging identify no competing explanation.",
+                "start": 281,
+                "end": 332
+              },
+              {
+                "id": "FACT-BC-1056-008",
+                "key": "baseline_pain_measure_documented",
+                "quote": "Index pain is documented with the NRS scale.",
+                "start": 333,
+                "end": 377
+              },
+              {
+                "id": "FACT-BC-1056-009",
+                "key": "diagnostic_measure_comparison_required",
+                "quote": "Requested workup has no prior rating pair to compare.",
+                "start": 378,
+                "end": 431
+              },
+              {
+                "id": "FACT-BC-1056-010",
+                "key": "disability_baseline_required",
+                "quote": "No additional baseline disability assessment is due for this review.",
+                "start": 432,
+                "end": 500
+              },
+              {
+                "id": "FACT-BC-1056-011",
+                "key": "guidance_modality",
+                "quote": "Requested facility procedure uses fluoroscopy.",
+                "start": 501,
+                "end": 547
+              },
+              {
+                "id": "FACT-BC-1056-012",
+                "key": "regions_count",
+                "quote": "The plan names the lumbar region alone.",
+                "start": 548,
+                "end": 587
+              },
+              {
+                "id": "FACT-BC-1056-013",
+                "key": "lumbar_levels_count",
+                "quote": "The requested target is right L4-L5 only.",
+                "start": 588,
+                "end": 629
+              },
+              {
+                "id": "FACT-BC-1056-014",
+                "key": "provider_credential_verified",
+                "quote": "Facility roster confirms outpatient credentials.",
+                "start": 630,
+                "end": 678
+              },
+              {
+                "id": "FACT-BC-1056-015",
+                "key": "case_exception_present",
+                "quote": "The intake review records no additional procedure circumstances.",
+                "start": 679,
+                "end": 743
+              },
+              {
+                "id": "FACT-BC-1056-016",
+                "key": "diagnostic_intent",
+                "quote": "The requested medial branch block is diagnostic.",
+                "start": 744,
+                "end": 792
+              },
+              {
+                "id": "FACT-BC-1056-017",
+                "key": "ablation_pathway_considered",
+                "quote": "The original order documents the downstream pathway.",
+                "start": 793,
+                "end": 845
+              },
+              {
+                "id": "FACT-BC-1056-018",
+                "key": "diagnostic_history_complete",
+                "quote": "The regional diagnostic history is reconciled.",
+                "start": 846,
+                "end": 892
+              }
+            ]
+          }
+        ],
+        "requirements": [
+          {
+            "id": "FCT-01",
+            "label": "Pain and functional measure",
+            "status": "met",
+            "evidenceIds": [
+              "FACT-BC-1056-001",
+              "FACT-BC-1056-002"
+            ],
+            "manual": false
+          },
+          {
+            "id": "FCT-02",
+            "label": "Symptom history",
+            "status": "met",
+            "evidenceIds": [
+              "FACT-BC-1056-003"
+            ],
+            "manual": false
+          },
+          {
+            "id": "FCT-03",
+            "label": "Response to conservative care",
+            "status": "met",
+            "evidenceIds": [
+              "FACT-BC-1056-004"
+            ],
+            "manual": false
+          },
+          {
+            "id": "FCT-04",
+            "label": "Neurologic assessment",
+            "status": "met",
+            "evidenceIds": [
+              "FACT-BC-1056-005",
+              "FACT-BC-1056-006"
+            ],
+            "manual": false
+          },
+          {
+            "id": "FCT-05",
+            "label": "Other explanations for the index complaint",
+            "status": "met",
+            "evidenceIds": [
+              "FACT-BC-1056-007"
+            ],
+            "manual": false
+          },
+          {
+            "id": "FCT-06",
+            "label": "Measurement documentation",
+            "status": "met",
+            "evidenceIds": [
+              "FACT-BC-1056-008",
+              "FACT-BC-1056-009",
+              "FACT-BC-1056-010"
+            ],
+            "manual": false
+          },
+          {
+            "id": "FCT-07",
+            "label": "Image guidance",
+            "status": "met",
+            "evidenceIds": [
+              "FACT-BC-1056-011"
+            ],
+            "manual": false
+          },
+          {
+            "id": "FCT-08",
+            "label": "Spinal region and levels",
+            "status": "met",
+            "evidenceIds": [
+              "FACT-BC-1056-012",
+              "FACT-BC-1056-013"
+            ],
+            "manual": false
+          },
+          {
+            "id": "FCT-09",
+            "label": "Diagnostic intent",
+            "status": "met",
+            "evidenceIds": [
+              "FACT-BC-1056-016",
+              "FACT-BC-1056-017"
+            ],
+            "manual": false
+          },
+          {
+            "id": "FCT-12",
+            "label": "Regional diagnostic session history",
+            "status": "met",
+            "evidenceIds": [
+              "FACT-BC-1056-018"
+            ],
+            "manual": false
+          },
+          {
+            "id": "FCT-17",
+            "label": "Outpatient credentials",
+            "status": "met",
+            "evidenceIds": [
+              "FACT-BC-1056-014"
+            ],
+            "manual": false
+          },
+          {
+            "id": "FCT-18",
+            "label": "Additional circumstances",
+            "status": "met",
+            "evidenceIds": [
+              "FACT-BC-1056-015"
+            ],
+            "manual": false
+          }
+        ]
+      },
+      "revised": null,
+      "payloadHash": "0431994e60ef9d4cd878aba2b21b40ac6b25108406c292686f175c7a13b4dc26",
+      "authorization": {
+        "synthetic": true,
+        "authorization_id": "DEMO-AUTH-5975A4D4DF78F7FEF7D4",
+        "case_id": "BC-1056",
+        "draft_version": 1,
+        "plan_id": "BC-DEMO-MA-B",
+        "payer_id": "BC-DEMO-MA",
+        "service": {
+          "member_id": "SYN-BC-1056",
+          "coverage_id": "COVERAGE-BC-1056",
+          "service_id": "PROC-LUMBAR-MBB",
+          "site": "hospital_outpatient",
+          "laterality": "right",
+          "levels": [
+            "L4-L5"
+          ],
+          "units": 1,
+          "rendering_provider_id": "SYN-PROVIDER-1"
+        },
+        "valid_from": "2026-11-12",
+        "valid_through": "2026-12-19",
+        "provider_specific": true
+      }
+    },
+    {
+      "id": "BC-1058",
+      "title": "Two-unit reconciliation",
+      "procedure": "Lumbar medial branch block",
+      "site": "Hospital outpatient",
+      "urgency": "routine",
+      "variant": "claim",
+      "focus": "FCT-08",
+      "intendedDate": "2026-11-19",
+      "unitsPerformed": 2,
+      "initialAppointment": null,
+      "status": "SERVICE_PERFORMED",
+      "plan": "Demo MA · Deductible and coinsurance",
+      "policy": "2026.1",
+      "policySource": 59,
+      "baseline": {
+        "route": "ready",
+        "met": 12,
+        "total": 12,
+        "basisPoints": 10000,
+        "documents": [
+          {
+            "documentId": "DOC-BC-1058",
+            "version": 1,
+            "text": "The current lumbar symptoms are moderate and axial.\nThe ODI entry documents difficulty standing.\nThe same symptom has persisted for five months.\nThe tolerated exercise course gave no lasting relief.\nReview finds no untreated radiculopathy.\nReview finds no neurogenic claudication.\nExam and imaging identify no competing explanation.\nIndex pain is documented with the NRS scale.\nRequested workup has no prior rating pair to compare.\nNo additional baseline disability assessment is due for this review.\nRequested facility procedure uses fluoroscopy.\nThe plan names the lumbar region alone.\nThe requested targets are right L3-L4 and L4-L5.\nFacility roster confirms outpatient credentials.\nThe intake review records no additional procedure circumstances.\nThe requested medial branch block is diagnostic.\nThe original order documents the downstream pathway.\nThe regional diagnostic history is reconciled.",
+            "recorded": "2026-11-10",
+            "authorRole": "Clinician",
+            "facts": [
+              {
+                "id": "FACT-BC-1058-001",
+                "key": "moderate_axial_lumbar_pain",
+                "quote": "The current lumbar symptoms are moderate and axial.",
+                "start": 0,
+                "end": 51
+              },
+              {
+                "id": "FACT-BC-1058-002",
+                "key": "functional_deficit_documented",
+                "quote": "The ODI entry documents difficulty standing.",
+                "start": 52,
+                "end": 96
+              },
+              {
+                "id": "FACT-BC-1058-003",
+                "key": "pain_duration",
+                "quote": "The same symptom has persisted for five months.",
+                "start": 97,
+                "end": 144
+              },
+              {
+                "id": "FACT-BC-1058-004",
+                "key": "conservative_care_failed",
+                "quote": "The tolerated exercise course gave no lasting relief.",
+                "start": 145,
+                "end": 198
+              },
+              {
+                "id": "FACT-BC-1058-005",
+                "key": "no_untreated_radiculopathy",
+                "quote": "Review finds no untreated radiculopathy.",
+                "start": 199,
+                "end": 239
+              },
+              {
+                "id": "FACT-BC-1058-006",
+                "key": "no_neurogenic_claudication",
+                "quote": "Review finds no neurogenic claudication.",
+                "start": 240,
+                "end": 280
+              },
+              {
+                "id": "FACT-BC-1058-007",
+                "key": "alternative_cause_absent",
+                "quote": "Exam and imaging identify no competing explanation.",
+                "start": 281,
+                "end": 332
+              },
+              {
+                "id": "FACT-BC-1058-008",
+                "key": "baseline_pain_measure_documented",
+                "quote": "Index pain is documented with the NRS scale.",
+                "start": 333,
+                "end": 377
+              },
+              {
+                "id": "FACT-BC-1058-009",
+                "key": "diagnostic_measure_comparison_required",
+                "quote": "Requested workup has no prior rating pair to compare.",
+                "start": 378,
+                "end": 431
+              },
+              {
+                "id": "FACT-BC-1058-010",
+                "key": "disability_baseline_required",
+                "quote": "No additional baseline disability assessment is due for this review.",
+                "start": 432,
+                "end": 500
+              },
+              {
+                "id": "FACT-BC-1058-011",
+                "key": "guidance_modality",
+                "quote": "Requested facility procedure uses fluoroscopy.",
+                "start": 501,
+                "end": 547
+              },
+              {
+                "id": "FACT-BC-1058-012",
+                "key": "regions_count",
+                "quote": "The plan names the lumbar region alone.",
+                "start": 548,
+                "end": 587
+              },
+              {
+                "id": "FACT-BC-1058-013",
+                "key": "lumbar_levels_count",
+                "quote": "The requested targets are right L3-L4 and L4-L5.",
+                "start": 588,
+                "end": 636
+              },
+              {
+                "id": "FACT-BC-1058-014",
+                "key": "provider_credential_verified",
+                "quote": "Facility roster confirms outpatient credentials.",
+                "start": 637,
+                "end": 685
+              },
+              {
+                "id": "FACT-BC-1058-015",
+                "key": "case_exception_present",
+                "quote": "The intake review records no additional procedure circumstances.",
+                "start": 686,
+                "end": 750
+              },
+              {
+                "id": "FACT-BC-1058-016",
+                "key": "diagnostic_intent",
+                "quote": "The requested medial branch block is diagnostic.",
+                "start": 751,
+                "end": 799
+              },
+              {
+                "id": "FACT-BC-1058-017",
+                "key": "ablation_pathway_considered",
+                "quote": "The original order documents the downstream pathway.",
+                "start": 800,
+                "end": 852
+              },
+              {
+                "id": "FACT-BC-1058-018",
+                "key": "diagnostic_history_complete",
+                "quote": "The regional diagnostic history is reconciled.",
+                "start": 853,
+                "end": 899
+              }
+            ]
+          }
+        ],
+        "requirements": [
+          {
+            "id": "FCT-01",
+            "label": "Pain and functional measure",
+            "status": "met",
+            "evidenceIds": [
+              "FACT-BC-1058-001",
+              "FACT-BC-1058-002"
+            ],
+            "manual": false
+          },
+          {
+            "id": "FCT-02",
+            "label": "Symptom history",
+            "status": "met",
+            "evidenceIds": [
+              "FACT-BC-1058-003"
+            ],
+            "manual": false
+          },
+          {
+            "id": "FCT-03",
+            "label": "Response to conservative care",
+            "status": "met",
+            "evidenceIds": [
+              "FACT-BC-1058-004"
+            ],
+            "manual": false
+          },
+          {
+            "id": "FCT-04",
+            "label": "Neurologic assessment",
+            "status": "met",
+            "evidenceIds": [
+              "FACT-BC-1058-005",
+              "FACT-BC-1058-006"
+            ],
+            "manual": false
+          },
+          {
+            "id": "FCT-05",
+            "label": "Other explanations for the index complaint",
+            "status": "met",
+            "evidenceIds": [
+              "FACT-BC-1058-007"
+            ],
+            "manual": false
+          },
+          {
+            "id": "FCT-06",
+            "label": "Measurement documentation",
+            "status": "met",
+            "evidenceIds": [
+              "FACT-BC-1058-008",
+              "FACT-BC-1058-009",
+              "FACT-BC-1058-010"
+            ],
+            "manual": false
+          },
+          {
+            "id": "FCT-07",
+            "label": "Image guidance",
+            "status": "met",
+            "evidenceIds": [
+              "FACT-BC-1058-011"
+            ],
+            "manual": false
+          },
+          {
+            "id": "FCT-08",
+            "label": "Spinal region and levels",
+            "status": "met",
+            "evidenceIds": [
+              "FACT-BC-1058-012",
+              "FACT-BC-1058-013"
+            ],
+            "manual": false
+          },
+          {
+            "id": "FCT-09",
+            "label": "Diagnostic intent",
+            "status": "met",
+            "evidenceIds": [
+              "FACT-BC-1058-016",
+              "FACT-BC-1058-017"
+            ],
+            "manual": false
+          },
+          {
+            "id": "FCT-12",
+            "label": "Regional diagnostic session history",
+            "status": "met",
+            "evidenceIds": [
+              "FACT-BC-1058-018"
+            ],
+            "manual": false
+          },
+          {
+            "id": "FCT-17",
+            "label": "Outpatient credentials",
+            "status": "met",
+            "evidenceIds": [
+              "FACT-BC-1058-014"
+            ],
+            "manual": false
+          },
+          {
+            "id": "FCT-18",
+            "label": "Additional circumstances",
+            "status": "met",
+            "evidenceIds": [
+              "FACT-BC-1058-015"
+            ],
+            "manual": false
+          }
+        ]
+      },
+      "revised": null,
+      "payloadHash": "72ef68802752d2e1670f0d7a37de7000d371a895b4edd110e955bdc9eeec9e95",
+      "authorization": {
+        "synthetic": true,
+        "authorization_id": "DEMO-AUTH-B7C04633120FDD12CB32",
+        "case_id": "BC-1058",
+        "draft_version": 1,
+        "plan_id": "BC-DEMO-MA-B",
+        "payer_id": "BC-DEMO-MA",
+        "service": {
+          "member_id": "SYN-BC-1058",
+          "coverage_id": "COVERAGE-BC-1058",
+          "service_id": "PROC-LUMBAR-MBB",
+          "site": "hospital_outpatient",
+          "laterality": "right",
+          "levels": [
+            "L3-L4",
+            "L4-L5"
+          ],
+          "units": 2,
+          "rendering_provider_id": "SYN-PROVIDER-1"
+        },
+        "valid_from": "2026-11-12",
+        "valid_through": "2026-12-19",
+        "provider_specific": true
+      }
+    },
+    {
+      "id": "BC-1060",
+      "title": "Confirmatory block",
+      "procedure": "Lumbar medial branch block",
+      "site": "Hospital outpatient",
+      "urgency": "routine",
+      "variant": "ready",
+      "focus": "FCT-10",
+      "intendedDate": "2026-11-19",
+      "unitsPerformed": 1,
+      "initialAppointment": null,
+      "status": "REQUIREMENTS_RESOLVED",
+      "plan": "Demo MA · Deductible and coinsurance",
+      "policy": "2026.1",
+      "policySource": 59,
+      "baseline": {
+        "route": "ready",
+        "met": 14,
+        "total": 14,
+        "basisPoints": 10000,
+        "documents": [
+          {
+            "documentId": "DOC-BC-1060",
+            "version": 1,
+            "text": "The current lumbar symptoms are moderate and axial.\nThe ODI entry documents difficulty standing.\nThe same symptom has persisted for five months.\nThe tolerated exercise course gave no lasting relief.\nReview finds no untreated radiculopathy.\nReview finds no neurogenic claudication.\nExam and imaging identify no competing explanation.\nIndex pain is documented with the NRS scale.\nRequested workup has no prior rating pair to compare.\nNo additional baseline disability assessment is due for this review.\nRequested facility procedure uses fluoroscopy.\nThe plan names the lumbar region alone.\nThe requested target is right L4-L5 only.\nFacility roster confirms outpatient credentials.\nThe intake review records no additional procedure circumstances.\nThe requested medial branch block is diagnostic.\nThe original order documents the downstream pathway.\nThe regional diagnostic history is reconciled.\nMBB-A at right L4-L5 was completed.\nMBB-A at right L4-L5 matches the current target.\nMBB-A at right L4-L5 recorded duration consistent with the agent.\nMBB-A at right L4-L5 used NRS both times.\nThe procedural review linked MBB-A at right L4-L5 to the qualifying workup.\nFirst block diary records 85% index relief.\nThe first block record and follow-up are reconciled.\nMBB-A is the first diagnostic block.\nThe documented initial block was performed September 30.",
+            "recorded": "2026-11-10",
+            "authorRole": "Clinician",
+            "facts": [
+              {
+                "id": "FACT-BC-1060-001",
+                "key": "moderate_axial_lumbar_pain",
+                "quote": "The current lumbar symptoms are moderate and axial.",
+                "start": 0,
+                "end": 51
+              },
+              {
+                "id": "FACT-BC-1060-002",
+                "key": "functional_deficit_documented",
+                "quote": "The ODI entry documents difficulty standing.",
+                "start": 52,
+                "end": 96
+              },
+              {
+                "id": "FACT-BC-1060-003",
+                "key": "pain_duration",
+                "quote": "The same symptom has persisted for five months.",
+                "start": 97,
+                "end": 144
+              },
+              {
+                "id": "FACT-BC-1060-004",
+                "key": "conservative_care_failed",
+                "quote": "The tolerated exercise course gave no lasting relief.",
+                "start": 145,
+                "end": 198
+              },
+              {
+                "id": "FACT-BC-1060-005",
+                "key": "no_untreated_radiculopathy",
+                "quote": "Review finds no untreated radiculopathy.",
+                "start": 199,
+                "end": 239
+              },
+              {
+                "id": "FACT-BC-1060-006",
+                "key": "no_neurogenic_claudication",
+                "quote": "Review finds no neurogenic claudication.",
+                "start": 240,
+                "end": 280
+              },
+              {
+                "id": "FACT-BC-1060-007",
+                "key": "alternative_cause_absent",
+                "quote": "Exam and imaging identify no competing explanation.",
+                "start": 281,
+                "end": 332
+              },
+              {
+                "id": "FACT-BC-1060-008",
+                "key": "baseline_pain_measure_documented",
+                "quote": "Index pain is documented with the NRS scale.",
+                "start": 333,
+                "end": 377
+              },
+              {
+                "id": "FACT-BC-1060-009",
+                "key": "diagnostic_measure_comparison_required",
+                "quote": "Requested workup has no prior rating pair to compare.",
+                "start": 378,
+                "end": 431
+              },
+              {
+                "id": "FACT-BC-1060-010",
+                "key": "disability_baseline_required",
+                "quote": "No additional baseline disability assessment is due for this review.",
+                "start": 432,
+                "end": 500
+              },
+              {
+                "id": "FACT-BC-1060-011",
+                "key": "guidance_modality",
+                "quote": "Requested facility procedure uses fluoroscopy.",
+                "start": 501,
+                "end": 547
+              },
+              {
+                "id": "FACT-BC-1060-012",
+                "key": "regions_count",
+                "quote": "The plan names the lumbar region alone.",
+                "start": 548,
+                "end": 587
+              },
+              {
+                "id": "FACT-BC-1060-013",
+                "key": "lumbar_levels_count",
+                "quote": "The requested target is right L4-L5 only.",
+                "start": 588,
+                "end": 629
+              },
+              {
+                "id": "FACT-BC-1060-014",
+                "key": "provider_credential_verified",
+                "quote": "Facility roster confirms outpatient credentials.",
+                "start": 630,
+                "end": 678
+              },
+              {
+                "id": "FACT-BC-1060-015",
+                "key": "case_exception_present",
+                "quote": "The intake review records no additional procedure circumstances.",
+                "start": 679,
+                "end": 743
+              },
+              {
+                "id": "FACT-BC-1060-016",
+                "key": "diagnostic_intent",
+                "quote": "The requested medial branch block is diagnostic.",
+                "start": 744,
+                "end": 792
+              },
+              {
+                "id": "FACT-BC-1060-017",
+                "key": "ablation_pathway_considered",
+                "quote": "The original order documents the downstream pathway.",
+                "start": 793,
+                "end": 845
+              },
+              {
+                "id": "FACT-BC-1060-018",
+                "key": "diagnostic_history_complete",
+                "quote": "The regional diagnostic history is reconciled.",
+                "start": 846,
+                "end": 892
+              },
+              {
+                "id": "FACT-BC-1060-019",
+                "key": "diagnostic_session",
+                "quote": "MBB-A at right L4-L5 was completed.",
+                "start": 893,
+                "end": 928
+              },
+              {
+                "id": "FACT-BC-1060-020",
+                "key": "first_block_matches_target",
+                "quote": "MBB-A at right L4-L5 matches the current target.",
+                "start": 929,
+                "end": 977
+              },
+              {
+                "id": "FACT-BC-1060-021",
+                "key": "duration_consistent",
+                "quote": "MBB-A at right L4-L5 recorded duration consistent with the agent.",
+                "start": 978,
+                "end": 1043
+              },
+              {
+                "id": "FACT-BC-1060-022",
+                "key": "same_diagnostic_pain_scale",
+                "quote": "MBB-A at right L4-L5 used NRS both times.",
+                "start": 1044,
+                "end": 1085
+              },
+              {
+                "id": "FACT-BC-1060-023",
+                "key": "qualifying_block",
+                "quote": "The procedural review linked MBB-A at right L4-L5 to the qualifying workup.",
+                "start": 1086,
+                "end": 1161
+              },
+              {
+                "id": "FACT-BC-1060-024",
+                "key": "relief_bps",
+                "quote": "First block diary records 85% index relief.",
+                "start": 1162,
+                "end": 1205
+              },
+              {
+                "id": "FACT-BC-1060-025",
+                "key": "first_block_record_complete",
+                "quote": "The first block record and follow-up are reconciled.",
+                "start": 1206,
+                "end": 1258
+              },
+              {
+                "id": "FACT-BC-1060-026",
+                "key": "is_first_diagnostic_block",
+                "quote": "MBB-A is the first diagnostic block.",
+                "start": 1259,
+                "end": 1295
+              },
+              {
+                "id": "FACT-BC-1060-027",
+                "key": "initial_block_date",
+                "quote": "The documented initial block was performed September 30.",
+                "start": 1296,
+                "end": 1352
+              }
+            ]
+          }
+        ],
+        "requirements": [
+          {
+            "id": "FCT-01",
+            "label": "Pain and functional measure",
+            "status": "met",
+            "evidenceIds": [
+              "FACT-BC-1060-001",
+              "FACT-BC-1060-002"
+            ],
+            "manual": false
+          },
+          {
+            "id": "FCT-02",
+            "label": "Symptom history",
+            "status": "met",
+            "evidenceIds": [
+              "FACT-BC-1060-003"
+            ],
+            "manual": false
+          },
+          {
+            "id": "FCT-03",
+            "label": "Response to conservative care",
+            "status": "met",
+            "evidenceIds": [
+              "FACT-BC-1060-004"
+            ],
+            "manual": false
+          },
+          {
+            "id": "FCT-04",
+            "label": "Neurologic assessment",
+            "status": "met",
+            "evidenceIds": [
+              "FACT-BC-1060-005",
+              "FACT-BC-1060-006"
+            ],
+            "manual": false
+          },
+          {
+            "id": "FCT-05",
+            "label": "Other explanations for the index complaint",
+            "status": "met",
+            "evidenceIds": [
+              "FACT-BC-1060-007"
+            ],
+            "manual": false
+          },
+          {
+            "id": "FCT-06",
+            "label": "Measurement documentation",
+            "status": "met",
+            "evidenceIds": [
+              "FACT-BC-1060-008",
+              "FACT-BC-1060-009",
+              "FACT-BC-1060-010",
+              "FACT-BC-1060-022"
+            ],
+            "manual": false
+          },
+          {
+            "id": "FCT-07",
+            "label": "Image guidance",
+            "status": "met",
+            "evidenceIds": [
+              "FACT-BC-1060-011"
+            ],
+            "manual": false
+          },
+          {
+            "id": "FCT-08",
+            "label": "Spinal region and levels",
+            "status": "met",
+            "evidenceIds": [
+              "FACT-BC-1060-012",
+              "FACT-BC-1060-013"
+            ],
+            "manual": false
+          },
+          {
+            "id": "FCT-09",
+            "label": "Diagnostic intent",
+            "status": "met",
+            "evidenceIds": [
+              "FACT-BC-1060-016",
+              "FACT-BC-1060-017"
+            ],
+            "manual": false
+          },
+          {
+            "id": "FCT-10",
+            "label": "First block response",
+            "status": "met",
+            "evidenceIds": [
+              "FACT-BC-1060-019",
+              "FACT-BC-1060-020",
+              "FACT-BC-1060-021",
+              "FACT-BC-1060-022",
+              "FACT-BC-1060-024",
+              "FACT-BC-1060-026"
+            ],
+            "manual": false
+          },
+          {
+            "id": "FCT-11",
+            "label": "Interval between diagnostic blocks",
+            "status": "met",
+            "evidenceIds": [
+              "FACT-BC-1060-027"
+            ],
+            "manual": false
+          },
+          {
+            "id": "FCT-12",
+            "label": "Regional diagnostic session history",
+            "status": "met",
+            "evidenceIds": [
+              "FACT-BC-1060-018",
+              "FACT-BC-1060-019"
+            ],
+            "manual": false
+          },
+          {
+            "id": "FCT-17",
+            "label": "Outpatient credentials",
+            "status": "met",
+            "evidenceIds": [
+              "FACT-BC-1060-014"
+            ],
+            "manual": false
+          },
+          {
+            "id": "FCT-18",
+            "label": "Additional circumstances",
+            "status": "met",
+            "evidenceIds": [
+              "FACT-BC-1060-015"
+            ],
+            "manual": false
+          }
+        ]
+      },
+      "revised": null,
+      "payloadHash": "df6667e541f6f7c308bfbb6797e19b99de8db14d586339de25bb58a8ff0acc43",
+      "authorization": {
+        "synthetic": true,
+        "authorization_id": "DEMO-AUTH-7E3DE36F8C61650E775A",
+        "case_id": "BC-1060",
+        "draft_version": 1,
+        "plan_id": "BC-DEMO-MA-B",
+        "payer_id": "BC-DEMO-MA",
+        "service": {
+          "member_id": "SYN-BC-1060",
+          "coverage_id": "COVERAGE-BC-1060",
+          "service_id": "PROC-LUMBAR-MBB",
+          "site": "hospital_outpatient",
+          "laterality": "right",
+          "levels": [
+            "L4-L5"
+          ],
+          "units": 1,
+          "rendering_provider_id": "SYN-PROVIDER-1"
+        },
+        "valid_from": "2026-11-12",
+        "valid_through": "2026-12-19",
+        "provider_specific": true
+      }
+    },
+    {
+      "id": "BC-1062",
+      "title": "Authorization date check",
+      "procedure": "Lumbar medial branch block",
+      "site": "Hospital outpatient",
+      "urgency": "routine",
+      "variant": "authorized",
+      "focus": "FCT-09",
+      "intendedDate": "2026-11-19",
+      "unitsPerformed": 1,
+      "initialAppointment": "2026-12-20",
+      "status": "PAYER_APPROVED",
+      "plan": "Demo MA · Fixed copay",
+      "policy": "2026.1",
+      "policySource": 59,
+      "baseline": {
+        "route": "ready",
+        "met": 12,
+        "total": 12,
+        "basisPoints": 10000,
+        "documents": [
+          {
+            "documentId": "DOC-BC-1062",
+            "version": 1,
+            "text": "The current lumbar symptoms are moderate and axial.\nThe ODI entry documents difficulty standing.\nThe same symptom has persisted for five months.\nThe tolerated exercise course gave no lasting relief.\nReview finds no untreated radiculopathy.\nReview finds no neurogenic claudication.\nExam and imaging identify no competing explanation.\nIndex pain is documented with the NRS scale.\nRequested workup has no prior rating pair to compare.\nNo additional baseline disability assessment is due for this review.\nRequested facility procedure uses fluoroscopy.\nThe plan names the lumbar region alone.\nThe requested target is right L4-L5 only.\nFacility roster confirms outpatient credentials.\nThe intake review records no additional procedure circumstances.\nThe requested medial branch block is diagnostic.\nThe original order documents the downstream pathway.\nThe regional diagnostic history is reconciled.",
+            "recorded": "2026-11-10",
+            "authorRole": "Clinician",
+            "facts": [
+              {
+                "id": "FACT-BC-1062-001",
+                "key": "moderate_axial_lumbar_pain",
+                "quote": "The current lumbar symptoms are moderate and axial.",
+                "start": 0,
+                "end": 51
+              },
+              {
+                "id": "FACT-BC-1062-002",
+                "key": "functional_deficit_documented",
+                "quote": "The ODI entry documents difficulty standing.",
+                "start": 52,
+                "end": 96
+              },
+              {
+                "id": "FACT-BC-1062-003",
+                "key": "pain_duration",
+                "quote": "The same symptom has persisted for five months.",
+                "start": 97,
+                "end": 144
+              },
+              {
+                "id": "FACT-BC-1062-004",
+                "key": "conservative_care_failed",
+                "quote": "The tolerated exercise course gave no lasting relief.",
+                "start": 145,
+                "end": 198
+              },
+              {
+                "id": "FACT-BC-1062-005",
+                "key": "no_untreated_radiculopathy",
+                "quote": "Review finds no untreated radiculopathy.",
+                "start": 199,
+                "end": 239
+              },
+              {
+                "id": "FACT-BC-1062-006",
+                "key": "no_neurogenic_claudication",
+                "quote": "Review finds no neurogenic claudication.",
+                "start": 240,
+                "end": 280
+              },
+              {
+                "id": "FACT-BC-1062-007",
+                "key": "alternative_cause_absent",
+                "quote": "Exam and imaging identify no competing explanation.",
+                "start": 281,
+                "end": 332
+              },
+              {
+                "id": "FACT-BC-1062-008",
+                "key": "baseline_pain_measure_documented",
+                "quote": "Index pain is documented with the NRS scale.",
+                "start": 333,
+                "end": 377
+              },
+              {
+                "id": "FACT-BC-1062-009",
+                "key": "diagnostic_measure_comparison_required",
+                "quote": "Requested workup has no prior rating pair to compare.",
+                "start": 378,
+                "end": 431
+              },
+              {
+                "id": "FACT-BC-1062-010",
+                "key": "disability_baseline_required",
+                "quote": "No additional baseline disability assessment is due for this review.",
+                "start": 432,
+                "end": 500
+              },
+              {
+                "id": "FACT-BC-1062-011",
+                "key": "guidance_modality",
+                "quote": "Requested facility procedure uses fluoroscopy.",
+                "start": 501,
+                "end": 547
+              },
+              {
+                "id": "FACT-BC-1062-012",
+                "key": "regions_count",
+                "quote": "The plan names the lumbar region alone.",
+                "start": 548,
+                "end": 587
+              },
+              {
+                "id": "FACT-BC-1062-013",
+                "key": "lumbar_levels_count",
+                "quote": "The requested target is right L4-L5 only.",
+                "start": 588,
+                "end": 629
+              },
+              {
+                "id": "FACT-BC-1062-014",
+                "key": "provider_credential_verified",
+                "quote": "Facility roster confirms outpatient credentials.",
+                "start": 630,
+                "end": 678
+              },
+              {
+                "id": "FACT-BC-1062-015",
+                "key": "case_exception_present",
+                "quote": "The intake review records no additional procedure circumstances.",
+                "start": 679,
+                "end": 743
+              },
+              {
+                "id": "FACT-BC-1062-016",
+                "key": "diagnostic_intent",
+                "quote": "The requested medial branch block is diagnostic.",
+                "start": 744,
+                "end": 792
+              },
+              {
+                "id": "FACT-BC-1062-017",
+                "key": "ablation_pathway_considered",
+                "quote": "The original order documents the downstream pathway.",
+                "start": 793,
+                "end": 845
+              },
+              {
+                "id": "FACT-BC-1062-018",
+                "key": "diagnostic_history_complete",
+                "quote": "The regional diagnostic history is reconciled.",
+                "start": 846,
+                "end": 892
+              }
+            ]
+          }
+        ],
+        "requirements": [
+          {
+            "id": "FCT-01",
+            "label": "Pain and functional measure",
+            "status": "met",
+            "evidenceIds": [
+              "FACT-BC-1062-001",
+              "FACT-BC-1062-002"
+            ],
+            "manual": false
+          },
+          {
+            "id": "FCT-02",
+            "label": "Symptom history",
+            "status": "met",
+            "evidenceIds": [
+              "FACT-BC-1062-003"
+            ],
+            "manual": false
+          },
+          {
+            "id": "FCT-03",
+            "label": "Response to conservative care",
+            "status": "met",
+            "evidenceIds": [
+              "FACT-BC-1062-004"
+            ],
+            "manual": false
+          },
+          {
+            "id": "FCT-04",
+            "label": "Neurologic assessment",
+            "status": "met",
+            "evidenceIds": [
+              "FACT-BC-1062-005",
+              "FACT-BC-1062-006"
+            ],
+            "manual": false
+          },
+          {
+            "id": "FCT-05",
+            "label": "Other explanations for the index complaint",
+            "status": "met",
+            "evidenceIds": [
+              "FACT-BC-1062-007"
+            ],
+            "manual": false
+          },
+          {
+            "id": "FCT-06",
+            "label": "Measurement documentation",
+            "status": "met",
+            "evidenceIds": [
+              "FACT-BC-1062-008",
+              "FACT-BC-1062-009",
+              "FACT-BC-1062-010"
+            ],
+            "manual": false
+          },
+          {
+            "id": "FCT-07",
+            "label": "Image guidance",
+            "status": "met",
+            "evidenceIds": [
+              "FACT-BC-1062-011"
+            ],
+            "manual": false
+          },
+          {
+            "id": "FCT-08",
+            "label": "Spinal region and levels",
+            "status": "met",
+            "evidenceIds": [
+              "FACT-BC-1062-012",
+              "FACT-BC-1062-013"
+            ],
+            "manual": false
+          },
+          {
+            "id": "FCT-09",
+            "label": "Diagnostic intent",
+            "status": "met",
+            "evidenceIds": [
+              "FACT-BC-1062-016",
+              "FACT-BC-1062-017"
+            ],
+            "manual": false
+          },
+          {
+            "id": "FCT-12",
+            "label": "Regional diagnostic session history",
+            "status": "met",
+            "evidenceIds": [
+              "FACT-BC-1062-018"
+            ],
+            "manual": false
+          },
+          {
+            "id": "FCT-17",
+            "label": "Outpatient credentials",
+            "status": "met",
+            "evidenceIds": [
+              "FACT-BC-1062-014"
+            ],
+            "manual": false
+          },
+          {
+            "id": "FCT-18",
+            "label": "Additional circumstances",
+            "status": "met",
+            "evidenceIds": [
+              "FACT-BC-1062-015"
+            ],
+            "manual": false
+          }
+        ]
+      },
+      "revised": null,
+      "payloadHash": "714c1e9f4bdd180c7e1d748c973416a1e70c231b7c9e21856d6405805b9f7642",
+      "authorization": {
+        "synthetic": true,
+        "authorization_id": "DEMO-AUTH-9132D2572155992FC85F",
+        "case_id": "BC-1062",
+        "draft_version": 1,
+        "plan_id": "BC-DEMO-MA-A",
+        "payer_id": "BC-DEMO-MA",
+        "service": {
+          "member_id": "SYN-BC-1062",
+          "coverage_id": "COVERAGE-BC-1062",
+          "service_id": "PROC-LUMBAR-MBB",
+          "site": "hospital_outpatient",
+          "laterality": "right",
+          "levels": [
+            "L4-L5"
+          ],
+          "units": 1,
+          "rendering_provider_id": "SYN-PROVIDER-1"
+        },
+        "valid_from": "2026-11-12",
+        "valid_through": "2026-12-19",
+        "provider_specific": true
+      }
+    }
+  ]
+}

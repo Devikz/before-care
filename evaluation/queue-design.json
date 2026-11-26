@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "synthetic": true,
+  "seed": 20261124,
+  "experiment_code": 7,
+  "warmup_days": 30,
+  "accrual_days": 90,
+  "followup_days": 30,
+  "replicates": 200,
+  "reviewers": 3,
+  "weekday_shift_hours": [8, 17],
+  "mean_arrivals": {"weekday": 21, "weekend": 4},
+  "clinician_urgency_shares": {"urgent": 0.06, "expedited": 0.18, "routine": 0.76},
+  "internal_deadline_hours": {"urgent": 18, "expedited": 48, "routine": 120},
+  "maximum_eligible_wait_hours": {"urgent": 8, "expedited": 24, "routine": 72},
+  "deadline_jitter": [0.75, 1.25],
+  "unreviewable_probability": 0.07,
+  "gap_priority_hours": 10,
+  "cumulative_incidence_hours": [0, 6, 12, 24, 48, 72, 120, 168, 336, 504, 720]
+}

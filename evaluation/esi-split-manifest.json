@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "synthetic": true,
+  "sealed_at": "2026-11-25T11:39:18-05:00",
+  "assessor": "One implementer authored and separately source-audited the synthetic requirements.",
+  "study": "One-shot lumbar-to-ESI transfer with a separately fixed adaptation evaluation split.",
+  "baseline_source": {
+    "src/before_care/extraction/baseline.py": "f57249532bb9612cdae72aa962fa84910677c3a16d98f96f004f3dc08f258a91",
+    "src/before_care/extraction/verification.py": "29d56ef22c62d35ede0577dd0f34cb98e80ffda6a5df74cfeba0f162cfd5a5a7",
+    "src/before_care/extraction/retrieval.py": "9a5be9b7ffd7c1bd7a1c7ce7e8670bce3173872908035611a94fee8e14275a9e",
+    "src/before_care/extraction/evaluation.py": "652094f54ca27c29e211daa05006e81f719bab4c035a5d7c13ca54d34533a09f",
+    "src/before_care/core/predicates.py": "0cead4b591cf8155b4df034ac35355dd1ef9b461debb44ca8222800483197017"
+  },
+  "policy_sha256": "9d89bad54c6c9624561432a94444203869d88deaf52abd9fcf5128eefba2859e",
+  "splits": {
+    "transfer": {
+      "cases": 30,
+      "path": "evaluation/heldout/sealed/esi",
+      "sha256": {
+        "inputs.jsonl": "df9ddbcbbdeb749bb0ddcd22ae13b0c59953bc6fba62708131392ae7e0fa5ccf",
+        "labels.jsonl": "fb670e46978bff22937f3c1226a3a139e7f7dad0816ec9c149e9bb68a39ed1b3"
+      }
+    },
+    "adaptation": {
+      "cases": 18,
+      "path": "data/local/esi-adaptation",
+      "sha256": {
+        "inputs.jsonl": "6a6c0867e8de3abba422747ecb78a8d15d444d4c44b65e3abc096906b223b9f8",
+        "labels.jsonl": "09ee9eab578a6a9e3cba4abd6b3931e0638e44b4fa9e665e7ab99c5c60bfe4aa"
+      }
+    },
+    "development": {
+      "cases": 6,
+      "path": "data/local/esi-development",
+      "sha256": {
+        "inputs.jsonl": "9523f362f3d1d078a403cfc265d099bb557fdf4b15f43d2e865e649d43b62c9c",
+        "labels.jsonl": "d145688e3c32dd0f9601032dec5bcd606b04db5f7209779b3f8acc5b2cd755ec"
+      }
+    }
+  }
+}

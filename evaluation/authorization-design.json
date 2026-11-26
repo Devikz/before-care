@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "protocol": "v1.0",
+  "seed": 20261124,
+  "experiment_code": 3,
+  "partitions": {
+    "intercept_development": 6000,
+    "intercept_shift": 6000,
+    "train": 2000,
+    "validation": 500,
+    "test": 1000,
+    "shift_calibration": 200,
+    "shift_test": 1000
+  },
+  "factors": {
+    "noise_sd": [0.25, 1.0],
+    "payer_sd": [0.0, 0.60],
+    "interaction_log_odds": [0.0, 1.25],
+    "prevalence": [0.10, 0.25],
+    "extraction": ["error_free", "observed_error"]
+  },
+  "random_intercept": {
+    "fictional_payers": 8,
+    "patient_group_repeat_fraction": 0.2,
+    "patient_logit_sd": 0.22
+  },
+  "mechanism": {
+    "documentation_items": 6,
+    "checklist_logit_weight_per_missing_item": 0.8,
+    "independent_missing_previsit_fraction": 0.04,
+    "shift_base_prevalence_increase": 0.10,
+    "shift_coefficient_factor": 0.50
+  },
+  "validation_extraction": {
+    "report_sha256": "a0e4729922fc16a817472797c66636e28c3b95ab9ebcc54de970bac90c728e57",
+    "targets": 24,
+    "artifact_failure": 1,
+    "gold_met": 9,
+    "detected_met": 2,
+    "gold_explicit_not_met": 8,
+    "detected_not_met": 1
+  },
+  "model_grid": {
+    "logistic_c": [0.2, 2.0],
+    "spline_knots": 4,
+    "spline_degree": 2,
+    "histogram_boost_leaf_nodes": [7, 15],
+    "histogram_boost_iterations": 60
+  },
+  "replications": {
+    "initial": 50,
+    "increment": 25,
+    "cap": 200,
+    "maximum_ap_mcse": 0.005
+  },
+  "decision_curve": {
+    "threshold": 0.20,
+    "review_capacity": 0.20
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "initial_state": "DRAFTING",
+  "states": {
+    "DRAFTING": {"resolve": {"target": "REQUIREMENTS_RESOLVED"}},
+    "REQUIREMENTS_RESOLVED": {
+      "review_evidence": {"target": "EVIDENCE_REVIEWED", "roles": ["specialist", "clinician"]},
+      "revise": {"target": "DRAFTING", "draft": "discard"}
+    },
+    "EVIDENCE_REVIEWED": {
+      "prepare_draft": {"target": "READY_FOR_APPROVAL", "draft": "prepare"},
+      "revise": {"target": "DRAFTING", "draft": "discard"}
+    },
+    "READY_FOR_APPROVAL": {
+      "approve": {"target": "HUMAN_APPROVED", "draft": "approve", "roles": ["specialist", "clinician", "reviewer"]},
+      "return_draft": {"target": "DRAFTING", "draft": "discard", "roles": ["reviewer"]},
+      "revise": {"target": "DRAFTING", "draft": "discard"}
+    },
+    "HUMAN_APPROVED": {
+      "start_submission": {"target": "SUBMITTING", "draft": "check_approval"},
+      "revise": {"target": "DRAFTING", "draft": "discard"}
+    },
+    "SUBMITTING": {
+      "record_submission": {"target": "SUBMITTED", "roles": ["system"]}
+    },
+    "SUBMITTED": {
+      "payer_approve": {"target": "PAYER_APPROVED", "roles": ["system"]},
+      "payer_pend": {"target": "PENDED", "roles": ["system"]},
+      "payer_deny": {"target": "DENIED", "roles": ["system"]}
+    },
+    "PENDED": {"revise_pended": {"target": "DRAFTING", "draft": "discard"}},
+    "DENIED": {
+      "revise_denied": {"target": "DRAFTING", "draft": "discard"},
+      "request_reconsideration": {"target": "RECONSIDERATION_REQUESTED"}
+    },
+    "RECONSIDERATION_REQUESTED": {
+      "reconsideration_approve": {"target": "PAYER_APPROVED", "roles": ["system"]},
+      "reconsideration_deny": {"target": "DENIED_FINAL", "roles": ["system"]}
+    },
+    "PAYER_APPROVED": {"schedule": {"target": "SCHEDULED"}},
+    "SCHEDULED": {
+      "record_service": {"target": "SERVICE_PERFORMED", "record_actual_service": true},
+      "cancel_service": {"target": "SERVICE_CANCELLED"}
+    },
+    "SERVICE_PERFORMED": {"reconcile_claim": {"target": "CLAIM_READY", "claim": "bind", "roles": ["specialist", "finance"]}},
+    "CLAIM_READY": {
+      "reconcile_claim": {"target": "CLAIM_READY", "claim": "bind", "roles": ["specialist", "finance"]},
+      "submit_claim": {"target": "CLAIM_SUBMITTED", "claim": "verify", "roles": ["specialist", "finance"]}
+    },
+    "CLAIM_SUBMITTED": {
+      "adjudicate_claim": {"target": "ADJUDICATED", "roles": ["system"]}
+    },
+    "ADJUDICATED": {"close": {"target": "CLOSED"}},
+    "DENIED_FINAL": {},
+    "SERVICE_CANCELLED": {},
+    "CLOSED": {}
+  },
+  "interruptions": {
+    "manual_review": {
+      "state": "MANUAL_REVIEW",
+      "roles": ["specialist", "clinician", "system"],
+      "resume_event": "resume_review",
+      "resume_role": "specialist",
+      "additional_resume_roles": ["clinician"],
+      "resolutions": {}
+    },
+    "fail_safe": {
+      "state": "FAILED_SAFE",
+      "roles": ["specialist", "system"],
+      "resume_event": "reconcile_failure",
+      "resume_role": "specialist",
+      "resolutions": {
+        "SUBMITTING": {"confirmed_submitted": "SUBMITTED", "confirmed_unsubmitted": "HUMAN_APPROVED"}
+      }
+    }
+  }
+}

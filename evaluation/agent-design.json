@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "study": "H4 read-only evidence selection",
+  "seed": 20261124,
+  "experiment_code": 6,
+  "split": "validation",
+  "cases": 24,
+  "planner": "Phi-4-mini instruct Q4_K_M",
+  "planner_manifest_sha256": "78fad5d182a7c33065e153a5f8ba210754207ba9d91973f57dffa7f487363753",
+  "prompt": "BC-EVIDENCE-PLAN-1",
+  "context_tokens": 2048,
+  "max_generated_tokens": 128,
+  "planner_timeout_s": 25,
+  "tool_calls": 6,
+  "windows": 5,
+  "evidence_code_points": 4000,
+  "global_seconds": 60,
+  "per_tool_seconds": 2,
+  "thresholds": {
+    "retrieval_recall_delta": 0.05,
+    "latency_ratio": 2.0
+  },
+  "validation_sha256": {
+    "inputs.jsonl": "fdd8097daa8527d21ff281c22659481770f97bdf08fb87a4e8d993550e9e9104",
+    "labels.jsonl": "9b52db50dc4a146771f91126178340ea2e374b6c205f3b8e9caf9e3bddb98b04"
+  }
+}

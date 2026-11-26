@@ -1,0 +1,68 @@
+{
+  "candidate": "phi",
+  "candidate_order": [
+    "phi",
+    "qwen"
+  ],
+  "code_sha256": {
+    "policy/benefit-variants.json": "e8ac381b0f1b7adc1a0f7a0de081fadad87aa3c1c492e5a07c160ba50f541766",
+    "policy/bundles/bc-facet-2025.1.json": "0cddcfc25e5986e429bbba57f52dfabf81bf436910aa6b0ce21fb44ee3ebaee3",
+    "policy/bundles/bc-facet-2026.1.json": "11dc39eb50079e4345fe6269ac86fe8b5f13de21c647588bea12d014e1030f19",
+    "policy/facet-authorization-scope.json": "c9bd243d5138a4bd6b62b1367f111dca2049ee4ffc4a8dd74302116528624fe7",
+    "scripts/compare_extraction.py": "c5e78956087d363dfe35131b4e9c8d13d140bedec77d6d5a5534fd8c037e337e",
+    "scripts/lock_extraction.py": "b3344079d21d628dfcd39fbb2be52ff0e1d94c0c279189a605b9eb58555aba30",
+    "scripts/run_locked_extraction.py": "3069e49a807db678e972ae1cc5403e1404e830ec49ca972aa17abfc8edf7d6bf",
+    "src/before_care/contracts.py": "c79c1f334b5b0d977d67e2ae6011ac210fe4fea535f76cf67b3e230d8248595f",
+    "src/before_care/core/coverage.py": "79eac71b99a90fdaf795cbb8f76524bcc513025861126c6672d04c672c2e7b05",
+    "src/before_care/core/predicates.py": "0cead4b591cf8155b4df034ac35355dd1ef9b461debb44ca8222800483197017",
+    "src/before_care/episodes.py": "03b931cc6afebdfd8e9faaaf26fd8e38982ec08c89f3c4e7e5a43c1dd60a57c0",
+    "src/before_care/evidence.py": "962952b23d198c1fccb954ee378b2a4ca591f5a1216d51e171feb83e4dd871c7",
+    "src/before_care/extraction/__init__.py": "af7ca8912b1b376e13d913f683c39f1d409366d1314e8585133b47229d0e5500",
+    "src/before_care/extraction/baseline.py": "f57249532bb9612cdae72aa962fa84910677c3a16d98f96f004f3dc08f258a91",
+    "src/before_care/extraction/benchmark.py": "c3aaeb7a579c595f8c7affd5cb47dc5d2083306ce1b4aace61a4b8c07eb16d7e",
+    "src/before_care/extraction/direct_research.py": "0640ae9942a29932dd57f028f7b6b102584e75417909000e4ca39b9cbb4b0a1e",
+    "src/before_care/extraction/evaluation.py": "652094f54ca27c29e211daa05006e81f719bab4c035a5d7c13ca54d34533a09f",
+    "src/before_care/extraction/local_model.py": "3b2e7e8ccd5ef484b6045685687d9bc7e79f52b914db836beabd45582b68c4e0",
+    "src/before_care/extraction/retrieval.py": "9a5be9b7ffd7c1bd7a1c7ce7e8670bce3173872908035611a94fee8e14275a9e",
+    "src/before_care/extraction/service.py": "fbf892b1ca3096a7d635af1a4bcbee8a6cea5656c1abd9f337b65daccdbcb1f4",
+    "src/before_care/extraction/structured.py": "ce275e3a16b807a7eb2ddb6532dc7b01caa5d67666b1cc978b6381de3624145c",
+    "src/before_care/extraction/verification.py": "29d56ef22c62d35ede0577dd0f34cb98e80ffda6a5df74cfeba0f162cfd5a5a7",
+    "src/before_care/finance_contracts.py": "0412b67bdd3b2de4d319343afbaaebaf1189e90de6d5e32aeae24dc51f12e56f",
+    "src/before_care/policy_contracts.py": "ca55b6adc4060121cb38ef71ba7592327f92e0e67070b2c476ad7ae0d64bfc8b",
+    "uv.lock": "a83154f8feabf2659cfe96766e29b7e231c9cc70fa3ffc9fd4ab887a350e9b13"
+  },
+  "context": 4096,
+  "model_manifest_sha256": "78fad5d182a7c33065e153a5f8ba210754207ba9d91973f57dffa7f487363753",
+  "output_tokens": 320,
+  "prompt_version": "FACET-FACTS-2",
+  "protocol": "b5879e27b038fa9acce678ae92452098e77d34862b5ef7d56d6efcd1f6ec2247",
+  "runtime": "Ollama 0.40.16",
+  "schema_version": 1,
+  "validation_baseline_false_met": 0,
+  "validation_eligible": [
+    "qwen",
+    "phi"
+  ],
+  "validation_metrics": {
+    "phi": {
+      "coverage": 0.125,
+      "false_met": 0,
+      "macro_f1": 0.20478595478595477,
+      "max_reported_model_bytes": 3100198829,
+      "p95_ms": 17009.946856341412
+    },
+    "qwen": {
+      "coverage": 0.08333333333333333,
+      "false_met": 0,
+      "macro_f1": 0.10822510822510822,
+      "max_reported_model_bytes": 3152229169,
+      "p95_ms": 28798.897997401218
+    }
+  },
+  "validation_results_sha256": {
+    "phi": "a0e4729922fc16a817472797c66636e28c3b95ab9ebcc54de970bac90c728e57",
+    "qwen": "2bf7ec3b671e95471eac9b3edc5208f94d275d14dac62e121a46ec6a413dd643"
+  },
+  "verifier_version": "CONTEXT-1",
+  "windows": 5
+}

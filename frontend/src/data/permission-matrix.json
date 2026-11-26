@@ -1,0 +1,37 @@
+{
+  "specialist": [
+    "aggregates",
+    "case_export",
+    "case_finance",
+    "case_prepare",
+    "case_read",
+    "manual_review",
+    "patient_timeline",
+    "source_read"
+  ],
+  "clinician": [
+    "aggregates",
+    "case_read",
+    "confirm_evidence",
+    "manual_review",
+    "patient_timeline",
+    "source_read"
+  ],
+  "reviewer": [
+    "aggregates",
+    "approve_draft",
+    "case_read"
+  ],
+  "finance": [
+    "aggregates",
+    "billing",
+    "case_finance"
+  ],
+  "management": [
+    "aggregates"
+  ],
+  "administrator": [
+    "administer",
+    "aggregates"
+  ]
+}

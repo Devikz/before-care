@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "synthetic": true,
+  "assumption_id": "FACET-DOCUMENTATION-SCENARIO-V1",
+  "version": "1.0",
+  "annual_discount_rate_bps": 800,
+  "loaded_labor_cents_per_hour": 4000,
+  "first_pass": {
+    "probability_bps": 8000,
+    "service_completion_bps": 9500,
+    "paid_claim_bps": 9700,
+    "patient_collection_bps": 6000,
+    "service_delay_days": 10,
+    "payer_delay_days": 21,
+    "patient_delay_days": 90,
+    "labor_minutes": 30,
+    "allowed_cents": 100000,
+    "variable_service_cost_cents": 35000
+  },
+  "pend_recovered": {
+    "probability_bps": 800,
+    "service_completion_bps": 9000,
+    "paid_claim_bps": 9700,
+    "patient_collection_bps": 6000,
+    "service_delay_days": 18,
+    "payer_delay_days": 21,
+    "patient_delay_days": 90,
+    "labor_minutes": 55,
+    "allowed_cents": 100000,
+    "variable_service_cost_cents": 35000
+  },
+  "denial_recovered": {
+    "probability_bps": 600,
+    "service_completion_bps": 8500,
+    "paid_claim_bps": 9700,
+    "patient_collection_bps": 6000,
+    "service_delay_days": 30,
+    "payer_delay_days": 21,
+    "patient_delay_days": 90,
+    "labor_minutes": 75,
+    "allowed_cents": 100000,
+    "variable_service_cost_cents": 35000
+  },
+  "unrecovered": {
+    "probability_bps": 600,
+    "service_completion_bps": 0,
+    "paid_claim_bps": 0,
+    "patient_collection_bps": 0,
+    "service_delay_days": 0,
+    "payer_delay_days": 0,
+    "patient_delay_days": 0,
+    "labor_minutes": 90,
+    "allowed_cents": 0,
+    "variable_service_cost_cents": 0
+  }
+}

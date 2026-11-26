@@ -1,0 +1,302 @@
+{
+  "AccumulatorSnapshot": {
+    "benefit_year": 2026,
+    "deductible_remaining_cents": 0,
+    "member_id": "SYN-P001",
+    "oop_remaining_cents": 5000,
+    "plan_id": "BC-DEMO-MA-A",
+    "row_version": 1
+  },
+  "AtomicFact": {
+    "acknowledgement": {
+      "acknowledged_at": "2026-04-08T15:00:00Z",
+      "actor_id": "REVIEWER-001"
+    },
+    "candidate": {
+      "context": {
+        "event_id": "MBB-001",
+        "event_status": "completed",
+        "laterality": "right",
+        "levels": [
+          "L4-L5"
+        ],
+        "service_id": "PROC-LUMBAR-MBB",
+        "site": "hospital_outpatient",
+        "subject_scope": "patient"
+      },
+      "effective_date": "2026-04-01",
+      "fact_key": "relief_bps",
+      "hedged": false,
+      "negated": false,
+      "provenance": {
+        "char_end": 42,
+        "char_start": 37,
+        "document": {
+          "document_id": "DOC-001",
+          "sha256": "ea585098e9d95897c7f423d4636b58242d7d6c5c685089f5957cd000c1cb4c08",
+          "version": 1
+        },
+        "kind": "text",
+        "quote": "79.9%",
+        "quote_sha256": "b00e373c35e8d8f0e5def0c57bf21dbbd4ee533c87b4fb00abb7c4e1e1f616e4"
+      },
+      "value": {
+        "kind": "integer",
+        "unit": "basis_points",
+        "value": 7990
+      }
+    },
+    "episode_id": "BC-0010",
+    "extraction": {
+      "extractor_id": "BASELINE",
+      "extractor_version": "BASELINE-1",
+      "model_sha256": null,
+      "prompt_version": null
+    },
+    "fact_id": "FACT-001",
+    "verification": {
+      "reason": "manual_fixture",
+      "verdict": "supported",
+      "verified_at": "2026-04-08T14:00:00Z",
+      "verifier_version": "VERIFIER-1"
+    }
+  },
+  "BenefitCatalog": {
+    "benefit_year": "calendar_year",
+    "effective_from": "2025-07-17",
+    "effective_to_exclusive": null,
+    "jurisdiction": "US-NY-JK",
+    "ordering": "deductible_first",
+    "payer_id": "BC-DEMO-MA",
+    "schema_version": 1,
+    "service_category": "FACET-OPD-IN-NETWORK",
+    "synthetic": true,
+    "variants": [
+      {
+        "annual_deductible_cents": 0,
+        "annual_out_of_pocket_cap_cents": 400000,
+        "cost_share": {
+          "amount_cents": 15000,
+          "kind": "copay"
+        },
+        "deductible_applies": false,
+        "label": "Demo MA · Fixed copay",
+        "plan_id": "BC-DEMO-MA-A"
+      },
+      {
+        "annual_deductible_cents": 24000,
+        "annual_out_of_pocket_cap_cents": 550000,
+        "cost_share": {
+          "kind": "coinsurance",
+          "rate_basis_points": 2000
+        },
+        "deductible_applies": true,
+        "label": "Demo MA · Deductible and coinsurance",
+        "plan_id": "BC-DEMO-MA-B"
+      }
+    ]
+  },
+  "ClaimAllocation": {
+    "allowed_cents": 100000,
+    "deductible_credit_cents": 0,
+    "out_of_pocket_credit_cents": 5000,
+    "patient_responsibility_cents": 5000,
+    "payer_responsibility_cents": 95000
+  },
+  "CoverageRecord": {
+    "coverage_id": "COVERAGE-001",
+    "effective_from": "2025-07-17",
+    "effective_to_exclusive": null,
+    "jurisdiction": "US-NY-JK",
+    "patient_id": "SYN-P001",
+    "payer_id": "BC-DEMO-MA",
+    "plan_id": "BC-DEMO-MA-A",
+    "synthetic": true
+  },
+  "Episode": {
+    "coverage_id": "COVERAGE-001",
+    "documents": [
+      {
+        "document_id": "DOC-001",
+        "sha256": "ea585098e9d95897c7f423d4636b58242d7d6c5c685089f5957cd000c1cb4c08",
+        "version": 1
+      }
+    ],
+    "episode_id": "BC-0010",
+    "index_time": "2026-04-08T15:00:00Z",
+    "patient_id": "SYN-P001",
+    "request": {
+      "clinician_urgency": "routine",
+      "intended_date": "2026-04-22",
+      "jurisdiction": "US-NY-JK",
+      "laterality": "right",
+      "levels": [
+        "L4-L5"
+      ],
+      "ordered_at": "2026-04-07T15:00:00Z",
+      "procedure_phase": "diagnostic_confirmatory",
+      "request_id": "SR-001",
+      "service_id": "PROC-LUMBAR-MBB",
+      "site": "hospital_outpatient",
+      "units": 1
+    },
+    "synthetic": true
+  },
+  "ExtractionBatch": {
+    "episode_id": "BC-0010",
+    "facts": [
+      {
+        "context": {
+          "event_id": "MBB-001",
+          "event_status": "completed",
+          "laterality": "right",
+          "levels": [
+            "L4-L5"
+          ],
+          "service_id": "PROC-LUMBAR-MBB",
+          "site": "hospital_outpatient",
+          "subject_scope": "patient"
+        },
+        "effective_date": "2026-04-01",
+        "fact_key": "relief_bps",
+        "hedged": false,
+        "negated": false,
+        "provenance": {
+          "char_end": 42,
+          "char_start": 37,
+          "document": {
+            "document_id": "DOC-001",
+            "sha256": "ea585098e9d95897c7f423d4636b58242d7d6c5c685089f5957cd000c1cb4c08",
+            "version": 1
+          },
+          "kind": "text",
+          "quote": "79.9%",
+          "quote_sha256": "b00e373c35e8d8f0e5def0c57bf21dbbd4ee533c87b4fb00abb7c4e1e1f616e4"
+        },
+        "value": {
+          "kind": "integer",
+          "unit": "basis_points",
+          "value": 7990
+        }
+      }
+    ],
+    "requirement_id": "FCT-10"
+  },
+  "FinanceAssumptionSet": {
+    "annual_discount_rate_bps": 800,
+    "assumption_id": "FIN-DEFAULT",
+    "denial_recovered": {
+      "allowed_cents": 100000,
+      "labor_minutes": 20,
+      "paid_claim_bps": 9700,
+      "patient_collection_bps": 6000,
+      "patient_delay_days": 90,
+      "payer_delay_days": 21,
+      "probability_bps": 800,
+      "service_completion_bps": 8500,
+      "service_delay_days": 10,
+      "variable_service_cost_cents": 35000
+    },
+    "first_pass": {
+      "allowed_cents": 100000,
+      "labor_minutes": 20,
+      "paid_claim_bps": 9700,
+      "patient_collection_bps": 6000,
+      "patient_delay_days": 90,
+      "payer_delay_days": 21,
+      "probability_bps": 7000,
+      "service_completion_bps": 9500,
+      "service_delay_days": 10,
+      "variable_service_cost_cents": 35000
+    },
+    "loaded_labor_cents_per_hour": 4000,
+    "pend_recovered": {
+      "allowed_cents": 100000,
+      "labor_minutes": 20,
+      "paid_claim_bps": 9700,
+      "patient_collection_bps": 6000,
+      "patient_delay_days": 90,
+      "payer_delay_days": 21,
+      "probability_bps": 1500,
+      "service_completion_bps": 9000,
+      "service_delay_days": 10,
+      "variable_service_cost_cents": 35000
+    },
+    "schema_version": 1,
+    "synthetic": true,
+    "unrecovered": {
+      "allowed_cents": 0,
+      "labor_minutes": 20,
+      "paid_claim_bps": 0,
+      "patient_collection_bps": 6000,
+      "patient_delay_days": 90,
+      "payer_delay_days": 21,
+      "probability_bps": 700,
+      "service_completion_bps": 0,
+      "service_delay_days": 10,
+      "variable_service_cost_cents": 0
+    },
+    "version": "1.0"
+  },
+  "PolicyBundle": {
+    "effective_from": "2026-04-09",
+    "effective_to_exclusive": null,
+    "family_id": "BC-FACET",
+    "jurisdiction": "US-NY-JK",
+    "payer_id": "BC-DEMO-MA",
+    "requirements": [
+      {
+        "applies_to": [
+          "diagnostic_confirmatory"
+        ],
+        "citation": {
+          "lcd_id": "L35936",
+          "mcd_version": 59,
+          "section": "Diagnostic procedures 2",
+          "source_id": "LCD-L35936-V59"
+        },
+        "fact_keys": [
+          "relief_bps"
+        ],
+        "label": "First block response documented",
+        "lookback": null,
+        "predicate": {
+          "comparator": "gte",
+          "fact_key": "relief_bps",
+          "op": "compare",
+          "target": {
+            "kind": "integer",
+            "unit": "basis_points",
+            "value": 8000
+          }
+        },
+        "rationale": "Review the linked diagnostic procedure record.",
+        "requirement_id": "FCT-10",
+        "severity": "blocking"
+      }
+    ],
+    "schema_version": 1,
+    "service_ids": [
+      "PROC-LUMBAR-MBB"
+    ],
+    "site": "hospital_outpatient",
+    "synthetic": true,
+    "version": "2026.1"
+  },
+  "SourceDocument": {
+    "author_role": "clinician",
+    "authored_at": "2026-04-01T15:00:00Z",
+    "episode_id": "BC-0010",
+    "identity": {
+      "document_id": "DOC-001",
+      "sha256": "ea585098e9d95897c7f423d4636b58242d7d6c5c685089f5957cd000c1cb4c08",
+      "version": 1
+    },
+    "normalization": "line_endings_v1",
+    "original_sha256": "f688d0e3ba593519d23077e1f3da3cf0300db247d0c54957ef0639ef5df3335c",
+    "original_text": "Synthetic example 🔎\r\nRelief measured: 79.9%.\r\n",
+    "patient_id": "SYN-P001",
+    "recorded_at": "2026-04-02T15:00:00Z",
+    "synthetic": true
+  }
+}

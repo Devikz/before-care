@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "synthetic": true,
+  "payer_id": "BC-DEMO-MA",
+  "jurisdiction": "US-NY-JK",
+  "service_category": "FACET-OPD-IN-NETWORK",
+  "effective_from": "2025-07-17",
+  "effective_to_exclusive": null,
+  "ordering": "deductible_first",
+  "benefit_year": "calendar_year",
+  "variants": [
+    {
+      "plan_id": "BC-DEMO-MA-A",
+      "label": "Demo MA · Fixed copay",
+      "cost_share": {"kind": "copay", "amount_cents": 15000},
+      "deductible_applies": false,
+      "annual_deductible_cents": 0,
+      "annual_out_of_pocket_cap_cents": 400000
+    },
+    {
+      "plan_id": "BC-DEMO-MA-B",
+      "label": "Demo MA · Deductible and coinsurance",
+      "cost_share": {"kind": "coinsurance", "rate_basis_points": 2000},
+      "deductible_applies": true,
+      "annual_deductible_cents": 24000,
+      "annual_out_of_pocket_cap_cents": 550000
+    }
+  ]
+}

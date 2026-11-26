@@ -1,0 +1,12 @@
+{
+  "name": "before-care-preview",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1 --port 4173 --strictPort",
+    "build": "vite build",
+    "test": "vitest run src/domain",
+    "e2e": "playwright test",
+    "build:local": "vite build --mode workbench --outDir dist-local"
+  }
+}

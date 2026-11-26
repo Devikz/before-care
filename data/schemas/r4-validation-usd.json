@@ -1,0 +1,14 @@
+{
+  "resourceType": "CodeSystem",
+  "id": "before-care-r4-validation-usd",
+  "url": "urn:iso:std:iso:4217",
+  "name": "BeforeCareOfflineCurrencyFragment",
+  "status": "active",
+  "publisher": "Before Care",
+  "description": "Single currency code verified against the published R4 CurrencyCode expansion for offline validation of original synthetic fixtures.",
+  "caseSensitive": true,
+  "content": "fragment",
+  "concept": [
+    { "code": "USD", "display": "United States dollar" }
+  ]
+}

@@ -1,0 +1,980 @@
+{
+  "effective_from": "2025-07-17",
+  "effective_to_exclusive": "2026-04-09",
+  "schema_version": 1,
+  "synthetic": true,
+  "family_id": "BC-FACET",
+  "version": "2025.1",
+  "payer_id": "BC-DEMO-MA",
+  "jurisdiction": "US-NY-JK",
+  "site": "hospital_outpatient",
+  "service_ids": [
+    "PROC-LUMBAR-MBB",
+    "PROC-LUMBAR-RFA"
+  ],
+  "requirements": [
+    {
+      "requirement_id": "FCT-01",
+      "label": "Pain and functional measure",
+      "rationale": "Review axial lumbar symptoms and a recorded functional limitation.",
+      "severity": "blocking",
+      "applies_to": [
+        "diagnostic_initial",
+        "diagnostic_confirmatory",
+        "ablation_initial",
+        "ablation_repeat"
+      ],
+      "fact_keys": [
+        "functional_deficit_documented",
+        "moderate_axial_lumbar_pain"
+      ],
+      "lookback": null,
+      "citation": {
+        "source_id": "LCD-L35936-V55",
+        "lcd_id": "L35936",
+        "mcd_version": 55,
+        "section": "General criteria 1"
+      },
+      "predicate": {
+        "op": "all",
+        "args": [
+          {
+            "op": "compare",
+            "fact_key": "moderate_axial_lumbar_pain",
+            "comparator": "eq",
+            "target": {
+              "kind": "boolean",
+              "value": true
+            }
+          },
+          {
+            "op": "compare",
+            "fact_key": "functional_deficit_documented",
+            "comparator": "eq",
+            "target": {
+              "kind": "boolean",
+              "value": true
+            }
+          }
+        ]
+      },
+      "manual_when": null
+    },
+    {
+      "requirement_id": "FCT-02",
+      "label": "Symptom history",
+      "rationale": "Review how long the index complaint has been documented.",
+      "severity": "blocking",
+      "applies_to": [
+        "diagnostic_initial",
+        "diagnostic_confirmatory",
+        "ablation_initial",
+        "ablation_repeat"
+      ],
+      "fact_keys": [
+        "pain_duration",
+        "pain_onset"
+      ],
+      "lookback": null,
+      "citation": {
+        "source_id": "LCD-L35936-V55",
+        "lcd_id": "L35936",
+        "mcd_version": 55,
+        "section": "General criteria 2"
+      },
+      "predicate": {
+        "op": "either_evidence",
+        "args": [
+          {
+            "op": "compare",
+            "fact_key": "pain_duration",
+            "comparator": "gte",
+            "target": {
+              "kind": "integer",
+              "value": 3,
+              "unit": "calendar_months"
+            }
+          },
+          {
+            "op": "event_interval",
+            "first_date_fact_key": "pain_onset",
+            "second_date_fact_key": null,
+            "comparator": "gte",
+            "target": 3,
+            "unit": "calendar_months",
+            "anchor": "index_date",
+            "first_event_status": null
+          }
+        ]
+      },
+      "manual_when": null
+    },
+    {
+      "requirement_id": "FCT-03",
+      "label": "Response to conservative care",
+      "rationale": "Review the documented response to the tolerated noninvasive course.",
+      "severity": "blocking",
+      "applies_to": [
+        "diagnostic_initial",
+        "diagnostic_confirmatory",
+        "ablation_initial",
+        "ablation_repeat"
+      ],
+      "fact_keys": [
+        "conservative_care_failed"
+      ],
+      "lookback": null,
+      "citation": {
+        "source_id": "LCD-L35936-V55",
+        "lcd_id": "L35936",
+        "mcd_version": 55,
+        "section": "General criteria 2"
+      },
+      "predicate": {
+        "op": "compare",
+        "fact_key": "conservative_care_failed",
+        "comparator": "eq",
+        "target": {
+          "kind": "boolean",
+          "value": true
+        }
+      },
+      "manual_when": null
+    },
+    {
+      "requirement_id": "FCT-04",
+      "label": "Neurologic assessment",
+      "rationale": "Review the current neurologic assessment and any exception requiring human review.",
+      "severity": "blocking",
+      "applies_to": [
+        "diagnostic_initial",
+        "diagnostic_confirmatory",
+        "ablation_initial",
+        "ablation_repeat"
+      ],
+      "fact_keys": [
+        "facet_cyst_exception_documented",
+        "no_neurogenic_claudication",
+        "no_untreated_radiculopathy"
+      ],
+      "lookback": null,
+      "citation": {
+        "source_id": "LCD-L35936-V55",
+        "lcd_id": "L35936",
+        "mcd_version": 55,
+        "section": "General criteria 3"
+      },
+      "predicate": {
+        "op": "all",
+        "args": [
+          {
+            "op": "compare",
+            "fact_key": "no_untreated_radiculopathy",
+            "comparator": "eq",
+            "target": {
+              "kind": "boolean",
+              "value": true
+            }
+          },
+          {
+            "op": "compare",
+            "fact_key": "no_neurogenic_claudication",
+            "comparator": "eq",
+            "target": {
+              "kind": "boolean",
+              "value": true
+            }
+          }
+        ]
+      },
+      "manual_when": {
+        "op": "compare",
+        "fact_key": "facet_cyst_exception_documented",
+        "comparator": "eq",
+        "target": {
+          "kind": "boolean",
+          "value": true
+        }
+      }
+    },
+    {
+      "requirement_id": "FCT-05",
+      "label": "Other explanations for the index complaint",
+      "rationale": "Review assessments for a competing explanation of the index symptoms.",
+      "severity": "blocking",
+      "applies_to": [
+        "diagnostic_initial",
+        "diagnostic_confirmatory",
+        "ablation_initial",
+        "ablation_repeat"
+      ],
+      "fact_keys": [
+        "alternative_cause_absent"
+      ],
+      "lookback": null,
+      "citation": {
+        "source_id": "LCD-L35936-V55",
+        "lcd_id": "L35936",
+        "mcd_version": 55,
+        "section": "General criteria 4"
+      },
+      "predicate": {
+        "op": "compare",
+        "fact_key": "alternative_cause_absent",
+        "comparator": "eq",
+        "target": {
+          "kind": "boolean",
+          "value": true
+        }
+      },
+      "manual_when": null
+    },
+    {
+      "requirement_id": "FCT-06",
+      "label": "Measurement documentation",
+      "rationale": "Review the baseline and, when applicable, comparable follow-up assessments.",
+      "severity": "blocking",
+      "applies_to": [
+        "diagnostic_initial",
+        "diagnostic_confirmatory",
+        "ablation_initial",
+        "ablation_repeat"
+      ],
+      "fact_keys": [
+        "baseline_disability_documented",
+        "baseline_pain_measure_documented",
+        "diagnostic_measure_comparison_required",
+        "disability_baseline_required",
+        "same_diagnostic_pain_scale"
+      ],
+      "lookback": null,
+      "citation": {
+        "source_id": "LCD-L35936-V55",
+        "lcd_id": "L35936",
+        "mcd_version": 55,
+        "section": "General criteria footnote and limitations scale note"
+      },
+      "predicate": {
+        "op": "all",
+        "args": [
+          {
+            "op": "compare",
+            "fact_key": "baseline_pain_measure_documented",
+            "comparator": "eq",
+            "target": {
+              "kind": "boolean",
+              "value": true
+            }
+          },
+          {
+            "op": "any",
+            "args": [
+              {
+                "op": "compare",
+                "fact_key": "diagnostic_measure_comparison_required",
+                "comparator": "eq",
+                "target": {
+                  "kind": "boolean",
+                  "value": false
+                }
+              },
+              {
+                "op": "compare",
+                "fact_key": "same_diagnostic_pain_scale",
+                "comparator": "eq",
+                "target": {
+                  "kind": "boolean",
+                  "value": true
+                }
+              }
+            ]
+          },
+          {
+            "op": "any",
+            "args": [
+              {
+                "op": "compare",
+                "fact_key": "disability_baseline_required",
+                "comparator": "eq",
+                "target": {
+                  "kind": "boolean",
+                  "value": false
+                }
+              },
+              {
+                "op": "compare",
+                "fact_key": "baseline_disability_documented",
+                "comparator": "eq",
+                "target": {
+                  "kind": "boolean",
+                  "value": true
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "manual_when": null
+    },
+    {
+      "requirement_id": "FCT-07",
+      "label": "Image guidance",
+      "rationale": "Review the requested image guidance modality.",
+      "severity": "blocking",
+      "applies_to": [
+        "diagnostic_initial",
+        "diagnostic_confirmatory",
+        "ablation_initial",
+        "ablation_repeat"
+      ],
+      "fact_keys": [
+        "guidance_modality"
+      ],
+      "lookback": null,
+      "citation": {
+        "source_id": "LCD-L35936-V55",
+        "lcd_id": "L35936",
+        "mcd_version": 55,
+        "section": "Limitations 1"
+      },
+      "predicate": {
+        "op": "any",
+        "args": [
+          {
+            "op": "compare",
+            "fact_key": "guidance_modality",
+            "comparator": "eq",
+            "target": {
+              "kind": "text",
+              "value": "ct"
+            }
+          },
+          {
+            "op": "compare",
+            "fact_key": "guidance_modality",
+            "comparator": "eq",
+            "target": {
+              "kind": "text",
+              "value": "fluoroscopy"
+            }
+          }
+        ]
+      },
+      "manual_when": null
+    },
+    {
+      "requirement_id": "FCT-08",
+      "label": "Spinal region and levels",
+      "rationale": "Review the region and distinct levels for the requested session.",
+      "severity": "blocking",
+      "applies_to": [
+        "diagnostic_initial",
+        "diagnostic_confirmatory",
+        "ablation_initial",
+        "ablation_repeat"
+      ],
+      "fact_keys": [
+        "lumbar_levels_count",
+        "regions_count"
+      ],
+      "lookback": null,
+      "citation": {
+        "source_id": "LCD-L35936-V55",
+        "lcd_id": "L35936",
+        "mcd_version": 55,
+        "section": "Limitations 4 and 7"
+      },
+      "predicate": {
+        "op": "all",
+        "args": [
+          {
+            "op": "compare",
+            "fact_key": "regions_count",
+            "comparator": "eq",
+            "target": {
+              "kind": "integer",
+              "value": 1,
+              "unit": "units"
+            }
+          },
+          {
+            "op": "compare",
+            "fact_key": "lumbar_levels_count",
+            "comparator": "gte",
+            "target": {
+              "kind": "integer",
+              "value": 1,
+              "unit": "levels"
+            }
+          },
+          {
+            "op": "compare",
+            "fact_key": "lumbar_levels_count",
+            "comparator": "lte",
+            "target": {
+              "kind": "integer",
+              "value": 2,
+              "unit": "levels"
+            }
+          }
+        ]
+      },
+      "manual_when": null
+    },
+    {
+      "requirement_id": "FCT-09",
+      "label": "Diagnostic intent",
+      "rationale": "Review the reason for the diagnostic request and the documented downstream pathway.",
+      "severity": "blocking",
+      "applies_to": [
+        "diagnostic_initial",
+        "diagnostic_confirmatory"
+      ],
+      "fact_keys": [
+        "ablation_pathway_considered",
+        "diagnostic_intent"
+      ],
+      "lookback": null,
+      "citation": {
+        "source_id": "LCD-L35936-V55",
+        "lcd_id": "L35936",
+        "mcd_version": 55,
+        "section": "Diagnostic procedures introduction"
+      },
+      "predicate": {
+        "op": "all",
+        "args": [
+          {
+            "op": "compare",
+            "fact_key": "diagnostic_intent",
+            "comparator": "eq",
+            "target": {
+              "kind": "boolean",
+              "value": true
+            }
+          },
+          {
+            "op": "compare",
+            "fact_key": "ablation_pathway_considered",
+            "comparator": "eq",
+            "target": {
+              "kind": "boolean",
+              "value": true
+            }
+          }
+        ]
+      },
+      "manual_when": null
+    },
+    {
+      "requirement_id": "FCT-10",
+      "label": "First block response",
+      "rationale": "Review the matching completed block, measurement record and response duration.",
+      "severity": "blocking",
+      "applies_to": [
+        "diagnostic_confirmatory"
+      ],
+      "fact_keys": [
+        "diagnostic_session",
+        "duration_consistent",
+        "first_block_matches_target",
+        "first_block_record_complete",
+        "is_first_diagnostic_block",
+        "relief_bps",
+        "same_diagnostic_pain_scale"
+      ],
+      "lookback": null,
+      "citation": {
+        "source_id": "LCD-L35936-V55",
+        "lcd_id": "L35936",
+        "mcd_version": 55,
+        "section": "Diagnostic procedures 2"
+      },
+      "predicate": {
+        "op": "count_events",
+        "event_fact_key": "diagnostic_session",
+        "history_complete_fact_key": "first_block_record_complete",
+        "comparator": "gte",
+        "target": 1,
+        "window": null,
+        "where": {
+          "op": "all",
+          "args": [
+            {
+              "op": "compare",
+              "fact_key": "is_first_diagnostic_block",
+              "comparator": "eq",
+              "target": {
+                "kind": "boolean",
+                "value": true
+              }
+            },
+            {
+              "op": "compare",
+              "fact_key": "first_block_matches_target",
+              "comparator": "eq",
+              "target": {
+                "kind": "boolean",
+                "value": true
+              }
+            },
+            {
+              "op": "compare",
+              "fact_key": "relief_bps",
+              "comparator": "gte",
+              "target": {
+                "kind": "integer",
+                "value": 8000,
+                "unit": "basis_points"
+              }
+            },
+            {
+              "op": "compare",
+              "fact_key": "duration_consistent",
+              "comparator": "eq",
+              "target": {
+                "kind": "boolean",
+                "value": true
+              }
+            },
+            {
+              "op": "compare",
+              "fact_key": "same_diagnostic_pain_scale",
+              "comparator": "eq",
+              "target": {
+                "kind": "boolean",
+                "value": true
+              }
+            }
+          ]
+        },
+        "distinct_by": "service_day"
+      },
+      "manual_when": null
+    },
+    {
+      "requirement_id": "FCT-11",
+      "label": "Interval between diagnostic blocks",
+      "rationale": "Review dates for the matching diagnostic procedures.",
+      "severity": "blocking",
+      "applies_to": [
+        "diagnostic_confirmatory"
+      ],
+      "fact_keys": [
+        "initial_block_date",
+        "short_interval_exception"
+      ],
+      "lookback": null,
+      "citation": {
+        "source_id": "LCD-L35936-V55",
+        "lcd_id": "L35936",
+        "mcd_version": 55,
+        "section": "Diagnostic procedures interval paragraph"
+      },
+      "predicate": {
+        "op": "event_interval",
+        "first_date_fact_key": "initial_block_date",
+        "second_date_fact_key": null,
+        "comparator": "gte",
+        "target": 14,
+        "unit": "days",
+        "anchor": "intended_service",
+        "first_event_status": "completed"
+      },
+      "manual_when": {
+        "op": "compare",
+        "fact_key": "short_interval_exception",
+        "comparator": "eq",
+        "target": {
+          "kind": "boolean",
+          "value": true
+        }
+      }
+    },
+    {
+      "requirement_id": "FCT-12",
+      "label": "Regional diagnostic session history",
+      "rationale": "Review the dates and completeness of the regional diagnostic history.",
+      "severity": "blocking",
+      "applies_to": [
+        "diagnostic_initial",
+        "diagnostic_confirmatory"
+      ],
+      "fact_keys": [
+        "diagnostic_history_complete",
+        "diagnostic_session"
+      ],
+      "lookback": {
+        "amount": 12,
+        "unit": "calendar_months",
+        "anchor": "intended_service"
+      },
+      "citation": {
+        "source_id": "LCD-L35936-V55",
+        "lcd_id": "L35936",
+        "mcd_version": 55,
+        "section": "Diagnostic procedures frequency limitation"
+      },
+      "predicate": {
+        "op": "count_events",
+        "event_fact_key": "diagnostic_session",
+        "history_complete_fact_key": "diagnostic_history_complete",
+        "comparator": "lt",
+        "target": 4,
+        "window": {
+          "amount": 12,
+          "unit": "calendar_months",
+          "anchor": "intended_service"
+        },
+        "where": null,
+        "distinct_by": "service_day"
+      },
+      "manual_when": null
+    },
+    {
+      "requirement_id": "FCT-13",
+      "label": "Qualifying diagnostic records",
+      "rationale": "Review completed diagnostic blocks and their documented measurement context.",
+      "severity": "blocking",
+      "applies_to": [
+        "ablation_initial"
+      ],
+      "fact_keys": [
+        "diagnostic_history_complete",
+        "diagnostic_session",
+        "duration_consistent",
+        "first_block_matches_target",
+        "qualifying_block",
+        "relief_bps",
+        "same_diagnostic_pain_scale"
+      ],
+      "lookback": null,
+      "citation": {
+        "source_id": "LCD-L35936-V55",
+        "lcd_id": "L35936",
+        "mcd_version": 55,
+        "section": "Facet Joint Denervation initial procedure"
+      },
+      "predicate": {
+        "op": "count_events",
+        "event_fact_key": "diagnostic_session",
+        "history_complete_fact_key": "diagnostic_history_complete",
+        "comparator": "gte",
+        "target": 2,
+        "window": null,
+        "where": {
+          "op": "all",
+          "args": [
+            {
+              "op": "compare",
+              "fact_key": "first_block_matches_target",
+              "comparator": "eq",
+              "target": {
+                "kind": "boolean",
+                "value": true
+              }
+            },
+            {
+              "op": "compare",
+              "fact_key": "relief_bps",
+              "comparator": "gte",
+              "target": {
+                "kind": "integer",
+                "value": 8000,
+                "unit": "basis_points"
+              }
+            },
+            {
+              "op": "compare",
+              "fact_key": "duration_consistent",
+              "comparator": "eq",
+              "target": {
+                "kind": "boolean",
+                "value": true
+              }
+            },
+            {
+              "op": "compare",
+              "fact_key": "same_diagnostic_pain_scale",
+              "comparator": "eq",
+              "target": {
+                "kind": "boolean",
+                "value": true
+              }
+            },
+            {
+              "op": "compare",
+              "fact_key": "qualifying_block",
+              "comparator": "eq",
+              "target": {
+                "kind": "boolean",
+                "value": true
+              }
+            }
+          ]
+        },
+        "distinct_by": "service_day"
+      },
+      "manual_when": null
+    },
+    {
+      "requirement_id": "FCT-14",
+      "label": "Response to linked ablation",
+      "rationale": "Review same-site prior procedure outcomes and linked documentation.",
+      "severity": "blocking",
+      "applies_to": [
+        "ablation_repeat"
+      ],
+      "fact_keys": [
+        "ablation_function_improvement_bps",
+        "ablation_relief_bps",
+        "ablation_relief_duration",
+        "ablation_same_function_scale",
+        "ablation_session",
+        "linked_ablation_record_complete",
+        "prior_ablation_same_site"
+      ],
+      "lookback": null,
+      "citation": {
+        "source_id": "LCD-L35936-V55",
+        "lcd_id": "L35936",
+        "mcd_version": 55,
+        "section": "Facet Joint Denervation repeat procedure"
+      },
+      "predicate": {
+        "op": "count_events",
+        "event_fact_key": "ablation_session",
+        "history_complete_fact_key": "linked_ablation_record_complete",
+        "comparator": "gte",
+        "target": 1,
+        "window": null,
+        "where": {
+          "op": "all",
+          "args": [
+            {
+              "op": "compare",
+              "fact_key": "prior_ablation_same_site",
+              "comparator": "eq",
+              "target": {
+                "kind": "boolean",
+                "value": true
+              }
+            },
+            {
+              "op": "any",
+              "args": [
+                {
+                  "op": "all",
+                  "args": [
+                    {
+                      "op": "compare",
+                      "fact_key": "ablation_relief_bps",
+                      "comparator": "gte",
+                      "target": {
+                        "kind": "integer",
+                        "value": 5000,
+                        "unit": "basis_points"
+                      }
+                    },
+                    {
+                      "op": "compare",
+                      "fact_key": "ablation_relief_duration",
+                      "comparator": "gte",
+                      "target": {
+                        "kind": "integer",
+                        "value": 6,
+                        "unit": "calendar_months"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "op": "all",
+                  "args": [
+                    {
+                      "op": "compare",
+                      "fact_key": "ablation_function_improvement_bps",
+                      "comparator": "gte",
+                      "target": {
+                        "kind": "integer",
+                        "value": 5000,
+                        "unit": "basis_points"
+                      }
+                    },
+                    {
+                      "op": "compare",
+                      "fact_key": "ablation_same_function_scale",
+                      "comparator": "eq",
+                      "target": {
+                        "kind": "boolean",
+                        "value": true
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "distinct_by": "service_day"
+      },
+      "manual_when": null
+    },
+    {
+      "requirement_id": "FCT-15",
+      "label": "Regional ablation session history",
+      "rationale": "Review dates and completeness of the applicable regional record.",
+      "severity": "blocking",
+      "applies_to": [
+        "ablation_initial",
+        "ablation_repeat"
+      ],
+      "fact_keys": [
+        "ablation_history_complete",
+        "ablation_session"
+      ],
+      "lookback": {
+        "amount": 12,
+        "unit": "calendar_months",
+        "anchor": "intended_service"
+      },
+      "citation": {
+        "source_id": "LCD-L35936-V55",
+        "lcd_id": "L35936",
+        "mcd_version": 55,
+        "section": "Facet Joint Denervation frequency limitation"
+      },
+      "predicate": {
+        "op": "count_events",
+        "event_fact_key": "ablation_session",
+        "history_complete_fact_key": "ablation_history_complete",
+        "comparator": "lt",
+        "target": 2,
+        "window": {
+          "amount": 12,
+          "unit": "calendar_months",
+          "anchor": "intended_service"
+        },
+        "where": null,
+        "distinct_by": "service_day"
+      },
+      "manual_when": null
+    },
+    {
+      "requirement_id": "FCT-16",
+      "label": "Renewed diagnostic assessment",
+      "rationale": "Review whether the new request requires updated diagnostic evidence.",
+      "severity": "blocking",
+      "applies_to": [
+        "ablation_repeat"
+      ],
+      "fact_keys": [
+        "renewed_diagnostics_completed",
+        "repeat_diagnostic_required"
+      ],
+      "lookback": null,
+      "citation": {
+        "source_id": "LCD-L35936-V55",
+        "lcd_id": "L35936",
+        "mcd_version": 55,
+        "section": "Limitations 8"
+      },
+      "predicate": {
+        "op": "any",
+        "args": [
+          {
+            "op": "compare",
+            "fact_key": "repeat_diagnostic_required",
+            "comparator": "eq",
+            "target": {
+              "kind": "boolean",
+              "value": false
+            }
+          },
+          {
+            "op": "compare",
+            "fact_key": "renewed_diagnostics_completed",
+            "comparator": "eq",
+            "target": {
+              "kind": "boolean",
+              "value": true
+            }
+          }
+        ]
+      },
+      "manual_when": null
+    },
+    {
+      "requirement_id": "FCT-17",
+      "label": "Outpatient credentials",
+      "rationale": "Review case-linked procedural credential evidence.",
+      "severity": "blocking",
+      "applies_to": [
+        "diagnostic_initial",
+        "diagnostic_confirmatory",
+        "ablation_initial",
+        "ablation_repeat"
+      ],
+      "fact_keys": [
+        "provider_credential_verified"
+      ],
+      "lookback": null,
+      "citation": {
+        "source_id": "LCD-L35936-V55",
+        "lcd_id": "L35936",
+        "mcd_version": 55,
+        "section": "Provider Qualifications"
+      },
+      "predicate": {
+        "op": "compare",
+        "fact_key": "provider_credential_verified",
+        "comparator": "eq",
+        "target": {
+          "kind": "boolean",
+          "value": true
+        }
+      },
+      "manual_when": null
+    },
+    {
+      "requirement_id": "FCT-18",
+      "label": "Additional circumstances",
+      "rationale": "Review documented case circumstances that require individual assessment.",
+      "severity": "review",
+      "applies_to": [
+        "diagnostic_initial",
+        "diagnostic_confirmatory",
+        "ablation_initial",
+        "ablation_repeat"
+      ],
+      "fact_keys": [
+        "case_exception_present"
+      ],
+      "lookback": null,
+      "citation": {
+        "source_id": "LCD-L35936-V55",
+        "lcd_id": "L35936",
+        "mcd_version": 55,
+        "section": "Limitations 2–3, 5, 9–10 and exclusions 2–6"
+      },
+      "predicate": {
+        "op": "compare",
+        "fact_key": "case_exception_present",
+        "comparator": "eq",
+        "target": {
+          "kind": "boolean",
+          "value": false
+        }
+      },
+      "manual_when": {
+        "op": "compare",
+        "fact_key": "case_exception_present",
+        "comparator": "eq",
+        "target": {
+          "kind": "boolean",
+          "value": true
+        }
+      }
+    }
+  ]
+}
