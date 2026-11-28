@@ -2,6 +2,8 @@
 
 Before Care demonstrates how a hospital team can review prior authorization evidence, track simulated payer decisions, reconcile claims, and explore cash and patient access scenarios. It uses synthetic lumbar facet cases and attributed public aggregate statistics.
 
+**[Open the live Before Care demo](https://before-care.pages.dev/)**
+
 ![Authorization work queue in Before Care](docs/images/enterprise-work-queue.png)
 
 ## Try the replay
